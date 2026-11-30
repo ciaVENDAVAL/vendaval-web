@@ -1121,6 +1121,11 @@ collections:
           widget: string
           required: false
           i18n: true
+        - name: logo
+          label: Logo
+          widget: string
+          required: false
+          i18n: true
         - name: design
           label: Design
           widget: string
@@ -3555,6 +3560,11 @@ collections:
         vendaval-unterwegs003: VENDAVAL_Unterwegs003.jpg
         vendaval-unterwegs004: VENDAVAL_Unterwegs004.jpg
         windy-vespa-grinding: 20260324_192711.jpg
+        windy-fur-scales-back: windy_fur_scales_back.jpg
+        windy-fur-scales-side: windy_fur_scales_side.jpg
+        octopus-plush: octopus_plush.jpg
+        windy-ship-wheel: windy_ship_wheel.jpg
+        tyle-glue-gun-fur: tyle_glue_gun_fur.jpg
     - name: credits
       label: Credits (footer)
       widget: list
@@ -3569,6 +3579,8 @@ collections:
           value: costume
         - label: design
           value: design
+        - label: logo
+          value: logo
         - label: photo
           value: photo
         required: false

@@ -286,12 +286,13 @@
   "where": "Barcelona · Terrassa (Spanien)"
  },
  "footer": {
-  "credits": "Fotos: David Ugalde (ROAR), Barbara Walzer, Jordi Largo, Albert Garcia · Kleidung: Imaginario de Mónica, Tropidelia · Grafikdesign: bicialta",
+  "credits": "Fotos: David Ugalde (ROAR), Barbara Walzer, Jordi Largo, Albert Garcia · Kleidung: Imaginario de Mónica, Tropidelia · Logo: Sara Posillipo · Grafikdesign: bicialta",
   "hosted": "Mit freier Software gebaut, ohne Cookies und ohne Tracking.",
   "top": "Nach oben",
   "roles": {
    "photo": "Fotos",
    "costume": "Kleidung",
+   "logo": "Logo",
    "design": "Grafikdesign"
   },
   "colon": ":"
