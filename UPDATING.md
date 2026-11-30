@@ -4,7 +4,7 @@ Use this every time new information arrives (a date, a name, a link, a photo, a 
 Goal: one change → every language, every PDF and the website say the same thing.
 
 ## 1. Record the fact once
-1. Write it in the project doc `master/VENDAVAL master fact sheet.md` (the reference for people).
+1. Write it in its one topic file in the Project folder `master/VENDAVAL/` (start at `index.md`; read only the file the task needs). If the fact is in this repo's data, change it here instead: the site data is the source and the topic file only points to it.
 2. If it is a name spelling, contact detail, place name or style rule: add it to `content/facts.json` (the reference for the checker).
 
 ## 2. Find every place that uses it
