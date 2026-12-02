@@ -25,7 +25,7 @@ data = {
           'form_endpoint': 'https://api.web3forms.com/submit', 'form_access_key': '14340506-b525-497b-9cee-8ec2dc00c07d', 'default_lang': 'ca'},
  'languages': L,
  'socials': [{'id': 'instagram', 'label': 'Instagram', 'url': 'https://www.instagram.com/vendaval.brass/'},
-             {'id': 'youtube', 'label': 'YouTube', 'url': 'https://www.youtube.com/@VENDAVAL.YOUTUBE'},
+             {'id': 'youtube', 'label': 'YouTube', 'url': 'https://www.youtube.com/@vendaval.youtube'},
              {'id': 'telegram', 'label': 'Telegram', 'url': 'https://t.me/+34644389757'},
              {'id': 'whatsapp', 'label': 'WhatsApp', 'url': 'https://wa.me/34644389757'},
              {'id': 'email', 'label': 'Email', 'url': 'mailto:VENDAVAL@anartist.org'}],
