@@ -10,7 +10,8 @@
    "artists": "Meet the musicians and circus artists of Cia. VENDAVAL: brass, saxophones, drums, stilts, unicycle and juggling, from Barcelona and Terrassa.",
    "workshops": "Stilts, circus, soap-bubble and music workshops for children and adults, alongside our shows. We travel to your venue from Barcelona.",
    "downloads": "Dossiers, technical riders, press photos and logos of Cia. VENDAVAL in 7 languages, for programmers and the press.",
-   "crew": "Join the VENDAVAL crew: find your sea-creature name and play along with the band."
+   "crew": "Join the VENDAVAL crew: find your sea-creature name and play along with the band.",
+   "play": "Play with VENDAVAL: find your crew name, sing with the Chimera choir and wake the fire dragon hidden in the website."
   }
  },
  "nav": {
@@ -356,5 +357,19 @@
   "title": "Sing with us!",
   "text": "Join the Chimera choir.",
   "cta": "Play VENDAVAL Chimera Opera"
+ },
+ "play": {
+  "title": "Play with VENDAVAL",
+  "lede": "Games for the whole crew: find your job on board, sing with the Chimera choir, and wake the fire dragon hiding in this website.",
+  "dragon_title": "The hidden fire dragon",
+  "dragon_text": "A fire dragon is hiding on every page of this website. Here's how to wake it:",
+  "dragon_steps": [
+   "Press and hold an empty spot on the page (not a link, button or picture). Mouse or finger both work.",
+   "Keep holding: the net starts juggling, then a fire dragon hatches and curls around your finger.",
+   "Flick to send it flying. Or keep holding: the page turns into deep water and the dragon follows your finger.",
+   "Let go for 2 seconds (or press Esc) to come back to the page."
+  ],
+  "dragon_note": "Nothing happens? Switch off “Stop animations” in the accessibility menu. Works in browsers with WebGL (almost all of them).",
+  "dragon_video": "Short demo: a red fire dragon hatches on the page and swims through deep water, leaving trails of fire."
  }
 }

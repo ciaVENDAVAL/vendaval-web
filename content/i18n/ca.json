@@ -10,7 +10,8 @@
    "artists": "Coneix l'equip de música i circ de la Cia. VENDAVAL: metalls, saxos, bateria, xanques, monocicle i malabars, des de Barcelona i Terrassa.",
    "workshops": "Tallers de xanques, circ, bombolles de sabó i música per a infants i persones adultes, juntament amb els nostres espectacles. Viatgem al vostre espai des de Barcelona.",
    "downloads": "Dossiers, riders tècnics, fotos de premsa i logotips de la Cia. VENDAVAL en 7 idiomes, per a la programació i la premsa.",
-   "crew": "Uneix-te a la tripulació de VENDAVAL: troba el teu nom de criatura marina i juga amb la banda."
+   "crew": "Uneix-te a la tripulació de VENDAVAL: troba el teu nom de criatura marina i juga amb la banda.",
+   "play": "Juga amb VENDAVAL: troba el teu nom de tripulant, canta amb el cor de les quimeres i desperta el drac de foc amagat al web."
   }
  },
  "nav": {
@@ -356,5 +357,19 @@
   "title": "Canta amb nosaltres!",
   "text": "Uneix-te al cor de les quimeres.",
   "cta": "Juga a VENDAVAL Chimera Opera"
+ },
+ "play": {
+  "title": "Juga amb VENDAVAL",
+  "lede": "Jocs per a tota la tripulació: descobreix la teva feina a bord, canta amb el cor de les quimeres i desperta el drac de foc amagat en aquest web.",
+  "dragon_title": "El drac de foc amagat",
+  "dragon_text": "Hi ha un drac de foc amagat a cada pàgina d'aquest web. Així el pots despertar:",
+  "dragon_steps": [
+   "Mantén premut un espai buit de la pàgina (no un enllaç, un botó o una imatge). Funciona amb el ratolí i amb el dit.",
+   "Continua prement: la xarxa comença a fer malabars i després neix un drac de foc que s'enrosca al voltant del teu dit.",
+   "Llisca ràpid i sortirà volant. O continua prement: la pàgina es converteix en aigua profunda i el drac segueix el teu dit.",
+   "Deixa anar 2 segons (o prem Esc) per tornar a la pàgina."
+  ],
+  "dragon_note": "No passa res? Desactiva «Atura les animacions» al menú d'accessibilitat. Funciona als navegadors amb WebGL (gairebé tots).",
+  "dragon_video": "Demostració breu: un drac de foc vermell neix a la pàgina i neda per l'aigua profunda deixant rastres de foc."
  }
 }

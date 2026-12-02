@@ -10,7 +10,8 @@
    "artists": "Conoce al equipo de música y circo de la Cia. VENDAVAL: metales, saxos, batería, zancos, monociclo y malabares, desde Barcelona y Terrassa.",
    "workshops": "Talleres de zancos, circo, pompas de jabón y música para la infancia y personas adultas, junto con nuestros espectáculos. Viajamos a vuestro espacio desde Barcelona.",
    "downloads": "Dosieres, riders técnicos, fotos de prensa y logotipos de la Cia. VENDAVAL en 7 idiomas, para programación y prensa.",
-   "crew": "Únete a la tripulación de VENDAVAL: encuentra tu nombre de criatura marina y juega con la banda."
+   "crew": "Únete a la tripulación de VENDAVAL: encuentra tu nombre de criatura marina y juega con la banda.",
+   "play": "Juega con VENDAVAL: encuentra tu nombre de tripulante, canta con el coro de las quimeras y despierta al dragón de fuego escondido en la web."
   }
  },
  "nav": {
@@ -356,5 +357,19 @@
   "title": "¡Canta con nosotres!",
   "text": "Únete al coro de las quimeras.",
   "cta": "Juega a VENDAVAL Chimera Opera"
+ },
+ "play": {
+  "title": "Juega con VENDAVAL",
+  "lede": "Juegos para toda la tripulación: descubre tu trabajo a bordo, canta con el coro de las quimeras y despierta al dragón de fuego escondido en esta web.",
+  "dragon_title": "El dragón de fuego escondido",
+  "dragon_text": "Hay un dragón de fuego escondido en cada página de esta web. Así puedes despertarlo:",
+  "dragon_steps": [
+   "Mantén pulsado un espacio vacío de la página (no un enlace, un botón o una imagen). Funciona con el ratón y con el dedo.",
+   "Sigue pulsando: la red empieza a hacer malabares y luego nace un dragón de fuego que se enrosca alrededor de tu dedo.",
+   "Desliza rápido y saldrá volando. O sigue pulsando: la página se convierte en agua profunda y el dragón sigue tu dedo.",
+   "Suelta 2 segundos (o pulsa Esc) para volver a la página."
+  ],
+  "dragon_note": "¿No pasa nada? Desactiva «Detener las animaciones» en el menú de accesibilidad. Funciona en navegadores con WebGL (casi todos).",
+  "dragon_video": "Demostración breve: un dragón de fuego rojo nace en la página y nada por el agua profunda dejando estelas de fuego."
  }
 }

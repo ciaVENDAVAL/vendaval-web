@@ -128,6 +128,11 @@ collections:
           widget: text
           required: false
           i18n: true
+        - name: play
+          label: Play
+          widget: text
+          required: false
+          i18n: true
         i18n: true
       i18n: true
     - name: nav
@@ -1399,6 +1404,47 @@ collections:
       - name: cta
         label: Cta
         widget: string
+        required: false
+        i18n: true
+      i18n: true
+    - name: play
+      label: Play
+      widget: object
+      collapsed: true
+      fields:
+      - name: title
+        label: Title
+        widget: string
+        required: false
+        i18n: true
+      - name: lede
+        label: Lede
+        widget: text
+        required: false
+        i18n: true
+      - name: dragon_title
+        label: Dragon title
+        widget: string
+        required: false
+        i18n: true
+      - name: dragon_text
+        label: Dragon text
+        widget: text
+        required: false
+        i18n: true
+      - name: dragon_steps
+        label: Dragon steps
+        widget: list
+        required: false
+        i18n: true
+      - name: dragon_note
+        label: Dragon note
+        widget: text
+        required: false
+        i18n: true
+      - name: dragon_video
+        label: Dragon video
+        widget: text
         required: false
         i18n: true
       i18n: true
