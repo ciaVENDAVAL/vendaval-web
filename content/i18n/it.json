@@ -10,7 +10,8 @@
    "artists": "Il gruppo di musica e circo della Cia. VENDAVAL: ottoni, sassofoni, batteria, trampoli, monociclo e giocoleria, da Barcellona e Terrassa.",
    "workshops": "Laboratori di trampoli, circo, bolle di sapone e musica per l'infanzia e per adulti, insieme ai nostri spettacoli. Veniamo da Barcellona fino al vostro spazio.",
    "downloads": "Dossier, rider tecnici, foto stampa e loghi della Cia. VENDAVAL in 7 lingue, per la programmazione e la stampa.",
-   "crew": "Unisciti alla ciurma di VENDAVAL: trova il tuo nome da creatura marina e gioca con la banda."
+   "crew": "Unisciti alla ciurma di VENDAVAL: trova il tuo nome da creatura marina e gioca con la banda.",
+   "play": "Gioca con VENDAVAL: trova il tuo nome da marinaio, canta con il coro delle chimere e risveglia il drago di fuoco nascosto nel sito."
   }
  },
  "nav": {
@@ -356,5 +357,20 @@
   "title": "Canta con noi!",
   "text": "Unisciti al coro delle chimere.",
   "cta": "Gioca a VENDAVAL Chimera Opera"
+ },
+ "play": {
+  "title": "Gioca con VENDAVAL",
+  "lede": "Giochi per tutta la ciurma: scopri il tuo ruolo a bordo, canta con il coro delle chimere e risveglia il drago di fuoco nascosto in questo sito.",
+  "dragon_title": "Il drago di fuoco nascosto",
+  "dragon_text": "In ogni pagina di questo sito si nasconde un drago di fuoco. Ecco come risvegliarlo:",
+  "dragon_steps": [
+   "Tieni premuto uno spazio vuoto della pagina (non un link, un pulsante o un'immagine). Funziona con il mouse e con il dito.",
+   "Continua a premere: la rete inizia a fare giocoleria, poi nasce un drago di fuoco che si avvolge intorno al tuo dito.",
+   "Scorri veloce e volerà via. Oppure continua a premere: la pagina diventa acqua profonda e il drago segue il tuo dito.",
+   "Lascia per 2 secondi (o premi Esc) per tornare alla pagina."
+  ],
+  "dragon_note": "Non succede niente? Disattiva «Ferma le animazioni» nel menu di accessibilità. Funziona nei browser con WebGL (quasi tutti).",
+  "dragon_video": "Breve demo: un drago di fuoco rosso nasce sulla pagina e nuota nell'acqua profonda lasciando scie di fuoco.",
+  "try": "Provalo! Tieni premuto qui"
  }
 }

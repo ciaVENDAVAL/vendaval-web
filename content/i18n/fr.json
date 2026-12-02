@@ -10,7 +10,8 @@
    "artists": "L'équipe de musique et de cirque de la Cia. VENDAVAL : cuivres, saxophones, batterie, échasses, monocycle et jonglage, depuis Barcelone et Terrassa.",
    "workshops": "Ateliers d'échasses, de cirque, de bulles de savon et de musique pour enfants et adultes, en lien avec nos spectacles. Nous venons jusqu'à votre lieu depuis Barcelone.",
    "downloads": "Dossiers, fiches techniques, photos presse et logos de la Cia. VENDAVAL en 7 langues, pour la programmation et la presse.",
-   "crew": "Rejoignez l'équipage de VENDAVAL : trouvez votre nom de créature marine et jouez avec la fanfare."
+   "crew": "Rejoignez l'équipage de VENDAVAL : trouvez votre nom de créature marine et jouez avec la fanfare.",
+   "play": "Joue avec VENDAVAL : trouve ton nom de marin, chante avec le chœur des chimères et réveille le dragon de feu caché dans le site."
   }
  },
  "nav": {
@@ -356,5 +357,20 @@
   "title": "Chante avec nous !",
   "text": "Rejoins le chœur des chimères.",
   "cta": "Jouer à VENDAVAL Chimera Opera"
+ },
+ "play": {
+  "title": "Joue avec VENDAVAL",
+  "lede": "Des jeux pour tout l'équipage : découvre ton poste à bord, chante avec le chœur des chimères et réveille le dragon de feu caché dans ce site.",
+  "dragon_title": "Le dragon de feu caché",
+  "dragon_text": "Un dragon de feu se cache sur chaque page de ce site. Voici comment le réveiller :",
+  "dragon_steps": [
+   "Appuie longuement sur un espace vide de la page (pas sur un lien, un bouton ou une image). À la souris ou au doigt.",
+   "Garde le doigt appuyé : le filet se met à jongler, puis un dragon de feu éclot et s'enroule autour de ton doigt.",
+   "Glisse d'un coup sec et il s'envole. Ou garde le doigt appuyé : la page devient eau profonde et le dragon suit ton doigt.",
+   "Lâche pendant 2 secondes (ou appuie sur Échap) pour revenir à la page."
+  ],
+  "dragon_note": "Rien ne se passe ? Désactive « Arrêter les animations » dans le menu d'accessibilité. Fonctionne dans les navigateurs avec WebGL (presque tous).",
+  "dragon_video": "Courte démo : un dragon de feu rouge éclot sur la page et nage dans l'eau profonde en laissant des traînées de feu.",
+  "try": "Essaie ! Appuie longuement ici"
  }
 }

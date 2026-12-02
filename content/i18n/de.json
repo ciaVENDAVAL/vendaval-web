@@ -10,7 +10,8 @@
    "artists": "Das Musik- und Zirkusteam der Cia. VENDAVAL: Blech, Saxofone, Schlagzeug, Stelzen, Einrad und Jonglage, aus Barcelona und Terrassa.",
    "workshops": "Workshops für Stelzen, Zirkus, Seifenblasen und Musik für Kinder und Erwachsene, zusammen mit unseren Aufführungen. Anreise aus Barcelona an den Veranstaltungsort.",
    "downloads": "Dossiers, technische Rider, Pressefotos und Logos der Cia. VENDAVAL in 7 Sprachen, für Programmverantwortliche und Presse.",
-   "crew": "Teil der VENDAVAL-Crew werden: den eigenen Meereswesen-Namen finden und mit der Band spielen."
+   "crew": "Teil der VENDAVAL-Crew werden: den eigenen Meereswesen-Namen finden und mit der Band spielen.",
+   "play": "Spielt mit VENDAVAL: Findet euren Crew-Namen, singt im Chimären-Chor und weckt den Feuerdrachen, der sich auf der Website versteckt."
   }
  },
  "nav": {
@@ -356,5 +357,20 @@
   "title": "Sing mit uns!",
   "text": "Komm in den Chimären-Chor.",
   "cta": "VENDAVAL Chimera Opera spielen"
+ },
+ "play": {
+  "title": "Spielt mit VENDAVAL",
+  "lede": "Spiele für die ganze Crew: Findet euren Posten an Bord, singt im Chimären-Chor und weckt den Feuerdrachen, der sich auf dieser Website versteckt.",
+  "dragon_title": "Der versteckte Feuerdrache",
+  "dragon_text": "Auf jeder Seite dieser Website versteckt sich ein Feuerdrache. So weckt ihr ihn:",
+  "dragon_steps": [
+   "Haltet eine leere Stelle der Seite gedrückt (keinen Link, Button und kein Bild). Mit Maus oder Finger.",
+   "Weiter gedrückt halten: Das Netz fängt an zu jonglieren, dann schlüpft ein Feuerdrache und ringelt sich um den Finger.",
+   "Schnell wischen, und er fliegt davon. Oder weiter halten: Die Seite wird zu tiefem Wasser und der Drache folgt dem Finger.",
+   "2 Sekunden loslassen (oder Esc drücken), und ihr seid zurück auf der Seite."
+  ],
+  "dragon_note": "Es passiert nichts? Schaltet „Animationen stoppen“ im Barrierefreiheitsmenü aus. Funktioniert in Browsern mit WebGL (fast alle).",
+  "dragon_video": "Kurze Demo: Ein roter Feuerdrache schlüpft auf der Seite und schwimmt durch tiefes Wasser, mit Spuren aus Feuer.",
+  "try": "Probiert's aus! Hier gedrückt halten"
  }
 }
