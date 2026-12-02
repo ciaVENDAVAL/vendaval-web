@@ -1447,6 +1447,11 @@ collections:
         widget: text
         required: false
         i18n: true
+      - name: try
+        label: Try
+        widget: string
+        required: false
+        i18n: true
       i18n: true
   - name: easy
     label: Easy read (accessibility option)

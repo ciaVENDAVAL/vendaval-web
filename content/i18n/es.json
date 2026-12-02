@@ -370,6 +370,7 @@
    "Suelta 2 segundos (o pulsa Esc) para volver a la página."
   ],
   "dragon_note": "¿No pasa nada? Desactiva «Detener las animaciones» en el menú de accesibilidad. Funciona en navegadores con WebGL (casi todos).",
-  "dragon_video": "Demostración breve: un dragón de fuego rojo nace en la página y nada por el agua profunda dejando estelas de fuego."
+  "dragon_video": "Demostración breve: un dragón de fuego rojo nace en la página y nada por el agua profunda dejando estelas de fuego.",
+  "try": "¡Pruébalo! Mantén pulsado aquí"
  }
 }

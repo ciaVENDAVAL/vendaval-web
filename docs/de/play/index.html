@@ -32,7 +32,7 @@
 <link rel="apple-touch-icon" href="../../img/apple-touch-icon.png">
 <link rel="manifest" href="../../site.webmanifest">
 <link rel="preload" href="../../fonts/bricolage-grotesque-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../../assets/style.css?v=202612022228">
+<link rel="stylesheet" href="../../assets/style.css?v=202612022235">
   <link rel="me" href="https://social.anartist.org/@bicialta">
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "PerformingGroup", "@id": "https://vendaval.cat/#org", "name": "Cia. VENDAVAL", "alternateName": "VENDAVAL", "url": "https://vendaval.cat/de/", "logo": "https://vendaval.cat/img/icon-512.png", "image": "https://vendaval.cat/og/photo-vendaval-firavapor002.jpg", "description": "Mobile Brassband mit fantastischen Figuren auf Stelzen und Einrad. Straßentheater für alle Altersgruppen, aus Barcelona und Terrassa.", "email": "VENDAVAL@anartist.org", "telephone": "+34 644 389 757", "address": {"@type": "PostalAddress", "addressLocality": "Barcelona", "addressRegion": "Catalunya", "addressCountry": "ES"}, "sameAs": ["https://www.instagram.com/vendaval.brass/", "https://www.youtube.com/@VENDAVAL.YOUTUBE", "https://social.anartist.org/@bicialta"]}, {"@type": "WebSite", "@id": "https://vendaval.cat/#web", "url": "https://vendaval.cat/", "name": "Cia. VENDAVAL", "inLanguage": ["ca", "es", "en", "de", "fr", "it", "ja"], "publisher": {"@id": "https://vendaval.cat/#org"}}]}</script>
 </head>
@@ -105,15 +105,16 @@
 </section>
 <section id="play-dragon" class="sec navy">
   <div class="wrap play-dragon">
+    <figure class="play-demo">
+      <video src="../../video/fire-dragon-demo.mp4" poster="../../video/fire-dragon-demo.webp" width="640" height="400" muted loop playsinline preload="none" aria-label="Short demo: a red fire dragon hatches on the page and swims through deep water, leaving trails of fire."></video>
+    </figure>
     <div>
       <h2>The hidden fire dragon</h2>
       <p>A fire dragon is hiding on every page of this website. Here's how to wake it:</p>
       <ol class="play-steps"><li>Press and hold an empty spot on the page (not a link, button or picture). Mouse or finger both work.</li><li>Keep holding: the net starts juggling, then a fire dragon hatches and curls around your finger.</li><li>Flick to send it flying. Or keep holding: the page turns into deep water and the dragon follows your finger.</li><li>Let go for 2 seconds (or press Esc) to come back to the page.</li></ol>
-      <p class="play-note">Nothing happens? Switch off “Stop animations” in the accessibility menu. Works in browsers with WebGL (almost all of them).</p>
+      <div class="play-try"><span aria-hidden="true">🐉</span> Try it! Touch and hold here</div>
+      <div class="play-note"><p>Nothing happens? Switch off “Stop animations” in the accessibility menu. Works in browsers with WebGL (almost all of them).</p><button type="button" class="play-a11y" aria-label="Barrierefreiheit" title="Barrierefreiheit" onclick="event.stopPropagation();var b=document.querySelector('.a11y-btn');if(b&&b.getAttribute('aria-expanded')!=='true')b.click()"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="4" r="2"/><path d="M21 9h-6v13h-2v-6h-2v6H9V9H3V7h18z"/></svg></button></div>
     </div>
-    <figure class="play-demo">
-      <video src="../../video/fire-dragon-demo.mp4" poster="../../video/fire-dragon-demo.webp" width="640" height="400" muted loop playsinline preload="none" aria-label="Short demo: a red fire dragon hatches on the page and swims through deep water, leaving trails of fire."></video>
-    </figure>
   </div>
   <script>(function(){var v=document.querySelector('.play-demo video');if(!v)return;var h=document.documentElement;
     function still(){return h.classList.contains('a11y-motion')||(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches)}
@@ -155,10 +156,10 @@
   </div>
 </div>
 <dialog class="lightbox"><button type="button" class="lb-close" aria-label="Schließen">×</button><button type="button" class="lb-nav lb-prev" aria-label="Vorheriges Foto">‹</button><img alt=""><button type="button" class="lb-nav lb-next" aria-label="Nächstes Foto">›</button></dialog>
-<script src="../../assets/site.js?v=202612022228" defer></script>
-<script src="../../assets/toys.js?v=202612022228" defer></script>
+<script src="../../assets/site.js?v=202612022235" defer></script>
+<script src="../../assets/toys.js?v=202612022235" defer></script>
 <script>window.FLUID_DRAGON={holdMs:1600}</script>
-<script src="../../assets/fluid-dragon.js?v=202612022228" defer></script>
+<script src="../../assets/fluid-dragon.js?v=202612022235" defer></script>
 <script>/* edit on the page: open any page with #edit (see static/assets/edit.js and /admin/) */try{if(location.hash==="#edit"||sessionStorage.getItem("ls-edit")){sessionStorage.setItem("ls-edit","1");
 window.LS_EDIT={repo:"ciaVENDAVAL/vendaval-web",branch:"main",base:"",lang:"de",
   files:["content/i18n/{lang}.json","content/easy/{lang}.json","content/data.json"],
@@ -166,7 +167,7 @@ window.LS_EDIT={repo:"ciaVENDAVAL/vendaval-web",branch:"main",base:"",lang:"de",
   img:{root:"/img/",source:"source-images/",slugged:true},
   pdf:{downloads:"content/data.json",path:"downloads.*.files",dir:"static/pdf/",short:["/dossier/","/rider/"],mark:"manual"},
   admin:"/admin/"};
-var s=document.createElement("script");s.type="module";s.src="/assets/edit.js?v=202612022228";document.body.appendChild(s)}
+var s=document.createElement("script");s.type="module";s.src="/assets/edit.js?v=202612022235";document.body.appendChild(s)}
 else addEventListener("hashchange",function(){if(location.hash==="#edit")location.reload()})}catch(e){}</script>
 </body>
 </html>

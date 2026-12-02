@@ -32,7 +32,7 @@
 <link rel="apple-touch-icon" href="../../img/apple-touch-icon.png">
 <link rel="manifest" href="../../site.webmanifest">
 <link rel="preload" href="../../fonts/bricolage-grotesque-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../../assets/style.css?v=202612022228">
+<link rel="stylesheet" href="../../assets/style.css?v=202612022235">
   <link rel="me" href="https://social.anartist.org/@bicialta">
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "PerformingGroup", "@id": "https://vendaval.cat/#org", "name": "Cia. VENDAVAL", "alternateName": "VENDAVAL", "url": "https://vendaval.cat/ca/", "logo": "https://vendaval.cat/img/icon-512.png", "image": "https://vendaval.cat/og/photo-vendaval-firavapor002.jpg", "description": "Banda de vents itinerant amb personatges fantàstics en xanques i monocicle. Espectacles de carrer per a tots els públics, des de Barcelona i Terrassa.", "email": "VENDAVAL@anartist.org", "telephone": "+34 644 389 757", "address": {"@type": "PostalAddress", "addressLocality": "Barcelona", "addressRegion": "Catalunya", "addressCountry": "ES"}, "sameAs": ["https://www.instagram.com/vendaval.brass/", "https://www.youtube.com/@VENDAVAL.YOUTUBE", "https://social.anartist.org/@bicialta"]}, {"@type": "WebSite", "@id": "https://vendaval.cat/#web", "url": "https://vendaval.cat/", "name": "Cia. VENDAVAL", "inLanguage": ["ca", "es", "en", "de", "fr", "it", "ja"], "publisher": {"@id": "https://vendaval.cat/#org"}}]}</script>
 </head>
@@ -105,15 +105,16 @@
 </section>
 <section id="play-dragon" class="sec navy">
   <div class="wrap play-dragon">
+    <figure class="play-demo">
+      <video src="../../video/fire-dragon-demo.mp4" poster="../../video/fire-dragon-demo.webp" width="640" height="400" muted loop playsinline preload="none" aria-label="Demostració breu: un drac de foc vermell neix a la pàgina i neda per l'aigua profunda deixant rastres de foc."></video>
+    </figure>
     <div>
       <h2>El drac de foc amagat</h2>
       <p>Hi ha un drac de foc amagat a cada pàgina d'aquest web. Així el pots despertar:</p>
       <ol class="play-steps"><li>Mantén premut un espai buit de la pàgina (no un enllaç, un botó o una imatge). Funciona amb el ratolí i amb el dit.</li><li>Continua prement: la xarxa comença a fer malabars i després neix un drac de foc que s'enrosca al voltant del teu dit.</li><li>Llisca ràpid i sortirà volant. O continua prement: la pàgina es converteix en aigua profunda i el drac segueix el teu dit.</li><li>Deixa anar 2 segons (o prem Esc) per tornar a la pàgina.</li></ol>
-      <p class="play-note">No passa res? Desactiva «Atura les animacions» al menú d'accessibilitat. Funciona als navegadors amb WebGL (gairebé tots).</p>
+      <div class="play-try"><span aria-hidden="true">🐉</span> Prova-ho! Mantén premut aquí</div>
+      <div class="play-note"><p>No passa res? Desactiva «Atura les animacions» al menú d'accessibilitat. Funciona als navegadors amb WebGL (gairebé tots).</p><button type="button" class="play-a11y" aria-label="Accessibilitat" title="Accessibilitat" onclick="event.stopPropagation();var b=document.querySelector('.a11y-btn');if(b&&b.getAttribute('aria-expanded')!=='true')b.click()"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="4" r="2"/><path d="M21 9h-6v13h-2v-6h-2v6H9V9H3V7h18z"/></svg></button></div>
     </div>
-    <figure class="play-demo">
-      <video src="../../video/fire-dragon-demo.mp4" poster="../../video/fire-dragon-demo.webp" width="640" height="400" muted loop playsinline preload="none" aria-label="Demostració breu: un drac de foc vermell neix a la pàgina i neda per l'aigua profunda deixant rastres de foc."></video>
-    </figure>
   </div>
   <script>(function(){var v=document.querySelector('.play-demo video');if(!v)return;var h=document.documentElement;
     function still(){return h.classList.contains('a11y-motion')||(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches)}
@@ -155,10 +156,10 @@
   </div>
 </div>
 <dialog class="lightbox"><button type="button" class="lb-close" aria-label="Tanca">×</button><button type="button" class="lb-nav lb-prev" aria-label="Foto anterior">‹</button><img alt=""><button type="button" class="lb-nav lb-next" aria-label="Foto següent">›</button></dialog>
-<script src="../../assets/site.js?v=202612022228" defer></script>
-<script src="../../assets/toys.js?v=202612022228" defer></script>
+<script src="../../assets/site.js?v=202612022235" defer></script>
+<script src="../../assets/toys.js?v=202612022235" defer></script>
 <script>window.FLUID_DRAGON={holdMs:1600}</script>
-<script src="../../assets/fluid-dragon.js?v=202612022228" defer></script>
+<script src="../../assets/fluid-dragon.js?v=202612022235" defer></script>
 <script>/* edit on the page: open any page with #edit (see static/assets/edit.js and /admin/) */try{if(location.hash==="#edit"||sessionStorage.getItem("ls-edit")){sessionStorage.setItem("ls-edit","1");
 window.LS_EDIT={repo:"ciaVENDAVAL/vendaval-web",branch:"main",base:"",lang:"ca",
   files:["content/i18n/{lang}.json","content/easy/{lang}.json","content/data.json"],
@@ -166,7 +167,7 @@ window.LS_EDIT={repo:"ciaVENDAVAL/vendaval-web",branch:"main",base:"",lang:"ca",
   img:{root:"/img/",source:"source-images/",slugged:true},
   pdf:{downloads:"content/data.json",path:"downloads.*.files",dir:"static/pdf/",short:["/dossier/","/rider/"],mark:"manual"},
   admin:"/admin/"};
-var s=document.createElement("script");s.type="module";s.src="/assets/edit.js?v=202612022228";document.body.appendChild(s)}
+var s=document.createElement("script");s.type="module";s.src="/assets/edit.js?v=202612022235";document.body.appendChild(s)}
 else addEventListener("hashchange",function(){if(location.hash==="#edit")location.reload()})}catch(e){}</script>
 </body>
 </html>

@@ -370,6 +370,7 @@
    "Let go for 2 seconds (or press Esc) to come back to the page."
   ],
   "dragon_note": "Nothing happens? Switch off “Stop animations” in the accessibility menu. Works in browsers with WebGL (almost all of them).",
-  "dragon_video": "Short demo: a red fire dragon hatches on the page and swims through deep water, leaving trails of fire."
+  "dragon_video": "Short demo: a red fire dragon hatches on the page and swims through deep water, leaving trails of fire.",
+  "try": "Try it! Touch and hold here"
  }
 }

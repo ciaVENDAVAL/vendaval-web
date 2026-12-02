@@ -370,6 +370,7 @@
    "Deixa anar 2 segons (o prem Esc) per tornar a la pàgina."
   ],
   "dragon_note": "No passa res? Desactiva «Atura les animacions» al menú d'accessibilitat. Funciona als navegadors amb WebGL (gairebé tots).",
-  "dragon_video": "Demostració breu: un drac de foc vermell neix a la pàgina i neda per l'aigua profunda deixant rastres de foc."
+  "dragon_video": "Demostració breu: un drac de foc vermell neix a la pàgina i neda per l'aigua profunda deixant rastres de foc.",
+  "try": "Prova-ho! Mantén premut aquí"
  }
 }

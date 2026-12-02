@@ -349,15 +349,16 @@
 </section>
 <section id="play-dragon" class="sec navy">
   <div class="wrap play-dragon">
+    <figure class="play-demo">
+      <video src="{{ R }}video/fire-dragon-demo.mp4" poster="{{ R }}video/fire-dragon-demo.webp" width="640" height="400" muted loop playsinline preload="none" aria-label="{{ P.dragon_video }}"></video>
+    </figure>
     <div>
       <h2>{{ P.dragon_title }}</h2>
       <p>{{ P.dragon_text }}</p>
       <ol class="play-steps">{% for x in P.dragon_steps %}<li>{{ x }}</li>{% endfor %}</ol>
-      <p class="play-note">{{ P.dragon_note }}</p>
+      <div class="play-try"><span aria-hidden="true">🐉</span> {{ P.try }}</div>
+      <div class="play-note"><p>{{ P.dragon_note }}</p><button type="button" class="play-a11y" aria-label="{{ t.a11y.title }}" title="{{ t.a11y.title }}" onclick="event.stopPropagation();var b=document.querySelector('.a11y-btn');if(b&&b.getAttribute('aria-expanded')!=='true')b.click()"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="4" r="2"/><path d="M21 9h-6v13h-2v-6h-2v6H9V9H3V7h18z"/></svg></button></div>
     </div>
-    <figure class="play-demo">
-      <video src="{{ R }}video/fire-dragon-demo.mp4" poster="{{ R }}video/fire-dragon-demo.webp" width="640" height="400" muted loop playsinline preload="none" aria-label="{{ P.dragon_video }}"></video>
-    </figure>
   </div>
   <script>(function(){var v=document.querySelector('.play-demo video');if(!v)return;var h=document.documentElement;
     function still(){return h.classList.contains('a11y-motion')||(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches)}
