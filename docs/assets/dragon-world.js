@@ -626,7 +626,7 @@
   // Brought to the boat by a finger it climbs in at the stern; the flag grows into a sail and the dragon blows fire into it
   // every 1.3 s. Still holding: the boat goes towards the finger. Let go: it sails on, and after 6 s the dragon flies off.
   // Touch the dragon or throw the boat: it leaves.
-  function inBoatArea(x, y) { var k = boatScale(), dx = (x - B.x) / (BOAT.hw * k * 0.5), dy = (y - B.y) / (BOAT.hh * k * 0.55); return dx * dx + dy * dy < 1; }
+  function inBoatArea(x, y) { var k = boatScale(), dx = (x - B.x) / (BOAT.hw * k * 0.62), dy = (y - B.y) / (BOAT.hh * k * 0.75); return dx * dx + dy * dy < 1; }
   function sailPose(t, jolt) {
     var s = dragon.size, k = boatScale(), L = dragon.seg(), hw = BOAT.hw * k, hh = BOAT.hh * k, f = B.face || 1, pts = [];
     var head = { x: 0.1 * hw + jolt * 6 * s, y: -0.5 * hh + Math.sin(t * 3) * 2 * s };    // at the stern, facing the sail (towards the bow)
@@ -674,7 +674,7 @@
     var free = D.ptr == null && D.mode !== 'dodge' && D.mode !== 'sail' && !B.hidden && now > (D.cool || 0);
     if (D.mode === 'sleep' && free && boatTouches()) startDodge(now);
     else if (D.mode !== 'sleep' && free && boatNear(150 * s)) startDodge(now);
-    else if (D.ptr != null && D.mode !== 'sail' && !B.hidden && now > (D.cool || 0) && boatNear(260 * s) && faceBoat() < 0.7) { dragon.breath = 0.6; D.cool = now + 1800; }
+
     if (D.mode === 'sleep') {
       var P = hangPose(dragon.t);
       for (var i = 0; i < N; i++) { dragon.p[i].x = P[i].x; dragon.p[i].y = P[i].y; }
@@ -795,7 +795,7 @@
         var q = dragon.F[i], dx = B.x - q.x, dy = B.y - q.y, d = Math.hypot(dx, dy) || 1;
         if (d < R) {
           var g = (1 - d / R) * (1 - d / R) * Math.min(dsp, 900) * 2.2;
-          if (B.ptr == null) { B.vx += dx / d * g * dt; B.vy += dy / d * g * dt; }
+          if (B.ptr == null && D.mode !== 'fly') { B.vx += dx / d * g * dt; B.vy += dy / d * g * dt; }   // a dragon flown by a finger doesn't push the boat away (so it can climb in)
           B.vr += (dx > 0 ? 1 : -1) * g * 0.006 * dt; windX += D.vx * (1 - d / R) * 0.35;
         }
       }
@@ -805,7 +805,7 @@
       var m = dragon.mouth(), hf = dragon.F[0], bx = B.x - m.x, by = B.y - m.y, bd = Math.hypot(bx, by) || 1;
       if (bd < 340 * s && (bx * hf.fx + by * hf.fy) / bd > 0.8) {
         var g2 = (1 - bd / (340 * s)) * 1600;
-        if (B.ptr == null) { B.vx += hf.fx * g2 * dt; B.vy += hf.fy * g2 * dt; }
+        if (B.ptr == null && D.mode !== 'fly') { B.vx += hf.fx * g2 * dt; B.vy += hf.fy * g2 * dt; }
         B.vr += (Math.random() - 0.5) * g2 * 0.01 * dt * 60 * dt; windX += hf.fx * g2 * 0.15;
       }
     }
