@@ -11,6 +11,13 @@
 (function () {
   'use strict';
   var html = document.documentElement, body = document.body;
+  // the world (moon, boat, fish, masks…) lives in dragon-world.js next to this file: loaded when a dragon hatches
+  var WORLD_SRC = ((document.currentScript && document.currentScript.src) || '').replace(/fluid-dragon\.js/, 'dragon-world.js'), worldAsked = false;
+  function loadWorld() {
+    if (worldAsked || window.DragonWorld || !WORLD_SRC || CFG.noWorld) return;
+    worldAsked = true; var sc = document.createElement('script'); sc.src = WORLD_SRC; sc.async = true; document.head.appendChild(sc);
+  }
+  function worldOn() { return !!(window.DragonWorld && window.DragonWorld.active); }
   if (!body || window.__fluidDragon) return;
   window.__fluidDragon = true;
   var CFG = window.FLUID_DRAGON || {};
@@ -504,7 +511,7 @@
 
   function loop(now) {
     raf = requestAnimationFrame(loop);
-    var dt = Math.min((now - last) / 1000, 1 / 30); last = now;
+    var dt = Math.min((now - last) / 1000, 1 / 15); last = now;   // slow devices keep the real speed
     if (!dt) return;
     resize();
     BG += (BG_TO - BG) * Math.min(1, dt * 2.5);
@@ -551,13 +558,14 @@
       if (now - fadeAt > 2900) { flush(); stopAll(); return; }
     }
     flush();
-    step(dt);
+    step(Math.min(dt, 1 / 20));
     render(now);
     c2.setTransform(1, 0, 0, 1, 0, 0); c2.clearRect(0, 0, fig.width, fig.height);
     if (dragon && dragon.live && dragon.F) dragon.paint(c2);
   }
 
   function startBrew(h) {
+    loadWorld();
     if (!init()) return;
     mode = 'brew'; DIS.fire = 3.2; DIS.water = 1.1; DIS.vel = 0.35; BG = BG_TO = 0; fly = null;
     brew = { id: h.id, x: h.x, y: h.y, t0: performance.now(), a: Math.random() * 6.28, hist: [[h.x, h.y, performance.now()]] };
@@ -584,7 +592,15 @@
     startFade();
   }
   function startGame() {
-    var b = brew; brew = null;
+    var b = brew;
+    if (window.DragonWorld && window.DragonWorld.start) {    // hand over to the world: same dragon, same finger
+      brew = null; html.classList.remove('fluid-hold');
+      window.DragonWorld.start({ x: b.x, y: b.y, pointerId: b.id, ang: dragon.ang, pts: dragon.p.map(function (q) { return { x: q.x, y: q.y }; }) });
+      dragon.live = false; startFade(); fadeAt = performance.now() - 1500;   // this layer fades out under the world
+      emit('game');
+      return;
+    }
+    brew = null;
     ptrs[b.id] = { x: b.x, y: b.y, kind: 'fire', h: rnd(10, 50) };
     mode = 'game'; DIS.fire = 2.8; DIS.water = 0.35; DIS.vel = 0.2; BG_TO = 1; lastPlay = performance.now();
     html.classList.remove('fluid-hold'); html.classList.add('fluid-game');
@@ -607,6 +623,7 @@
 
   var SKIP = 'input,textarea,select,option,[contenteditable],video,audio,iframe,canvas,.fluid-off,.toy-buoy,.a11y,.a11y-panel,.lightbox,[role="slider"]';
   addEventListener('pointerdown', function (e) {
+    if (worldOn()) return;
     if (mode === 'game') {
       var q = ptrs[e.pointerId] = { x: e.clientX, y: e.clientY, kind: Math.random() < 0.5 ? 'fire' : 'water', h: rnd(0, 50) };
       put(e.clientX, e.clientY, 20, q.kind === 'fire' ? fire(q.h, 0.8) : water(1.8), rnd(-500, 500), rnd(-500, 500));

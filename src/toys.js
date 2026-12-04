@@ -4,7 +4,7 @@
 // 3 A lifebuoy floats around the back-to-top button; flick it to throw it; when it stops it fades out and reappears on the button.
 (function () {
   var root = document.documentElement;
-  function off() { return root.classList.contains('a11y-motion'); }
+  function off() { return root.classList.contains('a11y-motion') || root.classList.contains('fluid-game'); }   // also off while the dragon's world is open
   var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   var layer = document.createElement('div');
