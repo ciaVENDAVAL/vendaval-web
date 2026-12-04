@@ -361,16 +361,52 @@
  "play": {
   "title": "Play with VENDAVAL",
   "lede": "Games for the whole crew: find your job on board, sing with the Chimera choir, and wake the fire dragon hiding in this website.",
-  "dragon_title": "The hidden fire dragon",
-  "dragon_text": "A fire dragon is hiding on every page of this website. Here's how to wake it:",
+  "dragon_title": "The fire dragon and its world",
+  "dragon_text": "A fire dragon hides on every page of this website, and behind it, a whole world of sea. Here's how to get in:",
   "dragon_steps": [
-   "Press and hold an empty spot on the page (not a link, button or picture). Mouse or finger both work.",
+   "Touch and hold an empty spot on the page (not a link, a button or a picture). It works with a mouse and with a finger.",
    "Keep holding: the net starts juggling, then a fire dragon hatches and curls around your finger.",
-   "Flick to send it flying. Or keep holding: the page turns into deep water and the dragon follows your finger.",
-   "Let go for 2 seconds (or press Esc) to come back to the page."
+   "Flick and it flies off. Or keep holding: the dragon's world opens. The fish arrive first, then the moon, and finally the boat.",
+   "The world stays while you play. After 7 seconds without a touch, you're back on the page."
   ],
   "dragon_note": "Nothing happens? Switch off “Stop animations” in the accessibility menu. Works in browsers with WebGL (almost all of them).",
   "dragon_video": "Short demo: a red fire dragon hatches on the page and swims through deep water, leaving trails of fire.",
-  "try": "Try it! Touch and hold here"
+  "try": "Try it! Touch and hold here",
+  "world_title": "What you'll find",
+  "world_text": "Several people can play at once on the same screen, each with a finger.",
+  "world": [
+   {
+    "a": "The dragon",
+    "b": "Touch it and it follows your finger, a little behind. Let go and it glides, hovers in the air and after a while goes to sleep hanging upside down at the top right."
+   },
+   {
+    "a": "The boat",
+    "b": "The one from our logo, like a ghost ship in the fog. Drag it or throw it hard: it bounces off the edges. Bring the dragon to it with your finger and it climbs in, the flag becomes a sail and the dragon breathes fire into it to push the boat towards your finger."
+   },
+   {
+    "a": "The moon and the sun",
+    "b": "Touch the moon and it follows you slowly; two fingers make it bigger. Throw it off the screen and the sun rises on the other side: it's daytime. Throw the sun and night comes back."
+   },
+   {
+    "a": "The Imaginary Friend",
+    "b": "Lives on the moon and is very small: make the moon bigger to see it properly. Drag it and it walks round the moon. Sail the boat past and it climbs in; throw the boat and it falls out, then goes back to the moon."
+   },
+   {
+    "a": "The fish",
+    "b": "Shoals of colourful fish swim by now and then. Touch one and the shoal follows you. Head for them with the dragon or the boat and they take fright and flee."
+   },
+   {
+    "a": "The masks",
+    "b": "Throw the boat against an edge and sometimes masks fall out: Capità Mussolgat, Rata Punk and Comandant Fregui Miau. Take one to the dragon and it does that character's act: it dances, plays the bass drum in the boat while the fish dance a routine, or balances on a unicycle on a rope. Then it burns the mask with its fire."
+   },
+   {
+    "a": "The little dragons",
+    "b": "Tap the water briefly and an egg appears: a little dragon hatches and follows the big one. Now and then one gets lost, and if a swirl or the boat hits one, it flies away."
+   },
+   {
+    "a": "The swirls",
+    "b": "Swipe across the water: each new touch paints swirls in another colour and gives a little push to whatever it meets."
+   }
+  ]
  }
 }

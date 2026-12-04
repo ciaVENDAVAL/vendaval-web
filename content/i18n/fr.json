@@ -361,16 +361,52 @@
  "play": {
   "title": "Joue avec VENDAVAL",
   "lede": "Des jeux pour tout l'équipage : découvre ton poste à bord, chante avec le chœur des chimères et réveille le dragon de feu caché dans ce site.",
-  "dragon_title": "Le dragon de feu caché",
-  "dragon_text": "Un dragon de feu se cache sur chaque page de ce site. Voici comment le réveiller :",
+  "dragon_title": "Le dragon de feu et son monde",
+  "dragon_text": "Sur chaque page de ce site se cache un dragon de feu, et derrière lui, tout un monde marin. Voici comment y entrer :",
   "dragon_steps": [
-   "Appuie longuement sur un espace vide de la page (pas sur un lien, un bouton ou une image). À la souris ou au doigt.",
+   "Appuie longuement sur un espace vide de la page (pas un lien, un bouton ou une image). Ça marche avec la souris et avec le doigt.",
    "Garde le doigt appuyé : le filet se met à jongler, puis un dragon de feu éclot et s'enroule autour de ton doigt.",
-   "Glisse d'un coup sec et il s'envole. Ou garde le doigt appuyé : la page devient eau profonde et le dragon suit ton doigt.",
-   "Lâche pendant 2 secondes (ou appuie sur Échap) pour revenir à la page."
+   "Glisse vite et il s'envole. Ou garde le doigt appuyé : le monde du dragon s'ouvre. D'abord arrivent les poissons, puis la lune et enfin la barque.",
+   "Le monde reste tant que tu joues. Après 7 secondes sans rien toucher, tu reviens à la page."
   ],
   "dragon_note": "Rien ne se passe ? Désactive « Arrêter les animations » dans le menu d'accessibilité. Fonctionne dans les navigateurs avec WebGL (presque tous).",
   "dragon_video": "Courte démo : un dragon de feu rouge éclot sur la page et nage dans l'eau profonde en laissant des traînées de feu.",
-  "try": "Essaie ! Appuie longuement ici"
+  "try": "Essaie ! Appuie longuement ici",
+  "world_title": "Ce que tu y trouveras",
+  "world_text": "Plusieurs personnes peuvent jouer en même temps sur le même écran, chacune avec son doigt.",
+  "world": [
+   {
+    "a": "Le dragon",
+    "b": "Touche-le et il suit ton doigt, un peu en retard. Lâche-le : il plane, reste suspendu en l'air et finit par aller dormir la tête en bas, en haut à droite."
+   },
+   {
+    "a": "La barque",
+    "b": "Celle de notre logo, comme un vaisseau fantôme dans la brume. Fais-la glisser ou lance-la fort : elle rebondit sur les bords. Amène le dragon jusqu'à elle avec ton doigt : il monte à bord, le drapeau devient une voile et le dragon y souffle du feu pour faire avancer la barque vers ton doigt."
+   },
+   {
+    "a": "La lune et le soleil",
+    "b": "Touche la lune et elle te suit lentement ; avec deux doigts, tu l'agrandis. Lance-la hors de l'écran et le soleil se lève de l'autre côté : il fait jour. Lance le soleil et la nuit revient."
+   },
+   {
+    "a": "L'Amigui Imaginari",
+    "b": "Il vit sur la lune et il est tout petit : agrandis la lune pour bien le voir. Fais-le glisser et il fait le tour de la lune. Si la barque passe, il monte dedans ; si tu lances la barque, il tombe, puis retourne sur la lune."
+   },
+   {
+    "a": "Les poissons",
+    "b": "Des bancs de poissons colorés passent de temps en temps. Touche un poisson et le banc te suit. Si tu fonces sur eux avec le dragon ou la barque, ils prennent peur et s'enfuient."
+   },
+   {
+    "a": "Les masques",
+    "b": "Quand tu lances la barque contre un bord, des masques tombent parfois : le Capità Mussolgat, la Rata Punk et le Comandant Fregui Miau. Apporte-les au dragon et il fait son numéro : il danse, joue de la grosse caisse dans la barque pendant que les poissons font une chorégraphie, ou fait de l'équilibre en monocycle sur une corde. Ensuite, il brûle le masque avec son feu."
+   },
+   {
+    "a": "Les petits dragons",
+    "b": "Touche l'eau un instant et un œuf apparaît : un petit dragon en sort et suit le grand. De temps en temps, l'un d'eux se perd, et si un tourbillon ou la barque le touche, il s'envole."
+   },
+   {
+    "a": "Les tourbillons",
+    "b": "Glisse le doigt sur l'eau : chaque nouveau toucher peint des tourbillons d'une autre couleur et pousse un peu tout ce qu'il rencontre."
+   }
+  ]
  }
 }

@@ -361,16 +361,52 @@
  "play": {
   "title": "Gioca con VENDAVAL",
   "lede": "Giochi per tutta la ciurma: scopri il tuo ruolo a bordo, canta con il coro delle chimere e risveglia il drago di fuoco nascosto in questo sito.",
-  "dragon_title": "Il drago di fuoco nascosto",
-  "dragon_text": "In ogni pagina di questo sito si nasconde un drago di fuoco. Ecco come risvegliarlo:",
+  "dragon_title": "Il drago di fuoco e il suo mondo",
+  "dragon_text": "In ogni pagina di questo sito si nasconde un drago di fuoco, e dietro di lui un intero mondo di mare. Ecco come entrarci:",
   "dragon_steps": [
    "Tieni premuto uno spazio vuoto della pagina (non un link, un pulsante o un'immagine). Funziona con il mouse e con il dito.",
    "Continua a premere: la rete inizia a fare giocoleria, poi nasce un drago di fuoco che si avvolge intorno al tuo dito.",
-   "Scorri veloce e volerà via. Oppure continua a premere: la pagina diventa acqua profonda e il drago segue il tuo dito.",
-   "Lascia per 2 secondi (o premi Esc) per tornare alla pagina."
+   "Scorri veloce e volerà via. Oppure continua a premere: si apre il mondo del drago. Prima arrivano i pesci, poi la luna e infine la barca.",
+   "Il mondo resta finché giochi. Dopo 7 secondi senza toccare nulla, torni alla pagina."
   ],
   "dragon_note": "Non succede niente? Disattiva «Ferma le animazioni» nel menu di accessibilità. Funziona nei browser con WebGL (quasi tutti).",
   "dragon_video": "Breve demo: un drago di fuoco rosso nasce sulla pagina e nuota nell'acqua profonda lasciando scie di fuoco.",
-  "try": "Provalo! Tieni premuto qui"
+  "try": "Provalo! Tieni premuto qui",
+  "world_title": "Cosa troverai",
+  "world_text": "Più persone possono giocare insieme sullo stesso schermo, ognuna con il proprio dito.",
+  "world": [
+   {
+    "a": "Il drago",
+    "b": "Toccalo e segue il tuo dito, un po' più indietro. Se lo lasci, plana, resta sospeso in aria e dopo un po' va a dormire appeso a testa in giù, in alto a destra."
+   },
+   {
+    "a": "La barca",
+    "b": "Quella del nostro logo, come una nave fantasma nella nebbia. Trascinala o lanciala con forza: rimbalza sui bordi. Se ci porti il drago con il dito, sale a bordo, la bandiera diventa una vela e il drago ci soffia dentro il fuoco per spingere la barca verso il tuo dito."
+   },
+   {
+    "a": "La luna e il sole",
+    "b": "Tocca la luna e ti segue piano; con due dita la fai più grande. Lanciala fuori dallo schermo e il sole sorge dall'altra parte: si fa giorno. Lancia il sole e torna la notte."
+   },
+   {
+    "a": "L'Amigui Imaginari",
+    "b": "Vive sulla luna ed è piccolissimo: ingrandisci la luna per vederlo bene. Trascinalo e fa il giro della luna. Se ci passi con la barca, sale a bordo; se lanci la barca, cade e torna sulla luna."
+   },
+   {
+    "a": "I pesci",
+    "b": "Ogni tanto passano banchi di pesci colorati. Tocca un pesce e il banco ti segue. Se ti avvicini con il drago o con la barca, si spaventano e scappano."
+   },
+   {
+    "a": "Le maschere",
+    "b": "Quando lanci la barca contro un bordo, a volte cadono delle maschere: il Capità Mussolgat, la Rata Punk e il Comandant Fregui Miau. Portale al drago e fa il suo numero: balla, suona la grancassa sulla barca mentre i pesci fanno una coreografia, oppure fa equilibrismo in monociclo su una corda. Poi brucia la maschera con il suo fuoco."
+   },
+   {
+    "a": "I draghetti",
+    "b": "Tocca l'acqua per un attimo e compare un uovo: ne esce un draghetto che segue il drago. Ogni tanto qualcuno si perde, e se un vortice o la barca lo colpiscono, vola via."
+   },
+   {
+    "a": "I vortici",
+    "b": "Fai scorrere il dito sull'acqua: ogni nuovo tocco dipinge vortici di un altro colore e dà una piccola spinta a tutto ciò che incontra."
+   }
+  ]
  }
 }

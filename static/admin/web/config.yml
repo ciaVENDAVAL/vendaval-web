@@ -1452,6 +1452,34 @@ collections:
         widget: string
         required: false
         i18n: true
+      - name: world_title
+        label: World title
+        widget: string
+        required: false
+        i18n: true
+      - name: world_text
+        label: World text
+        widget: text
+        required: false
+        i18n: true
+      - name: world
+        label: World
+        widget: list
+        collapsed: true
+        fields:
+        - name: a
+          label: Column 1
+          widget: string
+          required: false
+          i18n: true
+        - name: b
+          label: Column 2
+          widget: text
+          required: false
+          i18n: true
+        summary: '{{fields.a}} · {{fields.b}}'
+        required: false
+        i18n: true
       i18n: true
   - name: easy
     label: Easy read (accessibility option)

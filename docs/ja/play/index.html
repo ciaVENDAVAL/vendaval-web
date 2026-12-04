@@ -32,7 +32,7 @@
 <link rel="apple-touch-icon" href="../../img/apple-touch-icon.png">
 <link rel="manifest" href="../../site.webmanifest">
 <link rel="preload" href="../../fonts/bricolage-grotesque-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../../assets/style.css?v=202612041133">
+<link rel="stylesheet" href="../../assets/style.css?v=202612042052">
   <link rel="me" href="https://social.anartist.org/@bicialta">
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "PerformingGroup", "@id": "https://vendaval.cat/#org", "name": "Cia. VENDAVAL", "alternateName": "VENDAVAL", "url": "https://vendaval.cat/ja/", "logo": "https://vendaval.cat/img/icon-512.png", "image": "https://vendaval.cat/og/photo-vendaval-firavapor002.jpg", "description": "竹馬と一輪車のファンタジーなキャラクターと練り歩くブラスバンド。バルセロナとタラサから、すべての年齢の方に向けたストリートパフォーマンス。", "email": "VENDAVAL@anartist.org", "telephone": "+34 644 389 757", "address": {"@type": "PostalAddress", "addressLocality": "Barcelona", "addressRegion": "Catalunya", "addressCountry": "ES"}, "sameAs": ["https://www.instagram.com/vendaval.brass/", "https://www.youtube.com/@vendaval.youtube", "https://social.anartist.org/@bicialta"]}, {"@type": "WebSite", "@id": "https://vendaval.cat/#web", "url": "https://vendaval.cat/", "name": "Cia. VENDAVAL", "inLanguage": ["ca", "es", "en", "de", "fr", "it", "ja"], "publisher": {"@id": "https://vendaval.cat/#org"}}]}</script>
 </head>
@@ -109,12 +109,14 @@
       <video src="../../video/fire-dragon-demo.mp4" poster="../../video/fire-dragon-demo.webp" width="640" height="400" muted loop playsinline preload="none" aria-label="短いデモ：赤い火のドラゴンがページに生まれ、火の跡を残しながら深い海を泳ぎます。"></video>
     </figure>
     <div>
-      <h2>かくれた火のドラゴン</h2>
-      <p>このサイトのどのページにも、火のドラゴンがかくれています。起こし方：</p>
-      <ol class="play-steps"><li>ページの何もないところを長押しします（リンク・ボタン・画像の上ではなく）。マウスでも指でもOK。</li><li>そのまま押し続けると、網がジャグリングを始め、火のドラゴンが生まれて指にからみつきます。</li><li>すばやくはじくと飛んでいきます。さらに押し続けると、ページが深い海に変わり、ドラゴンが指についてきます。</li><li>2秒間はなす（またはEscキー）と、ページにもどります。</li></ol>
+      <h2>火のドラゴンとその世界</h2>
+      <p>このサイトのどのページにも火のドラゴンがかくれていて、その向こうには海の世界が広がっています。入り方はこちら：</p>
+      <ol class="play-steps"><li>ページの何もないところを長押しします（リンク、ボタン、画像以外）。マウスでも指でもできます。</li><li>そのまま押し続けると、網がジャグリングを始め、火のドラゴンが生まれて指にからみつきます。</li><li>すばやくはらうとドラゴンは飛んでいきます。押し続けると、ドラゴンの世界が開きます。最初に魚、次に月、最後に舟がやってきます。</li><li>遊んでいるあいだ、世界はそのまま。7秒間どこにもさわらないと、ページにもどります。</li></ol>
       <div class="play-try"><span aria-hidden="true">🐉</span> やってみよう！ここを長押し</div>
       <div class="play-note"><p>何も起きない？アクセシビリティメニューの「アニメーションを止める」をオフにしてください。WebGL対応ブラウザ（ほぼすべて）で動きます。</p><button type="button" class="play-a11y" aria-label="アクセシビリティ" title="アクセシビリティ" onclick="event.stopPropagation();var b=document.querySelector('.a11y-btn');if(b&&b.getAttribute('aria-expanded')!=='true')b.click()"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="4" r="2"/><path d="M21 9h-6v13h-2v-6h-2v6H9V9H3V7h18z"/></svg></button></div>
-    </div>
+<h3 class="play-world-h">世界にあるもの</h3>
+      <p>同じ画面で何人もいっしょに遊べます。一人ひとりが自分の指で。</p>
+      <dl class="play-world"><div><dt>ドラゴン</dt><dd>さわると、少しおくれて指についてきます。はなすと滑空し、空中にとどまって、しばらくすると右上で逆さまにぶら下がって眠ります。</dd></div><div><dt>舟</dt><dd>ロゴの舟が、霧の中の幽霊船のように浮かんでいます。ドラッグしたり強く投げたりすると、画面のふちではね返ります。指でドラゴンを舟まで連れていくと乗りこみ、旗が帆になって、ドラゴンが火を吹きこみ、舟を指のほうへ進めます。</dd></div><div><dt>月と太陽</dt><dd>月にさわると、ゆっくりついてきます。二本の指で大きくできます。画面の外へ投げると反対側から太陽がのぼり、昼になります。太陽を投げると夜がもどります。</dd></div><div><dt>想像上の友達</dt><dd>月に住んでいて、とても小さいので、月を大きくするとよく見えます。ドラッグすると月のまわりを歩きます。舟が通ると乗りこみ、舟を投げると落ちて、また月にもどります。</dd></div><div><dt>魚</dt><dd>ときどき色とりどりの魚の群れが通ります。一匹にさわると群れがついてきます。ドラゴンや舟で近づくと、こわがって逃げていきます。</dd></div><div><dt>仮面</dt><dd>舟を画面のふちに投げつけると、ときどき仮面が落ちます：Capità Mussolgat、Rata Punk、Comandant Fregui Miau。ドラゴンのところへ運ぶと、そのキャラクターの出しものを見せます。おどったり、魚たちがダンスをするあいだ舟の上で大太鼓をたたいたり、ロープの上で一輪車のバランス芸をしたり。そのあと、火で仮面を燃やします。</dd></div><div><dt>子ドラゴン</dt><dd>水を軽くタップすると卵があらわれ、子ドラゴンが生まれて大きなドラゴンについていきます。ときどき迷子になる子もいて、うずや舟が当たると飛んでいってしまいます。</dd></div><div><dt>うず</dt><dd>水の上を指でなぞると、さわるたびにちがう色のうずが描かれ、ふれたものを少しずつ押していきます。</dd></div></dl>    </div>
   </div>
   <script>(function(){var v=document.querySelector('.play-demo video');if(!v)return;var h=document.documentElement;
     function still(){return h.classList.contains('a11y-motion')||(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches)}
@@ -156,10 +158,10 @@
   </div>
 </div>
 <dialog class="lightbox"><button type="button" class="lb-close" aria-label="閉じる">×</button><button type="button" class="lb-nav lb-prev" aria-label="前の写真">‹</button><img alt=""><button type="button" class="lb-nav lb-next" aria-label="次の写真">›</button></dialog>
-<script src="../../assets/site.js?v=202612041133" defer></script>
-<script src="../../assets/toys.js?v=202612041133" defer></script>
+<script src="../../assets/site.js?v=202612042052" defer></script>
+<script src="../../assets/toys.js?v=202612042052" defer></script>
 <script>window.FLUID_DRAGON={holdMs:1600}</script>
-<script src="../../assets/fluid-dragon.js?v=202612041133" defer></script>
+<script src="../../assets/fluid-dragon.js?v=202612042052" defer></script>
 <script>/* edit on the page: open any page with #edit (see static/assets/edit.js and /admin/) */try{if(location.hash==="#edit"||sessionStorage.getItem("ls-edit")){sessionStorage.setItem("ls-edit","1");
 window.LS_EDIT={repo:"ciaVENDAVAL/vendaval-web",branch:"main",base:"",lang:"ja",
   files:["content/i18n/{lang}.json","content/easy/{lang}.json","content/data.json"],
@@ -167,7 +169,7 @@ window.LS_EDIT={repo:"ciaVENDAVAL/vendaval-web",branch:"main",base:"",lang:"ja",
   img:{root:"/img/",source:"source-images/",slugged:true},
   pdf:{downloads:"content/data.json",path:"downloads.*.files",dir:"static/pdf/",short:["/dossier/","/rider/"],mark:"manual"},
   admin:"/admin/"};
-var s=document.createElement("script");s.type="module";s.src="/assets/edit.js?v=202612041133";document.body.appendChild(s)}
+var s=document.createElement("script");s.type="module";s.src="/assets/edit.js?v=202612042052";document.body.appendChild(s)}
 else addEventListener("hashchange",function(){if(location.hash==="#edit")location.reload()})}catch(e){}</script>
 </body>
 </html>

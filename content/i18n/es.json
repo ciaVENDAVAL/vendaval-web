@@ -361,16 +361,52 @@
  "play": {
   "title": "Juega con VENDAVAL",
   "lede": "Juegos para toda la tripulación: descubre tu trabajo a bordo, canta con el coro de las quimeras y despierta al dragón de fuego escondido en esta web.",
-  "dragon_title": "El dragón de fuego escondido",
-  "dragon_text": "Hay un dragón de fuego escondido en cada página de esta web. Así puedes despertarlo:",
+  "dragon_title": "El dragón de fuego y su mundo",
+  "dragon_text": "En cada página de esta web hay un dragón de fuego escondido, y detrás de él, todo un mundo de mar. Así entras en él:",
   "dragon_steps": [
    "Mantén pulsado un espacio vacío de la página (no un enlace, un botón o una imagen). Funciona con el ratón y con el dedo.",
    "Sigue pulsando: la red empieza a hacer malabares y luego nace un dragón de fuego que se enrosca alrededor de tu dedo.",
-   "Desliza rápido y saldrá volando. O sigue pulsando: la página se convierte en agua profunda y el dragón sigue tu dedo.",
-   "Suelta 2 segundos (o pulsa Esc) para volver a la página."
+   "Desliza rápido y saldrá volando. O sigue pulsando: se abre el mundo del dragón. Primero llegan los peces, luego la luna y al final la barca.",
+   "El mundo se queda mientras juegas. Tras 7 segundos sin tocar nada, vuelves a la página."
   ],
   "dragon_note": "¿No pasa nada? Desactiva «Detener las animaciones» en el menú de accesibilidad. Funciona en navegadores con WebGL (casi todos).",
   "dragon_video": "Demostración breve: un dragón de fuego rojo nace en la página y nada por el agua profunda dejando estelas de fuego.",
-  "try": "¡Pruébalo! Mantén pulsado aquí"
+  "try": "¡Pruébalo! Mantén pulsado aquí",
+  "world_title": "Qué encontrarás",
+  "world_text": "Pueden jugar varias personas a la vez en la misma pantalla, cada una con su dedo.",
+  "world": [
+   {
+    "a": "El dragón",
+    "b": "Tócalo y te sigue el dedo, un poco por detrás. Si lo sueltas, planea, se queda suspendido en el aire y al rato se va a dormir colgado boca abajo, arriba a la derecha."
+   },
+   {
+    "a": "La barca",
+    "b": "La del logotipo, como un barco fantasma entre la niebla. Arrástrala o lánzala con fuerza: rebota en los bordes. Si llevas al dragón hasta ella con el dedo, se sube, la bandera se convierte en vela y el dragón sopla fuego para que la barca avance hacia tu dedo."
+   },
+   {
+    "a": "La luna y el sol",
+    "b": "Toca la luna y te sigue despacio; con dos dedos la haces más grande. Lánzala fuera de la pantalla y sale el sol por el otro lado: se hace de día. Lanza el sol y vuelve la noche."
+   },
+   {
+    "a": "El Amigui Imaginari",
+    "b": "Vive en la luna y es muy pequeño: agranda la luna para verlo bien. Arrástralo y da la vuelta a la luna. Si pasas la barca, se sube; si lanzas la barca, se cae, y vuelve a la luna."
+   },
+   {
+    "a": "Los peces",
+    "b": "Bancos de peces de colores pasan de vez en cuando. Toca uno y el banco te sigue. Si vas hacia ellos con el dragón o la barca, se asustan y huyen."
+   },
+   {
+    "a": "Las máscaras",
+    "b": "Cuando lanzas la barca contra un borde, a veces caen máscaras: el Capità Mussolgat, la Rata Punk y el Comandant Fregui Miau. Llévalas al dragón y hace su número: baila, toca el bombo en la barca mientras los peces hacen una coreografía, o hace equilibrios en monociclo sobre una cuerda. Después quema la máscara con su fuego."
+   },
+   {
+    "a": "Los dragoncitos",
+    "b": "Toca el agua un momento y aparece un huevo: sale un dragoncito que sigue al dragón. De vez en cuando alguno se pierde, y si un remolino o la barca lo tocan, se va volando."
+   },
+   {
+    "a": "Los remolinos",
+    "b": "Desliza el dedo por el agua: cada toque nuevo pinta remolinos de otro color y empuja un poco todo lo que encuentra."
+   }
+  ]
  }
 }

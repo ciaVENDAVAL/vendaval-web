@@ -358,6 +358,9 @@
       <ol class="play-steps">{% for x in P.dragon_steps %}<li>{{ x }}</li>{% endfor %}</ol>
       <div class="play-try"><span aria-hidden="true">🐉</span> {{ P.try }}</div>
       <div class="play-note"><p>{{ P.dragon_note }}</p><button type="button" class="play-a11y" aria-label="{{ t.a11y.title }}" title="{{ t.a11y.title }}" onclick="event.stopPropagation();var b=document.querySelector('.a11y-btn');if(b&&b.getAttribute('aria-expanded')!=='true')b.click()"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="4" r="2"/><path d="M21 9h-6v13h-2v-6h-2v6H9V9H3V7h18z"/></svg></button></div>
+      {% if P.world %}<h3 class="play-world-h">{{ P.world_title }}</h3>
+      <p>{{ P.world_text }}</p>
+      <dl class="play-world">{% for it in P.world %}<div><dt>{{ it.a }}</dt><dd>{{ it.b }}</dd></div>{% endfor %}</dl>{% endif %}
     </div>
   </div>
   <script>(function(){var v=document.querySelector('.play-demo video');if(!v)return;var h=document.documentElement;
