@@ -628,15 +628,23 @@
   // Touch the dragon or throw the boat: it leaves.
   function inBoatArea(x, y) { var k = boatScale(), dx = (x - B.x) / (BOAT.hw * k * 0.62), dy = (y - B.y) / (BOAT.hh * k * 0.75); return dx * dx + dy * dy < 1; }
   function sailPose(t, jolt) {
-    var s = dragon.size, k = boatScale(), L = dragon.seg(), hw = BOAT.hw * k, hh = BOAT.hh * k, f = B.face || 1, pts = [];
-    var head = { x: 0.1 * hw + jolt * 6 * s, y: -0.5 * hh + Math.sin(t * 3) * 2 * s };    // at the stern, facing the sail (towards the bow)
-    for (var i = 0; i < N; i++) {
-      var q;
-      if (i <= 3) q = { x: head.x + i * L * 0.9, y: head.y + i * 0.5 * s };                                   // neck level, head forward
-      else if (i <= 8) { var u = (i - 3) / 5, x3 = head.x + 3 * L * 0.9; q = { x: x3 + (0.4 * hw - x3) * u, y: head.y + (-0.05 * hh - head.y) * Math.sin(u * Math.PI / 2) }; }
-      else if (i <= 12) { var v = (i - 8) / 4; q = { x: 0.4 * hw + v * 0.08 * hw, y: -0.05 * hh + v * 0.07 * hh }; }
-      else { var j = i - 12; q = { x: 0.48 * hw + j * L * 0.5, y: 0.02 * hh + j * L * 0.75 + Math.sin(t * 2.5 - j * 0.6) * j * 1.2 * s }; }   // tail over the stern
-      var r = rot(q.x * f, q.y, B.rot); pts.push({ x: B.x + r.x, y: B.y + r.y });
+    // built joint by joint like a real body: from the head backwards, every joint turns at most 0.2 rad (the body's limit is
+    // 2π / 25 ≈ 0.25): head held up looking at the sail, neck down into the boat, along the keel, the tail hangs over the stern
+    var s = dragon.size, k = boatScale(), L = dragon.seg(), hw = BOAT.hw * k, hh = BOAT.hh * k, f = B.face || 1;
+    var plan = [[1, 0.15], [8, 1.35], [6, 0.0], [99, 1.15]], local = [{ x: 0, y: 0 }], hd = 0.15, seg = 0, left = plan[0][0];   // head held up, neck down into the hull
+    for (var i = 1; i < N; i++) {
+      while (left <= 0 && seg < plan.length - 1) { seg++; left = plan[seg][0]; }
+      left--;
+      var target = plan[seg][1] + (seg === 3 ? Math.sin(t * 2.5 - i * 0.5) * 0.12 : 0);   // the tail sways
+      hd += clamp(target - hd, -0.2, 0.2);
+      var q = local[i - 1]; local.push({ x: q.x + Math.cos(hd) * L, y: q.y + Math.sin(hd) * L });
+    }
+    var key = local[12], ox = 0.2 * hw - key.x, oy = 0.0 * hh - key.y, pts = [];   // middle of the body inside the hull
+    for (var j = 0; j < N; j++) {
+      var lx = local[j].x + ox, ly = local[j].y + oy;
+      if (j < 3) lx += jolt * 5 * s * (1 - j / 3);             // the head jerks forward with each blast
+      ly += j < 3 ? Math.sin(t * 3) * 1.5 * s : 0;
+      var r = rot(lx * f, ly, B.rot); pts.push({ x: B.x + r.x, y: B.y + r.y });
     }
     return pts;
   }
@@ -648,14 +656,24 @@
     D.mode = 'coast'; D.hd = (vx || vy) ? Math.atan2(vy, vx) : -Math.PI / 2; D.sp = Math.max(260 * scale(), Math.hypot(vx || 0, vy || 0));
     D.lastTouch = now; D.sailCool = now + 3000; dragon.nextBreath = 1.5;
   }
+  function limitBend(mx) {                                   // walk from the head: each joint turns at most mx, segment lengths kept
+    var p = dragon.p, L = dragon.seg(), prev = Math.atan2(p[1].y - p[0].y, p[1].x - p[0].x);
+    for (var i = 1; i < N; i++) {
+      var a = Math.atan2(p[i].y - p[i - 1].y, p[i].x - p[i - 1].x);
+      if (i > 1) { var d = Math.atan2(Math.sin(a - prev), Math.cos(a - prev)); a = prev + clamp(d, -mx, mx); }
+      p[i].x = p[i - 1].x + Math.cos(a) * L; p[i].y = p[i - 1].y + Math.sin(a) * L; prev = a; }
+  }
   function sailUpdate(dt, now) {
     var s = scale(); D.st += dt; D.vx = D.vy = 0; D.sp = 0;
+    dragon.size += (s * 0.72 - dragon.size) * Math.min(1, dt * 3);   // a bit smaller in the boat
     var P = sailPose(dragon.t, D.jolt), u = ease(Math.min(1, D.st / 0.45));
     for (var i = 0; i < N; i++) { dragon.p[i].x = D.from[i].x + (P[i].x - D.from[i].x) * u; dragon.p[i].y = D.from[i].y + (P[i].y - D.from[i].y) * u; }
+    limitBend(0.22);                                         // never a broken neck, also while morphing or turning round
     var pp = D.ptr != null ? ptrs[D.ptr] : null;
     if (pp) {                                                // steer: the boat goes towards the finger
       D.sailLast = now; var dx = pp.x - B.x, dy = pp.y - B.y, d = Math.hypot(dx, dy);
-      if (d > 40 * s) { D.sx = dx / d; D.sy = dy / d; if (Math.abs(dx) > 30 * s) B.face = dx < 0 ? 1 : -1; }
+      if (d > 40 * s) { D.sx = dx / d; D.sy = dy / d; if (Math.abs(dx) > 30 * s) { var nf = dx < 0 ? 1 : -1;
+        if (nf !== B.face) { B.face = nf; D.from = dragon.p.map(function (q) { return { x: q.x, y: q.y }; }); D.st = Math.min(D.st, 0); } } }
     }
     D.blowT -= dt; D.jolt = Math.max(0, D.jolt - dt * 3);
     if (D.blowT <= 0 && D.st > 0.45) {                       // a blast of fire into the sail
