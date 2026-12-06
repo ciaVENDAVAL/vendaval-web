@@ -250,3 +250,5 @@ html[lang=ja] :is(h1,h2,h3,h4,.sub-title,.hero2-where,.btn,#nav>ul a,.langs summ
 html[lang=ja] :is(h1,h2,h3){font-weight:800;letter-spacing:0;line-height:1.2}
 html[lang=ja] :is(h1,h2,h3,.hero2-sub){word-break:keep-all;overflow-wrap:anywhere}
 html[lang=ja] .hero2 h1{font-size:clamp(2rem,5.6vw,4.6rem)}
+/* phone menu: social icons centred in their boxes, like the footer (the menu-link padding was pushing them bottom left) */
+#nav .nav-socials .soc{display:grid;place-items:center;padding:0;border:0;width:44px;height:44px}
