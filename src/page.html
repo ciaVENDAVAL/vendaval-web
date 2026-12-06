@@ -161,7 +161,7 @@
 <!--sec:video--><section id="video" class="sec navy">
   <div class="wrap">
     <h2>{{ t.video.title }}</h2>
-    <p class="lead">{{ t.video.intro }}</p>
+    {% if t.video.intro %}<p class="lead">{{ t.video.intro }}</p>{% endif %}
     <figure class="video">
       <div class="lite" data-src="https://www.youtube-nocookie.com/embed/{{ video.id }}?autoplay=1&rel=0">
         <img loading="lazy" src="{{ R }}img/{{ video.poster }}-1600.webp" alt="">
@@ -202,6 +202,7 @@
         <p class="kicker">{{ st.kicker }}</p>
         {% set ez = t.easy.get('show', {}).get(s.id) %}{% if ez %}<div class="std">{% endif %}{% for p in st.text %}<p>{{ p }}</p>{% endfor %}{% if ez %}</div>
         <div class="easy">{% for p in ez %}<p>{{ p }}</p>{% endfor %}</div>{% endif %}
+        {% if st.sheet %}<table class="sheet"><caption>{{ t.shows.sheet }}</caption>{% for k, v in st.sheet %}<tr><th scope="row">{{ k }}</th><td>{{ v }}</td></tr>{% endfor %}</table>{% endif %}
       </div>
     </div>
     {% if s.gallery %}
@@ -210,10 +211,10 @@
     </div>
     {% endif %}
     <div class="wrap show-facts">
-      <div class="facts">
+      {% if not st.sheet %}<div class="facts">
         <h2>{{ t.shows.facts }}</h2>
         <ul class="fact-list">{% for f in st.facts %}<li>{{ f }}</li>{% endfor %}</ul>
-      </div>
+      </div>{% endif %}
       {% if st.extra_title %}<div class="facts"><h2>{{ st.extra_title }}</h2><p>{{ st.extra_text }}</p></div>{% endif %}
       {% if st.access %}<p class="access"><strong>{{ st.access_title }}:</strong> {{ st.access }}</p>{% endif %}
       {% if s.link %}<p class="show-links"><a class="btn btn-small btn-line" href="{{ s.link }}" rel="noopener" target="_blank">{{ t.shows.more }} {{ icon('open-in-new') }}</a></p>{% endif %}

@@ -184,3 +184,23 @@ html.a11y-dark .facts{border-color:#f5ebdd;color:var(--ink)}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 .dl-draft{background:none;color:var(--rust);font:500 .95rem/1 var(--label);text-transform:none;letter-spacing:0;padding:0;border-radius:0;margin-left:6px}
 .dlcard h3{font-family:var(--head);text-transform:uppercase}
+
+/* agenda: date, show in bold, town in small caps */
+.timeline li{display:block}
+.timeline time{display:inline-block;min-width:150px}
+.ag-main{font-size:1.05rem}
+.ag-show{font-weight:700;color:var(--navy);text-decoration:none}
+.ag-show:hover{color:var(--rust);text-decoration:underline}
+.timeline .place{font-weight:400;font-variant-caps:all-small-caps;letter-spacing:.04em;font-size:1.12em;color:var(--ink)}
+.timeline .place a{color:inherit}
+.timeline .what{display:block;font-size:.92rem;color:var(--muted);margin-left:150px}
+@media(max-width:699px){.timeline time{display:block;min-width:0}.timeline .what{margin-left:0}}
+html.a11y-dark .ag-show{color:#f5ebdd}
+/* show sheet: two columns */
+.sheet{border-collapse:collapse;width:100%;margin:1.4em 0 .4em;font-size:1rem}
+.sheet caption{text-align:left;font:500 1.1rem var(--label);color:var(--rust);padding-bottom:.4em}
+.sheet th,.sheet td{text-align:left;vertical-align:top;padding:.55em 0;border-top:1px solid var(--line)}
+.sheet tr:last-child th,.sheet tr:last-child td{border-bottom:1px solid var(--line)}
+.sheet th{font:500 1rem var(--label);width:9.5em;padding-right:1em;color:var(--navy)}
+html.a11y-dark .sheet th{color:#f5ebdd}
+.ag-main{line-height:1.45}
