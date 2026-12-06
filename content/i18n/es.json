@@ -3,15 +3,15 @@
  "lang_name": "Español",
  "skip": "Saltar al contenido",
  "meta": {
-  "title": "Cia. VENDAVAL – Juegos y música en directo en la calle",
-  "description": "Banda de vientos itinerante con personajes fantásticos en zancos y monociclo. Espectáculos de calle para todos los públicos, desde Barcelona y Terrassa.",
+  "title": "Cia. VENDAVAL – banda de calle y circo de Barcelona",
+  "description": "Una banda de vientos itinerante con personajes en zancos y monociclo. El público aprende nuestras señales de mano y dirige la banda. Espectáculos de calle para todas las edades, desde Barcelona y Terrassa.",
   "pages": {
    "agenda": "Próximas y pasadas actuaciones de la Cia. VENDAVAL en festivales y pueblos de Cataluña y de toda Europa.",
    "artists": "Conoce al equipo de música y circo de la Cia. VENDAVAL: metales, saxos, batería, zancos, monociclo y malabares, desde Barcelona y Terrassa.",
    "workshops": "Talleres de zancos, circo, pompas de jabón y música para la infancia y personas adultas, junto con nuestros espectáculos. Viajamos a vuestro espacio desde Barcelona.",
    "downloads": "Dosieres, riders técnicos, fotos de prensa y logotipos de la Cia. VENDAVAL en 7 idiomas, para programación y prensa.",
    "crew": "Únete a la tripulación de VENDAVAL: encuentra tu nombre de criatura marina y juega con la banda.",
-   "play": "Juega con VENDAVAL: encuentra tu nombre de tripulante, canta con el coro de las quimeras y despierta al dragón de fuego escondido en la web."
+   "play": "Juega con VENDAVAL: encuentra tu nombre de tripulante, canta con el coro de las quimeras y despierta al dragón de fuego."
   }
  },
  "nav": {
@@ -31,23 +31,26 @@
   "more": "más opciones"
  },
  "hero": {
-  "kicker": "Barcelona · Terrassa",
-  "title": "Juegos y música en directo en la calle",
-  "sub": "Una banda de vientos itinerante con personajes fantásticos en zancos y monociclo, dirigida en directo con señas de mano.",
-  "cta_book": "Contrátanos",
-  "cta_video": "Ver el vídeo"
+  "kicker": "Banda de calle y circo · Barcelona · Terrassa",
+  "title": "Una banda de vientos que obedece al público",
+  "sub": "Seis músicos, una persona en zancos y otra en monociclo. Dirigimos la banda con señales de mano, se las enseñamos a la gente que nos rodea y dejamos que tome el mando.",
+  "cta_book": "Pide una fecha",
+  "cta_video": "Mira el tráiler",
+  "cta_docs": "Dossiers y riders"
  },
  "about": {
-  "title": "La compañía",
+  "title": "Quiénes somos",
   "p": [
-   "La Cia. VENDAVAL es un colectivo de música y circo con sede en Barcelona y Terrassa. Desde 2024 llenamos el espacio público con una banda de vientos y percusión, personajes fantásticos en zancos y monociclo, malabares y juegos participativos. Los músicos vienen de Europa y de las Américas, y sus ritmos mezclan funk, balcánico, swing y cumbia.",
+   "VENDAVAL nace de la necesidad de tocar en la calle, de combinar el circo con la música en directo. Tras varias residencias creamos un espectáculo flexible, VENDAVAL Brass, que se adapta al espacio y a las necesidades de la programación.",
+   "La Cia. VENDAVAL es un colectivo de música y circo con sede en Barcelona y Terrassa. Desde 2024 transformamos el espacio público con una banda de vientos y percusión, personajes fantásticos en zancos y monociclo, malabares y juegos participativos. Los músicos vienen de Europa y de las Américas, y sus ritmos mezclan funk, balcánico, swing y cumbia.",
    "Dirigimos la banda con señas de mano, así que cada actuación se compone delante del público. Coproducimos con la Cia. Filigranes, y nuestra base de creación es la asociación de circo Tub d'assaig 7.70 de Terrassa. Los músicos también tocan juntos en la banda La Senyal.",
    "Hemos actuado en Cataluña, Andorra y Alemania, entre otros en la Fira del Vapor y, en Fráncfort del Meno, en los festivales de teatro Sommerwerft y Unterwegs."
-  ]
+  ],
+  "alt": "La banda y la persona en zancos delante de un edificio modernista de ladrillo"
  },
  "shows": {
   "title": "Espectáculos",
-  "intro": "Circo de calle, desde un personaje con un solo zanquista hasta grandes pasacalles con 8 artistas y músicos.",
+  "intro": "Cuatro espectáculos, de un solo personaje en zancos a un pasacalles de ocho.",
   "back": "Todos los espectáculos",
   "photos": "Fotos",
   "status": {
@@ -55,17 +58,17 @@
    "coproduction": "Coproducción con la Cia. Filigranes",
    "new": "Nuevo"
   },
-  "facts": "Ficha",
+  "facts": "En resumen",
   "more": "Más información",
-  "see": "Ver el espectáculo"
+  "see": "Sobre el espectáculo",
+  "sheet": "Ficha"
  },
  "show": {
   "brass": {
    "name": "VENDAVAL Brass",
    "kicker": "Pasacalles con música en directo",
    "text": [
-    "VENDAVAL Brass es una banda itinerante que convierte la calle en una fiesta en movimiento: un pueblo de dragones errante con atrezo marinero. Empieza con una cumbia contagiosa mientras dos personajes clownescos llenan el espacio de humor con zancos, monociclo y malabares.",
-    "Tres saxos, trompeta, sousáfono y batería portátil marcan el ritmo e improvisan en directo con señas de mano. Con vestuario y atrezo marineros y juegos participativos, VENDAVAL propone un viaje festivo, poético y compartido. Puede llevar al público de un escenario a otro o adueñarse de una plaza durante un pase de 30 minutos."
+    "Seis músicos vestidos de criaturas marinas, una persona en zancos y otra en monociclo. Tocan cumbia, funk y balcánico siguiendo señales de mano, y enseñan las señales al público."
    ],
    "facts": [
     "Itinerante, de día o de noche",
@@ -79,14 +82,37 @@
    "extra_title": "Concierto entre el público",
    "extra_text": "Para festivales de música: la banda toca en la plaza, frente al escenario, durante los cambios entre conciertos. 30 minutos, máximo 2 pases al día, sonido amplificado con 8 micrófonos inalámbricos al PA del festival. Los zancos, siempre entre el público; la banda puede subir al escenario.",
    "access_title": "Accesibilidad",
-   "access": "No hacen falta palabras: los juegos se explican con gestos y saludamos al público en su idioma. A petición: visita táctil antes de cada espectáculo y una versión relajada, más tranquila, para grupos previstos. Con el espacio podemos añadir audiodescripción, bucles magnéticos, mochilas vibratorias y lengua de signos. Todos los detalles en el rider de accesibilidad."
+   "access": "No hacen falta palabras: los juegos se explican con gestos y saludamos al público en su idioma. A petición: visita táctil antes de cada espectáculo y una versión relajada, más tranquila, para grupos previstos. Con el espacio podemos añadir audiodescripción, bucles magnéticos, mochilas vibratorias y lengua de signos. Todos los detalles en el rider de accesibilidad.",
+   "line": "8 artistas, 30 minutos, sin personal técnico, hasta tres pases al día.",
+   "sheet": [
+    {
+     "a": "Duración",
+     "b": "Pases de 30 minutos, hasta tres al día, pausa de 10 minutos"
+    },
+    {
+     "a": "Artistas",
+     "b": "8: 6 músicos y 2 artistas de circo (mínimo 4 músicos)"
+    },
+    {
+     "a": "Técnicos",
+     "b": "No hacen falta"
+    },
+    {
+     "a": "Sonido",
+     "b": "Acústico; en una plaza, con nuestros micrófonos inalámbricos"
+    },
+    {
+     "a": "Público",
+     "b": "Todas las edades, de día o de noche, itinerante o en una plaza"
+    }
+   ]
   },
   "joc": {
    "status": "creation",
    "name": "El Joc Etern (El Juego Eterno)",
    "kicker": "Itinerante con escenario móvil · título provisional",
    "text": [
-    "Esta obra en proceso es pura fantasía: dragones, magos y criaturas mitológicas que juegan con las personas. Tres criaturas del mar, entre clownescas y mitológicas, buscan el Juego Eterno, una reliquia mágica que permite jugar para siempre a quien la toca, e invitan a todas las personas que encuentran por el camino a unirse a la búsqueda.",
+    "Una obra en proceso llena de dragones, magos y criaturas mitológicas que juegan con las personas. Tres criaturas del mar, entre cómicas y mitológicas, buscan el Juego Eterno, una reliquia que permite jugar para siempre a quien la toca. Piden ayuda a todas las personas que encuentran.",
     "Una tripulación de cinco intérpretes viaja con el Windy, una Vespa eléctrica de tres ruedas que remolca un barco, ambos en construcción desde 2025. A principios de 2027, nuestro equipo de música y circo multidisciplinar está listo para empezar los ensayos con este escenario móvil. Jordi Torrens conduce el Windy; Albert Pérez y tyle fernández van en zancos. Cuando el Windy se detiene, Jordi salta al monociclo y se pasa mazas de malabares con Albert, subido a los zancos. Albert, Jordi y tyle llevan los juegos y el hilo teatral de la historia.",
     "La música corre a cargo de Alián Rodrigues y Stefano Ferraro, a partir de su experiencia con Yiflauki y con el dúo de electrónica 3L3M3NTS: loop station, sonidos electrónicos, batería, un xilófono y didgeridoos de tubos de plástico hechos a mano, y micrófonos piezoeléctricos que convierten el barco en un instrumento. tyle se suma con trompeta o acordeón.",
     "Dedicaremos un periodo de investigación a crear y probar juegos participativos inclusivos, con el tacto, la vibración o la lengua de signos integrados desde el principio, y a cerrar la historia y los personajes. El estreno llegará después de la investigación."
@@ -97,6 +123,25 @@
     "60 minutos (en proceso)",
     "5 intérpretes, reparto fijo (en proceso)",
     "Para festivales de circo, teatro y música, fiestas mayores y escuelas"
+   ],
+   "line": "Tres criaturas del mar y Windy, una Vespa eléctrica de tres ruedas que arrastra una barca, en construcción desde 2025. Los ensayos empiezan en 2027; el estreno llegará tras un periodo de investigación sobre juegos inclusivos con tacto, vibración y lengua de signos.",
+   "sheet": [
+    {
+     "a": "Duración",
+     "b": "60 minutos (en proceso)"
+    },
+    {
+     "a": "Artistas",
+     "b": "5, reparto fijo (en proceso)"
+    },
+    {
+     "a": "Escenario",
+     "b": "Windy, un escenario móvil eléctrico (4,66 × 1,55 × 3 m)"
+    },
+    {
+     "a": "Para",
+     "b": "Festivales de circo, teatro y música, fiestas mayores y escuelas"
+    }
    ]
   },
   "freakfrac": {
@@ -104,14 +149,31 @@
    "name": "Freak Frac",
    "kicker": "Itinerante con música en directo, zancos, malabares y comba",
    "text": [
-    "Una troupe de personajes clownescos muy altos recorre las calles detrás de la banda y su director. Por el camino se paran a hacer malabares con mazas y diábolos y a saltar a la comba, siempre con música en directo. Creado en 2013 por la Cia. Filigranes y la Asociación de circo Tub d'assaig.",
-    "Ideal para ferias, mercados, cabalgatas y rúas, donde el contacto con el público es lo primero."
+    "Personajes muy altos en zancos caminan detrás de la banda y su director, y se paran para hacer malabares y saltar a la comba. Creado en 2013 por la Cia. Filigranes y Tub d'assaig. Para ferias, mercados, cabalgatas y pasacalles."
    ],
    "facts": [
     "Al aire libre o en interior",
     "Para todos los públicos",
     "Duración y número de artistas adaptables al evento",
     "Preparación: 1 h 30 min"
+   ],
+   "sheet": [
+    {
+     "a": "Duración",
+     "b": "Se adapta al evento"
+    },
+    {
+     "a": "Artistas",
+     "b": "Se adapta al evento"
+    },
+    {
+     "a": "Preparación",
+     "b": "1 h 30 min"
+    },
+    {
+     "a": "Dónde",
+     "b": "Al aire libre o en interior, todas las edades"
+    }
    ]
   },
   "friend": {
@@ -130,22 +192,45 @@
     "30 minutos",
     "Solo, con música en directo o con acrobacias"
    ],
-   "dossier_soon": "Dossier disponible bajo petición."
+   "dossier_soon": "Dossier disponible bajo petición.",
+   "sheet": [
+    {
+     "a": "Duración",
+     "b": "30 minutos"
+    },
+    {
+     "a": "Artistas",
+     "b": "1–2"
+    },
+    {
+     "a": "Formatos",
+     "b": "Solo, con música en directo o con acrobacias"
+    },
+    {
+     "a": "Público",
+     "b": "Todas las edades, itinerante, de día o de noche"
+    }
+   ]
   }
  },
  "video": {
   "title": "Vídeo",
-  "intro": "Mira VENDAVAL en la calle.",
+  "intro": "",
   "play": "Reproducir el vídeo",
   "consent": "Al pulsar play, el vídeo se carga desde YouTube, que puede usar cookies.",
   "watch_on": "Ver en",
   "items": {
    "brass_trailer": "Tráiler de VENDAVAL Brass"
-  }
+  },
+  "channel": "Más vídeos en nuestro canal de YouTube",
+  "pause": "Pausa",
+  "resume": "Reproducir",
+  "sound_on": "Activar sonido",
+  "sound_off": "Silenciar"
  },
  "workshops": {
   "title": "Talleres",
-  "intro": "Las artistas de VENDAVAL ofrecen talleres de circo y de música para jóvenes y adultos, impartidos por profesionales en activo. Los ofrecemos en combinación con uno de nuestros espectáculos y venimos de Barcelona.",
+  "intro": "Zancos, circo y música, el mismo día que el espectáculo.",
   "groups": {
    "stilts": {
     "title": "Zancos",
@@ -171,19 +256,20 @@
    }
   },
   "ask": "Pídelos aquí.",
-  "note": "Toda la información en los dossiers de los talleres."
+  "note": "Toda la información en los dossiers de los talleres.",
+  "more": "Todos los talleres"
  },
  "agenda": {
   "title": "Agenda",
   "upcoming": "Próximas fechas",
-  "past": "Hemos estado en",
+  "past": "Fechas pasadas",
   "none": "Pronto anunciaremos nuevas fechas.",
   "all": "Todas las fechas",
   "show_dates": "Fechas del espectáculo"
  },
  "artists": {
   "title": "Artistas",
-  "intro": "Las artistas que dan vida a VENDAVAL.",
+  "intro": "Los músicos y artistas de circo de VENDAVAL.",
   "link": "Página del artista",
   "subs_title": "Percusión suplente",
   "people": {
@@ -264,7 +350,7 @@
  },
  "contact": {
   "title": "Contacto",
-  "intro": "Estamos disponibles para contrataciones, talleres, prensa y colaboraciones. Cuéntanos tu idea y te responderemos pronto.",
+  "intro": "Dinos la fecha y el lugar.",
   "invoice": "Contratación y facturación a través de la asociación de circo Tub d'assaig 7.70 (Terrassa).",
   "morse": "También puedes escribirnos en código morse.",
   "form": {
@@ -288,7 +374,7 @@
  },
  "footer": {
   "credits": "Fotografía: David Ugalde (ROAR), Barbara Walzer, Jordi Largo, Albert Garcia · Vestuario: Imaginario de Mónica, Tropidelia · Logo: Sara Posillipo · Diseño gráfico: bicialta",
-  "hosted": "Web hecha con software libre, sin cookies ni seguimiento.",
+  "hosted": "",
   "top": "Volver arriba",
   "roles": {
    "photo": "Fotografía",
@@ -296,7 +382,8 @@
    "logo": "Logo",
    "design": "Diseño gráfico"
   },
-  "colon": ":"
+  "colon": ":",
+  "games": "Juegos"
  },
  "a11y": {
   "title": "Accesibilidad",
@@ -360,9 +447,9 @@
  },
  "play": {
   "title": "Juega con VENDAVAL",
-  "lede": "Juegos para toda la tripulación: descubre tu trabajo a bordo, canta con el coro de las quimeras y despierta al dragón de fuego escondido en esta web.",
+  "lede": "Juegos para toda la tripulación: descubre tu trabajo a bordo, canta con el coro de las quimeras y despierta al dragón de fuego escondido en esta página.",
   "dragon_title": "El dragón de fuego y su mundo",
-  "dragon_text": "En cada página de esta web hay un dragón de fuego escondido, y detrás de él, todo un mundo de mar. Así entras en él:",
+  "dragon_text": "En esta página hay un dragón de fuego escondido, y detrás de él, todo un mundo de mar.",
   "dragon_steps": [
    "Mantén pulsado un espacio vacío de la página (no un enlace, un botón o una imagen). Funciona con el ratón y con el dedo.",
    "Sigue pulsando: la red empieza a hacer malabares y luego nace un dragón de fuego que se enrosca alrededor de tu dedo.",
@@ -407,6 +494,50 @@
     "a": "Los remolinos",
     "b": "Desliza el dedo por el agua: cada toque nuevo pinta remolinos de otro color y empuja un poco todo lo que encuentra."
    }
-  ]
+  ],
+  "steps_title": "Cómo entrar"
+ },
+ "home_order": [
+  "shows",
+  "about",
+  "glance",
+  "agenda",
+  "workshops",
+  "contact"
+ ],
+ "glance": {
+  "title": "De un vistazo",
+  "lead": "",
+  "rows": [
+   {
+    "a": "Formato",
+    "b": "Espectáculos itinerantes de calle para todas las edades, de día o de noche"
+   },
+   {
+    "a": "Reparto",
+    "b": "De 1 artista (Amigui Imaginari) a 8 (VENDAVAL Brass)"
+   },
+   {
+    "a": "Pases",
+    "b": "VENDAVAL Brass: 30 minutos, hasta tres al día, con 10 minutos de pausa entre pases"
+   },
+   {
+    "a": "Sonido",
+    "b": "Acústico. En una plaza llevamos nuestros propios micrófonos inalámbricos. No hace falta personal técnico"
+   },
+   {
+    "a": "Accesibilidad",
+    "b": "Juegos explicados sin palabras. Touch Tour y versión relajada bajo petición"
+   },
+   {
+    "a": "Desplazamiento",
+    "b": "Desde Barcelona. Talleres el mismo día que el espectáculo"
+   },
+   {
+    "a": "Documentos",
+    "b": "Dossiers y riders en 7 idiomas"
+   }
+  ],
+  "more": "Dossiers, riders y fotos de prensa"
  }
 }

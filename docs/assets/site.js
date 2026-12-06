@@ -198,6 +198,7 @@
 (function () {
   var root = document.documentElement;
   if (!window.matchMedia || !window.matchMedia('(any-pointer: fine)').matches) return;
+  if (!document.querySelector('main.page-play')) return;   // v2: only on the Play page
   var NS = 'http://www.w3.org/2000/svg';
   var box = document.createElement('div');
   box.className = 'squid'; box.setAttribute('aria-hidden', 'true');

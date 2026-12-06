@@ -85,26 +85,26 @@
    "access": "No words needed: the games are explained with gestures and we greet people in their own language. On request: a Touch Tour before every show and a quieter, slower relaxed version for planned groups. With the venue we can add audio description, hearing loops, vibrating backpacks and sign language. All details in the access rider.",
    "line": "8 artists, 30 minutes, no technicians, up to three sets a day.",
    "sheet": [
-    [
-     "Duration",
-     "30-minute sets, up to three a day, 10-minute break"
-    ],
-    [
-     "Artists",
-     "8: 6 musicians and 2 circus artists (minimum 4 musicians)"
-    ],
-    [
-     "Technicians",
-     "None needed"
-    ],
-    [
-     "Sound",
-     "Acoustic; on a square, our own wireless mics"
-    ],
-    [
-     "Audience",
-     "All ages, day or night, roaming or on a square"
-    ]
+    {
+     "a": "Duration",
+     "b": "30-minute sets, up to three a day, 10-minute break"
+    },
+    {
+     "a": "Artists",
+     "b": "8: 6 musicians and 2 circus artists (minimum 4 musicians)"
+    },
+    {
+     "a": "Technicians",
+     "b": "None needed"
+    },
+    {
+     "a": "Sound",
+     "b": "Acoustic; on a square, our own wireless mics"
+    },
+    {
+     "a": "Audience",
+     "b": "All ages, day or night, roaming or on a square"
+    }
    ]
   },
   "joc": {
@@ -126,22 +126,22 @@
    ],
    "line": "Three sea creatures and Windy, a three-wheeled electric Vespa towing a boat, in the making since 2025. Rehearsals start in 2027; the premiere follows a research period on inclusive games with touch, vibration and sign language.",
    "sheet": [
-    [
-     "Duration",
-     "60 minutes (in progress)"
-    ],
-    [
-     "Artists",
-     "5, fixed cast (in progress)"
-    ],
-    [
-     "Stage",
-     "Windy, an electric mobile stage (4.66 × 1.55 × 3 m)"
-    ],
-    [
-     "For",
-     "Circus, theatre and music festivals, local festivals and schools"
-    ]
+    {
+     "a": "Duration",
+     "b": "60 minutes (in progress)"
+    },
+    {
+     "a": "Artists",
+     "b": "5, fixed cast (in progress)"
+    },
+    {
+     "a": "Stage",
+     "b": "Windy, an electric mobile stage (4.66 × 1.55 × 3 m)"
+    },
+    {
+     "a": "For",
+     "b": "Circus, theatre and music festivals, local festivals and schools"
+    }
    ]
   },
   "freakfrac": {
@@ -158,22 +158,22 @@
     "Preparation: 1 h 30 min"
    ],
    "sheet": [
-    [
-     "Duration",
-     "Adapts to the event"
-    ],
-    [
-     "Artists",
-     "Adapts to the event"
-    ],
-    [
-     "Preparation",
-     "1 h 30 min"
-    ],
-    [
-     "Where",
-     "Outdoor or indoor, all ages"
-    ]
+    {
+     "a": "Duration",
+     "b": "Adapts to the event"
+    },
+    {
+     "a": "Artists",
+     "b": "Adapts to the event"
+    },
+    {
+     "a": "Preparation",
+     "b": "1 h 30 min"
+    },
+    {
+     "a": "Where",
+     "b": "Outdoor or indoor, all ages"
+    }
    ]
   },
   "friend": {
@@ -194,22 +194,22 @@
    ],
    "dossier_soon": "Dossier on request.",
    "sheet": [
-    [
-     "Duration",
-     "30 minutes"
-    ],
-    [
-     "Artists",
-     "1–2"
-    ],
-    [
-     "Formats",
-     "Solo, with live music or with acrobatics"
-    ],
-    [
-     "Audience",
-     "All ages, roaming, day or night"
-    ]
+    {
+     "a": "Duration",
+     "b": "30 minutes"
+    },
+    {
+     "a": "Artists",
+     "b": "1–2"
+    },
+    {
+     "a": "Formats",
+     "b": "Solo, with live music or with acrobatics"
+    },
+    {
+     "a": "Audience",
+     "b": "All ages, roaming, day or night"
+    }
    ]
   }
  },
@@ -449,7 +449,7 @@
   "title": "Play with VENDAVAL",
   "lede": "Games for the whole crew: find your job on board, sing with the Chimera choir, and wake the fire dragon hiding on this page.",
   "dragon_title": "The fire dragon and its world",
-  "dragon_text": "A fire dragon hides on this page, and behind it a whole world of sea. Here's how to get in:",
+  "dragon_text": "A fire dragon hides on this page, and behind it a whole world of sea.",
   "dragon_steps": [
    "Touch and hold an empty spot on the page (not a link, a button or a picture). It works with a mouse and with a finger.",
    "Keep holding: the net starts juggling, then a fire dragon hatches and curls around your finger.",
@@ -494,7 +494,8 @@
     "a": "The swirls",
     "b": "Swipe across the water: each new touch paints swirls in another colour and gives a little push to whatever it meets."
    }
-  ]
+  ],
+  "steps_title": "How to get in"
  },
  "home_order": [
   "shows",
@@ -508,34 +509,34 @@
   "title": "At a glance",
   "lead": "",
   "rows": [
-   [
-    "Format",
-    "Roaming street shows for all ages, by day or night"
-   ],
-   [
-    "Cast",
-    "From 1 artist (Imaginary Friend) to 8 (VENDAVAL Brass)"
-   ],
-   [
-    "Sets",
-    "VENDAVAL Brass: 30 minutes, up to three a day, 10-minute break between sets"
-   ],
-   [
-    "Sound",
-    "Acoustic. On a square we bring our own wireless mics. No technicians needed"
-   ],
-   [
-    "Access",
-    "Games explained without words. Touch Tour and relaxed version on request"
-   ],
-   [
-    "Travel",
-    "From Barcelona. Workshops on the same day as a show"
-   ],
-   [
-    "Documents",
-    "Dossiers and riders in 7 languages"
-   ]
+   {
+    "a": "Format",
+    "b": "Roaming street shows for all ages, by day or night"
+   },
+   {
+    "a": "Cast",
+    "b": "From 1 artist (Imaginary Friend) to 8 (VENDAVAL Brass)"
+   },
+   {
+    "a": "Sets",
+    "b": "VENDAVAL Brass: 30 minutes, up to three a day, 10-minute break between sets"
+   },
+   {
+    "a": "Sound",
+    "b": "Acoustic. On a square we bring our own wireless mics. No technicians needed"
+   },
+   {
+    "a": "Access",
+    "b": "Games explained without words. Touch Tour and relaxed version on request"
+   },
+   {
+    "a": "Travel",
+    "b": "From Barcelona. Workshops on the same day as a show"
+   },
+   {
+    "a": "Documents",
+    "b": "Dossiers and riders in 7 languages"
+   }
   ],
   "more": "Dossiers, riders and press photos"
  }

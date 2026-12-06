@@ -3,15 +3,15 @@
  "lang_name": "Deutsch",
  "skip": "Zum Inhalt springen",
  "meta": {
-  "title": "Cia. VENDAVAL – Spiele und Live-Musik auf der Straße",
-  "description": "Mobile Brassband mit fantastischen Figuren auf Stelzen und Einrad. Straßentheater für alle Altersgruppen, aus Barcelona und Terrassa.",
+  "title": "Cia. VENDAVAL – Straßenband und Zirkus aus Barcelona",
+  "description": "Eine mobile Brassband mit Figuren auf Stelzen und Einrad. Das Publikum lernt die Handzeichen und dirigiert die Band. Straßenshows für alle Altersgruppen, aus Barcelona und Terrassa.",
   "pages": {
    "agenda": "Kommende und vergangene Auftritte der Cia. VENDAVAL bei Festivals und in Städten in Katalonien und ganz Europa.",
    "artists": "Das Musik- und Zirkusteam der Cia. VENDAVAL: Blech, Saxofone, Schlagzeug, Stelzen, Einrad und Jonglage, aus Barcelona und Terrassa.",
    "workshops": "Workshops für Stelzen, Zirkus, Seifenblasen und Musik für Kinder und Erwachsene, zusammen mit unseren Aufführungen. Anreise aus Barcelona an den Veranstaltungsort.",
    "downloads": "Dossiers, technische Rider, Pressefotos und Logos der Cia. VENDAVAL in 7 Sprachen, für Programmverantwortliche und Presse.",
    "crew": "Teil der VENDAVAL-Crew werden: den eigenen Meereswesen-Namen finden und mit der Band spielen.",
-   "play": "Spielt mit VENDAVAL: Findet euren Crew-Namen, singt im Chimären-Chor und weckt den Feuerdrachen, der sich auf der Website versteckt."
+   "play": "Spielt mit VENDAVAL: Findet euren Crew-Namen, singt im Chimären-Chor und weckt den Feuerdrachen."
   }
  },
  "nav": {
@@ -31,23 +31,26 @@
   "more": "weitere Optionen"
  },
  "hero": {
-  "kicker": "Barcelona · Terrassa",
-  "title": "Spiele und Live-Musik auf der Straße",
-  "sub": "Eine mobile Brassband mit fantastischen Figuren auf Stelzen und Einrad, live dirigiert mit Handzeichen.",
-  "cta_book": "Jetzt buchen",
-  "cta_video": "Video ansehen"
+  "kicker": "Straßenband und Zirkus · Barcelona · Terrassa",
+  "title": "Eine Brassband, die auf das Publikum hört",
+  "sub": "Sechs Musiker*innen, eine Figur auf Stelzen und eine auf dem Einrad. Die Band folgt Handzeichen, das Publikum lernt die Zeichen gleich mit und übernimmt dann das Kommando.",
+  "cta_book": "Termin anfragen",
+  "cta_video": "Trailer ansehen",
+  "cta_docs": "Dossiers und Rider"
  },
  "about": {
-  "title": "Über uns",
+  "title": "Wer wir sind",
   "p": [
-   "Die Cia. VENDAVAL ist ein Musik- und Zirkuskollektiv aus Barcelona und Terrassa. Seit 2024 bespielen wir den öffentlichen Raum mit einer Bläser- und Percussionband, fantastischen Figuren auf Stelzen und Einrad, Jonglage und Mitmachspielen. Die Musiker*innen kommen aus Europa sowie aus Nord- und Südamerika, ihre Rhythmen mischen Funk, Balkan, Swing und Cumbia.",
+   "VENDAVAL entstand aus dem Wunsch, auf der Straße zu spielen und Zirkus mit Live-Musik zu verbinden. Nach mehreren Residenzen entstand eine flexible Show, VENDAVAL Brass, die sich an den Ort und an die Bedürfnisse des Programms anpasst.",
+   "Die Cia. VENDAVAL ist ein Musik- und Zirkuskollektiv aus Barcelona und Terrassa. Seit 2024 verwandeln wir den öffentlichen Raum mit einer Bläser- und Percussionband, fantastischen Figuren auf Stelzen und Einrad, Jonglage und Mitmachspielen. Die Musiker*innen kommen aus Europa sowie aus Nord- und Südamerika, ihre Rhythmen mischen Funk, Balkan, Swing und Cumbia.",
    "Wir dirigieren die Band mit Handzeichen, so entsteht jeder Auftritt live vor dem Publikum. Wir koproduzieren mit der Cia. Filigranes; unsere kreative Basis ist der Zirkusverein Tub d'assaig 7.70 in Terrassa. Die Musiker*innen spielen auch zusammen in der Band La Senyal.",
    "Wir sind in Katalonien, Andorra und Deutschland aufgetreten, unter anderem bei der Fira del Vapor und in Frankfurt am Main bei den Theaterfestivals Sommerwerft und Unterwegs."
-  ]
+  ],
+  "alt": "Die Band und die Stelzenfigur vor einem modernistischen Backsteingebäude"
  },
  "shows": {
   "title": "Shows",
-  "intro": "Straßenzirkus: von einer einzelnen Stelzenfigur bis zum großen Umzug mit 8 Künstler*innen und Musiker*innen.",
+  "intro": "Vier Shows, von einer einzelnen Figur auf Stelzen bis zur Parade mit acht Leuten.",
   "back": "Alle Shows",
   "photos": "Fotos",
   "status": {
@@ -55,17 +58,17 @@
    "coproduction": "Koproduktion mit der Cia. Filigranes",
    "new": "Neu"
   },
-  "facts": "Steckbrief",
+  "facts": "Kurz gefasst",
   "more": "Mehr erfahren",
-  "see": "Zur Show"
+  "see": "Zur Show",
+  "sheet": "Steckbrief"
  },
  "show": {
   "brass": {
    "name": "VENDAVAL Brass",
    "kicker": "Walkact mit Live-Musik",
    "text": [
-    "VENDAVAL Brass ist eine mobile Band, die die Straße in ein bewegtes Fest verwandelt: ein wanderndes Drachenvolk mit maritimen Requisiten. Es beginnt mit einer mitreißenden Cumbia, während zwei clowneske Figuren den Raum mit Humor, Stelzen, Einrad und Jonglage füllen.",
-    "Drei Saxofone, Trompete, Sousafon und ein tragbares Schlagzeug geben den Rhythmus vor und improvisieren live nach Handzeichen. Mit maritimer Kleidung, Requisiten und Mitmachspielen lädt VENDAVAL zu einer festlichen, poetischen, gemeinsamen Reise ein. Die Band kann das Publikum von Bühne zu Bühne führen oder einen Platz eine halbe Stunde lang bespielen."
+    "Sechs Musiker*innen als Meereswesen, eine Figur auf Stelzen und eine auf dem Einrad. Sie spielen Cumbia, Funk und Balkan nach Handzeichen und bringen die Zeichen dem Publikum bei."
    ],
    "facts": [
     "Walkact, tagsüber oder abends",
@@ -79,14 +82,37 @@
    "extra_title": "Konzert mitten im Publikum",
    "extra_text": "Für Musikfestivals: Die Band spielt in den Umbaupausen auf dem Platz vor der Bühne. 30 Minuten, höchstens 2 Durchgänge am Tag, verstärkt mit 8 Funkmikrofonen über die PA des Festivals. Die Stelzenfigur bleibt immer im Publikum; die Band kann auf die Bühne gehen.",
    "access_title": "Barrierefreiheit",
-   "access": "Keine Worte nötig: Die Spiele werden mit Gesten erklärt, und wir begrüßen das Publikum in seiner Sprache. Auf Anfrage: Tastführung vor jeder Show und eine ruhigere, langsamere entspannte Version für angemeldete Gruppen. Gemeinsam mit den Veranstaltenden sind Audiodeskription, Induktionsschleifen, Vibrationsrucksäcke und Gebärdensprache möglich. Alle Details im Access Rider."
+   "access": "Keine Worte nötig: Die Spiele werden mit Gesten erklärt, und wir begrüßen das Publikum in seiner Sprache. Auf Anfrage: Tastführung vor jeder Show und eine ruhigere, langsamere entspannte Version für angemeldete Gruppen. Gemeinsam mit den Veranstaltenden sind Audiodeskription, Induktionsschleifen, Vibrationsrucksäcke und Gebärdensprache möglich. Alle Details im Access Rider.",
+   "line": "8 Personen, 30 Minuten, keine Technik, bis zu drei Sets am Tag.",
+   "sheet": [
+    {
+     "a": "Dauer",
+     "b": "Sets à 30 Minuten, bis zu drei am Tag, 10 Minuten Pause"
+    },
+    {
+     "a": "Besetzung",
+     "b": "8: 6 Musiker*innen und 2 Zirkusartist*innen (mindestens 4 Musiker*innen)"
+    },
+    {
+     "a": "Technik",
+     "b": "Nicht nötig"
+    },
+    {
+     "a": "Ton",
+     "b": "Akustisch; auf einem Platz mit eigenen Funkmikrofonen"
+    },
+    {
+     "a": "Publikum",
+     "b": "Alle Altersgruppen, tagsüber oder abends, mobil oder auf einem Platz"
+    }
+   ]
   },
   "joc": {
    "status": "creation",
    "name": "El Joc Etern (Das ewige Spiel)",
    "kicker": "Walkact mit mobiler Bühne · Arbeitstitel",
    "text": [
-    "Dieses Work in Progress ist reine Fantasie: Drachen, Zauberwesen und mythische Kreaturen, die mit Menschen spielen. Drei Meereswesen, halb clownesk, halb mythisch, suchen das Ewige Spiel: eine magische Reliquie, mit der man für immer spielen kann, wenn man sie berührt. Alle, denen sie unterwegs begegnen, laden sie ein, mitzusuchen.",
+    "Ein Work in Progress voller Drachen, Zauberwesen und mythischer Kreaturen, die mit Menschen spielen. Drei Meereswesen, halb komisch, halb mythisch, suchen das Ewige Spiel: eine Reliquie, mit der man für immer spielen kann, wenn man sie berührt. Alle, denen sie begegnen, bitten sie um Hilfe.",
     "Eine Crew aus fünf Performer*innen reist mit Windy, einer elektrischen dreirädrigen Vespa, die ein Boot zieht – beides entsteht seit 2025. Anfang 2027 beginnt unser Ensemble aus Musik und vielseitigem Zirkus mit den Proben auf dieser mobilen Bühne. Jordi Torrens fährt Windy; Albert Pérez und tyle fernández sind auf Stelzen unterwegs. Hält Windy an, springt Jordi aufs Einrad und passt Keulen mit Albert auf seinen Stelzen. Albert, Jordi und tyle führen durch die Spiele und die theatrale Geschichte.",
     "Die Musik machen Alián Rodrigues und Stefano Ferraro, mit ihrer Erfahrung aus Yiflauki und ihrem Elektro-Duo 3L3M3NTS: Loopstation, elektronische Klänge, Schlagzeug, ein selbstgebautes Xylofon und Didgeridoos aus Plastikrohren sowie Piezo-Mikrofone, die das Boot in ein Instrument verwandeln. tyle spielt dazu Trompete oder Akkordeon.",
     "In einer Forschungsphase entwickeln und testen wir inklusive Mitmachspiele, in die Tasten, Vibration oder Gebärdensprache von Anfang an eingebaut sind, und vollenden die Geschichte und die Figuren. Die Premiere folgt nach der Forschungsphase."
@@ -97,6 +123,25 @@
     "60 Minuten (in Arbeit)",
     "5 Performer*innen, feste Besetzung (in Arbeit)",
     "Für Zirkus-, Theater- und Musikfestivals, Stadtfeste und Schulen"
+   ],
+   "line": "Drei Meereswesen und Windy, eine dreirädrige Elektro-Vespa mit Boot im Schlepptau, im Bau seit 2025. Die Proben beginnen 2027; die Premiere folgt auf eine Recherchephase zu inklusiven Spielen mit Berührung, Vibration und Gebärdensprache.",
+   "sheet": [
+    {
+     "a": "Dauer",
+     "b": "60 Minuten (in Arbeit)"
+    },
+    {
+     "a": "Besetzung",
+     "b": "5, feste Besetzung (in Arbeit)"
+    },
+    {
+     "a": "Bühne",
+     "b": "Windy, eine elektrische mobile Bühne (4,66 × 1,55 × 3 m)"
+    },
+    {
+     "a": "Für",
+     "b": "Zirkus-, Theater- und Musikfestivals, Stadtfeste und Schulen"
+    }
    ]
   },
   "freakfrac": {
@@ -104,14 +149,31 @@
    "name": "Freak Frac",
    "kicker": "Walkact mit Live-Musik, Stelzen, Jonglage und Seilspringen",
    "text": [
-    "Eine Truppe sehr großer clownesker Figuren zieht hinter der Band und ihrem Dirigenten durch die Straßen. Unterwegs halten sie an, jonglieren mit Keulen und Diabolos und springen Seil, immer mit Live-Musik. 2013 entstanden bei der Cia. Filigranes und dem Zirkusverein Tub d'assaig.",
-    "Ideal für Messen, Märkte, Umzüge und Karneval, wo der Kontakt mit dem Publikum an erster Stelle steht."
+    "Sehr große Figuren auf Stelzen ziehen hinter der Band und ihrem Dirigenten her und halten für Jonglage und Seilspringen an. 2013 von der Cia. Filigranes und Tub d'assaig geschaffen. Für Märkte, Messen, Umzüge und Paraden."
    ],
    "facts": [
     "Draußen oder drinnen",
     "Für alle Altersgruppen",
     "Dauer und Besetzung passen sich der Veranstaltung an",
     "Vorbereitung: 1 Std. 30 Min."
+   ],
+   "sheet": [
+    {
+     "a": "Dauer",
+     "b": "Passt sich der Veranstaltung an"
+    },
+    {
+     "a": "Besetzung",
+     "b": "Passt sich der Veranstaltung an"
+    },
+    {
+     "a": "Vorbereitung",
+     "b": "1 Std. 30 Min."
+    },
+    {
+     "a": "Ort",
+     "b": "Draußen oder drinnen, alle Altersgruppen"
+    }
    ]
   },
   "friend": {
@@ -130,22 +192,45 @@
     "30 Minuten",
     "Solo, mit Live-Musik oder mit Akrobatik"
    ],
-   "dossier_soon": "Dossier auf Anfrage."
+   "dossier_soon": "Dossier auf Anfrage.",
+   "sheet": [
+    {
+     "a": "Dauer",
+     "b": "30 Minuten"
+    },
+    {
+     "a": "Besetzung",
+     "b": "1–2"
+    },
+    {
+     "a": "Formate",
+     "b": "Solo, mit Live-Musik oder mit Akrobatik"
+    },
+    {
+     "a": "Publikum",
+     "b": "Alle Altersgruppen, mobil, tagsüber oder abends"
+    }
+   ]
   }
  },
  "video": {
   "title": "Video",
-  "intro": "Erlebe VENDAVAL auf der Straße.",
+  "intro": "",
   "play": "Video abspielen",
   "consent": "Beim Abspielen wird das Video von YouTube geladen; dabei können Cookies gesetzt werden.",
   "watch_on": "Ansehen auf",
   "items": {
    "brass_trailer": "Trailer VENDAVAL Brass"
-  }
+  },
+  "channel": "Mehr Videos auf unserem YouTube-Kanal",
+  "pause": "Pause",
+  "resume": "Abspielen",
+  "sound_on": "Ton an",
+  "sound_off": "Ton aus"
  },
  "workshops": {
   "title": "Workshops",
-  "intro": "Die Künstler*innen von VENDAVAL bieten Zirkus- und Musikworkshops für Jugendliche und Erwachsene an, geleitet von aktiven Profis. Die Workshops gibt es in Kombination mit einem unserer Stücke; wir reisen aus Barcelona an.",
+  "intro": "Stelzen, Zirkus und Musik, am selben Tag wie die Show.",
   "groups": {
    "stilts": {
     "title": "Stelzen",
@@ -171,19 +256,20 @@
    }
   },
   "ask": "Hier anfragen.",
-  "note": "Alle Infos stehen in den Workshop-Dossiers."
+  "note": "Alle Infos stehen in den Workshop-Dossiers.",
+  "more": "Alle Workshops"
  },
  "agenda": {
   "title": "Termine",
   "upcoming": "Demnächst",
-  "past": "Wir waren schon bei",
+  "past": "Vergangene Termine",
   "none": "Neue Termine folgen bald.",
   "all": "Alle Termine",
   "show_dates": "Termine der Show"
  },
  "artists": {
   "title": "Ensemble",
-  "intro": "Die Künstler*innen, die VENDAVAL Leben einhauchen.",
+  "intro": "Die Musiker*innen und Zirkusartist*innen von VENDAVAL.",
   "link": "Seite der Künstler*in",
   "subs_title": "Percussion (Vertretung)",
   "people": {
@@ -264,7 +350,7 @@
  },
  "contact": {
   "title": "Kontakt",
-  "intro": "Wir sind offen für Buchungen, Workshops, Presse und Kooperationen. Wir freuen uns auf neue Ideen und melden uns bald.",
+  "intro": "Datum und Ort reichen für den Anfang.",
   "invoice": "Buchung und Rechnungsstellung über den Zirkusverein Tub d'assaig 7.70 (Terrassa).",
   "morse": "Uns mal in Morsecode schreiben.",
   "form": {
@@ -288,7 +374,7 @@
  },
  "footer": {
   "credits": "Fotos: David Ugalde (ROAR), Barbara Walzer, Jordi Largo, Albert Garcia · Kleidung: Imaginario de Mónica, Tropidelia · Logo: Sara Posillipo · Grafikdesign: bicialta",
-  "hosted": "Mit freier Software gebaut, ohne Cookies und ohne Tracking.",
+  "hosted": "",
   "top": "Nach oben",
   "roles": {
    "photo": "Fotos",
@@ -296,7 +382,8 @@
    "logo": "Logo",
    "design": "Grafikdesign"
   },
-  "colon": ":"
+  "colon": ":",
+  "games": "Spiele"
  },
  "a11y": {
   "title": "Barrierefreiheit",
@@ -360,9 +447,9 @@
  },
  "play": {
   "title": "Spielt mit VENDAVAL",
-  "lede": "Spiele für die ganze Crew: Findet euren Posten an Bord, singt im Chimären-Chor und weckt den Feuerdrachen, der sich auf dieser Website versteckt.",
+  "lede": "Spiele für die ganze Crew: Findet euren Posten an Bord, singt im Chimären-Chor und weckt den Feuerdrachen, der sich auf dieser Seite versteckt.",
   "dragon_title": "Der Feuerdrache und seine Welt",
-  "dragon_text": "Auf jeder Seite dieser Website versteckt sich ein Feuerdrache, und hinter ihm eine ganze Meereswelt. So geht es hinein:",
+  "dragon_text": "Auf dieser Seite versteckt sich ein Feuerdrache, und hinter ihm eine ganze Meereswelt.",
   "dragon_steps": [
    "Eine leere Stelle der Seite gedrückt halten (keinen Link, keine Schaltfläche, kein Bild). Das klappt mit der Maus und mit dem Finger.",
    "Weiter gedrückt halten: Das Netz fängt an zu jonglieren, dann schlüpft ein Feuerdrache und ringelt sich um den Finger.",
@@ -407,6 +494,50 @@
     "a": "Die Wirbel",
     "b": "Mit dem Finger über das Wasser wischen: Jede neue Berührung malt Wirbel in einer anderen Farbe und schubst alles, was sie trifft, ein wenig an."
    }
-  ]
+  ],
+  "steps_title": "So geht es hinein"
+ },
+ "home_order": [
+  "shows",
+  "about",
+  "glance",
+  "agenda",
+  "workshops",
+  "contact"
+ ],
+ "glance": {
+  "title": "Auf einen Blick",
+  "lead": "",
+  "rows": [
+   {
+    "a": "Format",
+    "b": "Mobile Straßenshows für alle Altersgruppen, tagsüber oder abends"
+   },
+   {
+    "a": "Besetzung",
+    "b": "Von 1 Person (Imaginary Friend) bis 8 (VENDAVAL Brass)"
+   },
+   {
+    "a": "Sets",
+    "b": "VENDAVAL Brass: 30 Minuten, bis zu drei pro Tag, 10 Minuten Pause zwischen den Sets"
+   },
+   {
+    "a": "Ton",
+    "b": "Akustisch. Auf einem Platz bringen wir eigene Funkmikrofone mit. Keine Technik-Crew nötig"
+   },
+   {
+    "a": "Zugang",
+    "b": "Spiele ohne Worte erklärt. Touch Tour und Relaxed-Fassung auf Anfrage"
+   },
+   {
+    "a": "Anreise",
+    "b": "Aus Barcelona. Workshops am selben Tag wie eine Show"
+   },
+   {
+    "a": "Unterlagen",
+    "b": "Dossiers und Rider in 7 Sprachen"
+   }
+  ],
+  "more": "Dossiers, Rider und Pressefotos"
  }
 }

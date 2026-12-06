@@ -56,7 +56,7 @@
         'shows': shows|map(attribute='id')|list + ['downloads'],
         'workshops': workshop_groups|map(attribute='id')|list,
         'about': ['artists', 'video'],
-        'play': ['crew', 'chimera']} %}
+        'play': ['dragon', 'crew', 'chimera']} %}
       {% for k, label, u, _ in menu %}<li{% if subs.get(k) %} class="has-sub"{% endif %}><a href="{{ u }}"{% if page == k or (k == 'about' and page == 'artists') or (k == 'play' and page in ('play', 'crew')) or (k == 'shows' and page in ('show', 'downloads')) %} aria-current="page"{% endif %}>{{ label }}</a>
         {% if subs.get(k) %}<button class="sub-toggle" type="button" aria-expanded="false" aria-controls="sub-{{ k }}" aria-label="{{ label }}: {{ t.nav.more }}"><span aria-hidden="true">▾</span></button><ul class="sub" id="sub-{{ k }}">{% for sk in subs[k] %}
           {% if sk == 'downloads' %}<li><a href="{{ H }}downloads/"{% if page == 'downloads' %} aria-current="page"{% endif %}>{{ t.nav.downloads }}</a></li>
@@ -64,11 +64,11 @@
           {% elif k == 'workshops' %}<li><a href="{{ H }}workshops/#ws-{{ sk }}">{{ t.workshops.groups[sk].title }}</a></li>
           {% elif sk == 'artists' %}<li><a href="{{ H }}artists/"{% if page == 'artists' %} aria-current="page"{% endif %}>{{ t.nav.artists }}</a></li>
           {% elif sk == 'video' %}<li><a href="https://youtube.com/@VENDAVAL.youtube" rel="noopener" target="_blank">{{ t.nav.video }}</a></li>
+          {% elif sk == 'dragon' %}<li><a href="{{ H }}play/#play-dragon">{{ (t.get('play') or i18n['en']['play']).dragon_title }}</a></li>
           {% elif sk == 'crew' %}<li><a href="{{ H }}crew/"{% if page == 'crew' %} aria-current="page"{% endif %}>{{ t.crew.home_title }}</a></li>
           {% elif sk == 'chimera' %}<li><a href="{{ R }}chimera-opera/?lang={{ lang }}">VENDAVAL Chimera Opera</a></li>{% endif %}
         {% endfor %}</ul>{% endif %}</li>{% endfor %}
     </ul>
-    <button type="button" class="a11y-btn" aria-expanded="false" aria-controls="a11y-panel">{{ t.a11y.title }}</button>
     {#- social icons at the end of the phone menu (on wide screens they are in the footer) #}
     <ul class="socials nav-socials">
       {% for so in socials %}<li><a class="soc soc-{{ so.id }}" href="{{ so.url }}" rel="noopener" target="_blank" aria-label="{{ so.label }}">{{ icon(so.id) }}</a></li>{% endfor %}
@@ -126,7 +126,7 @@
   <div class="wrap">
     <h2>{{ t.glance.title }}</h2>
     {% if t.glance.lead %}<p class="lead">{{ t.glance.lead }}</p>{% endif %}
-    <dl class="glance">{% for k, v in t.glance.rows %}<div><dt>{{ k }}</dt><dd>{{ v }}</dd></div>{% endfor %}</dl>
+    <dl class="glance">{% for r in t.glance.rows %}<div><dt>{{ r.a }}</dt><dd>{{ r.b }}</dd></div>{% endfor %}</dl>
     {% if t.glance.more %}<p class="plain-link"><a href="{{ H }}downloads/">{{ t.glance.more }}</a></p>{% endif %}
   </div>
 </section>{% endif %}<!--/sec:glance-->
@@ -214,7 +214,7 @@
         <h1 class="show-title">{{ st.name }}</h1>
         {% set ez = t.easy.get('show', {}).get(s.id) %}{% if ez %}<div class="std">{% endif %}{% for p in st.text %}<p>{{ p }}</p>{% endfor %}{% if ez %}</div>
         <div class="easy">{% for p in ez %}<p>{{ p }}</p>{% endfor %}</div>{% endif %}
-        {% if st.sheet %}<table class="sheet"><caption>{{ t.shows.sheet }}</caption>{% for k, v in st.sheet %}<tr><th scope="row">{{ k }}</th><td>{{ v }}</td></tr>{% endfor %}</table>{% endif %}
+        {% if st.sheet %}<table class="sheet"><caption>{{ t.shows.sheet }}</caption>{% for r in st.sheet %}<tr><th scope="row">{{ r.a }}</th><td>{{ r.b }}</td></tr>{% endfor %}</table>{% endif %}
       </div>
     </div>
     {% if s.gallery %}
@@ -308,6 +308,35 @@
     <h1>{{ P.title }}</h1>
     <p class="lead">{{ P.lede }}</p>
   </div>
+</section>
+<section id="play-dragon" class="sec navy">
+  <div class="wrap play-dragon">
+    <figure class="play-demo">
+      <video src="{{ R }}video/fire-dragon-demo.mp4" poster="{{ R }}video/fire-dragon-demo.webp" width="640" height="400" muted loop playsinline preload="none" aria-label="{{ P.dragon_video }}"></video>
+    </figure>
+    <div>
+      <h2>{{ P.dragon_title }}</h2>
+      <p>{{ P.dragon_text }}</p>
+      <div class="play-try">{{ P.try }}</div>
+      <details class="play-box">
+        <summary>{{ P.steps_title }}</summary>
+        <ol class="play-steps">{% for x in P.dragon_steps %}<li>{{ x }}</li>{% endfor %}</ol>
+        <div class="play-note"><p>{{ P.dragon_note }}</p><button type="button" class="play-a11y" aria-label="{{ t.a11y.title }}" title="{{ t.a11y.title }}" onclick="event.stopPropagation();var b=document.querySelector('.a11y-btn');if(b)b.click()"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="4" r="2"/><path d="M21 9h-6v13h-2v-6h-2v6H9V9H3V7h18z"/></svg></button></div>
+      </details>
+      {% if P.world %}<details class="play-box">
+        <summary>{{ P.world_title }}</summary>
+        <p>{{ P.world_text }}</p>
+        <dl class="play-world">{% for it in P.world %}<div><dt>{{ it.a }}</dt><dd>{{ it.b }}</dd></div>{% endfor %}</dl>
+      </details>{% endif %}
+    </div>
+  </div>
+  <script>(function(){var v=document.querySelector('.play-demo video');if(!v)return;var h=document.documentElement;
+    function still(){return h.classList.contains('a11y-motion')||(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches)}
+    function go(){if(still()){v.pause();v.controls=true}else{v.controls=false;var p=v.play();p&&p.catch(function(){v.controls=true})}}
+    if('IntersectionObserver'in window)new IntersectionObserver(function(e){e[0].isIntersecting?go():v.pause()}).observe(v);else go();
+    new MutationObserver(function(){if(still()){v.pause();v.controls=true}}).observe(h,{attributes:true,attributeFilter:['class']});})();</script>
+</section>
+<section class="sec cream play-games play-more">
   <div id="play-crew" class="wrap home-crew">
     <svg class="crew-pennants" viewBox="0 0 240 14" preserveAspectRatio="none" aria-hidden="true" focusable="false">{% for i in range(10) %}<polygon class="p{{ loop.index0 % 4 + 1 }}" points="{{ i*24 }},0 {{ i*24+24 }},0 {{ i*24+12 }},14"/>{% endfor %}</svg>
     <div class="home-crew-body">
@@ -332,28 +361,6 @@
   <img loading="lazy" src="{{ R }}img/chimera-opera-800.webp" alt="VENDAVAL Chimera Opera">
   <span class="cc-text"><strong>{{ t.chimera.title }}</strong> {{ t.chimera.text }} <span class="btn btn-small">{{ t.chimera.cta }}</span></span>
 </a></div>
-</section>
-<section id="play-dragon" class="sec navy">
-  <div class="wrap play-dragon">
-    <figure class="play-demo">
-      <video src="{{ R }}video/fire-dragon-demo.mp4" poster="{{ R }}video/fire-dragon-demo.webp" width="640" height="400" muted loop playsinline preload="none" aria-label="{{ P.dragon_video }}"></video>
-    </figure>
-    <div>
-      <h2>{{ P.dragon_title }}</h2>
-      <p>{{ P.dragon_text }}</p>
-      <ol class="play-steps">{% for x in P.dragon_steps %}<li>{{ x }}</li>{% endfor %}</ol>
-      <div class="play-try">{{ P.try }}</div>
-      <div class="play-note"><p>{{ P.dragon_note }}</p><button type="button" class="play-a11y" aria-label="{{ t.a11y.title }}" title="{{ t.a11y.title }}" onclick="event.stopPropagation();var b=document.querySelector('.a11y-btn');if(b)b.click()"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="4" r="2"/><path d="M21 9h-6v13h-2v-6h-2v6H9V9H3V7h18z"/></svg></button></div>
-      {% if P.world %}<h3 class="play-world-h">{{ P.world_title }}</h3>
-      <p>{{ P.world_text }}</p>
-      <dl class="play-world">{% for it in P.world %}<div><dt>{{ it.a }}</dt><dd>{{ it.b }}</dd></div>{% endfor %}</dl>{% endif %}
-    </div>
-  </div>
-  <script>(function(){var v=document.querySelector('.play-demo video');if(!v)return;var h=document.documentElement;
-    function still(){return h.classList.contains('a11y-motion')||(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches)}
-    function go(){if(still()){v.pause();v.controls=true}else{v.controls=false;var p=v.play();p&&p.catch(function(){v.controls=true})}}
-    if('IntersectionObserver'in window)new IntersectionObserver(function(e){e[0].isIntersecting?go():v.pause()}).observe(v);else go();
-    new MutationObserver(function(){if(still()){v.pause();v.controls=true}}).observe(h,{attributes:true,attributeFilter:['class']});})();</script>
 </section>
 
 {% elif page == 'crew' %}{% set C = t.crew %}
@@ -438,26 +445,28 @@
   </div>
 </footer>
 
+<a class="to-top" href="#top" aria-label="{{ t.footer.top }}" title="{{ t.footer.top }}" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5l-7 7 1.4 1.4L11 8.8V20h2V8.8l4.6 4.6L19 12z"/></svg></a>
 <div class="a11y">
+  <button type="button" class="a11y-btn" aria-expanded="false" aria-controls="a11y-panel" aria-label="{{ t.a11y.title }}" title="{{ t.a11y.title }}"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="4" r="2"/><path d="M21 9h-6v13h-2v-6h-2v6H9V9H3V7h18z"/></svg></button>
   <div id="a11y-panel" class="a11y-panel" role="group" aria-label="{{ t.a11y.title }}" hidden>
     <p class="a11y-title">{{ t.a11y.title }}</p>
-    <button type="button" data-a="motion" aria-pressed="false">{{ t.a11y.motion }}</button>
+    <button type="button" data-a="motion" aria-pressed="false"><span class="a11y-emo" aria-hidden="true">⏸️</span>{{ t.a11y.motion }}</button>
     <div class="a11y-theme" role="group" aria-label="{{ t.a11y.theme }}">
-      <button type="button" data-a="day" aria-pressed="true">{{ t.a11y.day }}</button>
-      <button type="button" data-a="night" aria-pressed="false">{{ t.a11y.night }}</button>
+      <button type="button" data-a="day" aria-pressed="true"><span class="a11y-emo" aria-hidden="true">☀️</span>{{ t.a11y.day }}</button>
+      <button type="button" data-a="night" aria-pressed="false"><span class="a11y-emo" aria-hidden="true">🌙</span>{{ t.a11y.night }}</button>
     </div>
-    <button type="button" data-a="contrast" aria-pressed="false">{{ t.a11y.contrast }}</button>
-    <button type="button" data-a="links" aria-pressed="false">{{ t.a11y.links }}</button>
-    <button type="button" data-a="spacing" aria-pressed="false">{{ t.a11y.spacing }}</button>
-    <button type="button" data-a="easy" aria-pressed="false" lang="{{ t.html_lang }}">{{ t.a11y.easy }}</button>
-    <div class="a11y-size"><button type="button" data-a="smaller" aria-label="{{ t.a11y.smaller }}">A−</button><span>{{ t.a11y.size }}</span><button type="button" data-a="bigger" aria-label="{{ t.a11y.bigger }}">A+</button></div>
-    <button type="button" data-a="reset" class="a11y-reset">{{ t.a11y.reset }}</button>
+    <button type="button" data-a="contrast" aria-pressed="false"><span class="a11y-emo" aria-hidden="true">🌗</span>{{ t.a11y.contrast }}</button>
+    <button type="button" data-a="links" aria-pressed="false"><span class="a11y-emo" aria-hidden="true">🔗</span>{{ t.a11y.links }}</button>
+    <button type="button" data-a="spacing" aria-pressed="false"><span class="a11y-emo" aria-hidden="true">↕️</span>{{ t.a11y.spacing }}</button>
+    <button type="button" data-a="easy" aria-pressed="false" lang="{{ t.html_lang }}"><span class="a11y-emo" aria-hidden="true">📖</span>{{ t.a11y.easy }}</button>
+    <div class="a11y-size"><button type="button" data-a="smaller" aria-label="{{ t.a11y.smaller }}">A−</button><span><span class="a11y-emo" aria-hidden="true">🔠</span>{{ t.a11y.size }}</span><button type="button" data-a="bigger" aria-label="{{ t.a11y.bigger }}">A+</button></div>
+    <button type="button" data-a="reset" class="a11y-reset"><span class="a11y-emo" aria-hidden="true">🔄</span>{{ t.a11y.reset }}</button>
   </div>
 </div>
 <dialog class="lightbox"><button type="button" class="lb-close" aria-label="{{ t.gallery.close }}">×</button><button type="button" class="lb-nav lb-prev" aria-label="{{ t.gallery.prev }}">‹</button><img alt=""><button type="button" class="lb-nav lb-next" aria-label="{{ t.gallery.next }}">›</button></dialog>
 <script src="{{ R }}assets/site.js?v={{ version }}" defer></script>
-{% if page == 'play' %}<script src="{{ R }}assets/toys.js?v={{ version }}" defer></script>
-<script>window.FLUID_DRAGON={holdMs:1600}</script>
+<script src="{{ R }}assets/toys.js?v={{ version }}" defer></script>
+{% if page == 'play' %}<script>window.FLUID_DRAGON={holdMs:1600}</script>
 <script src="{{ R }}assets/fluid-dragon.js?v={{ version }}" defer></script>{% endif %}
 <script>/* edit on the page: open any page with #edit (see static/assets/edit.js and /admin/) */try{if(location.hash==="#edit"||sessionStorage.getItem("ls-edit")){sessionStorage.setItem("ls-edit","1");
 window.LS_EDIT={repo:"ciaVENDAVAL/vendaval-web",branch:"main",base:"",lang:"{{ lang }}",

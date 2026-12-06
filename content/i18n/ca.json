@@ -3,15 +3,15 @@
  "lang_name": "Català",
  "skip": "Salta al contingut",
  "meta": {
-  "title": "Cia. VENDAVAL – Jocs i música en viu al carrer",
-  "description": "Banda de vents itinerant amb personatges fantàstics en xanques i monocicle. Espectacles de carrer per a tots els públics, des de Barcelona i Terrassa.",
+  "title": "Cia. VENDAVAL – banda de carrer i circ de Barcelona",
+  "description": "Una banda de vents itinerant amb personatges en xanques i monocicle. El públic aprèn els nostres senyals de mans i dirigeix la banda. Espectacles de carrer per a totes les edats, des de Barcelona i Terrassa.",
   "pages": {
    "agenda": "Pròximes i anteriors actuacions de la Cia. VENDAVAL a festivals i pobles de Catalunya i de tot Europa.",
    "artists": "Coneix l'equip de música i circ de la Cia. VENDAVAL: metalls, saxos, bateria, xanques, monocicle i malabars, des de Barcelona i Terrassa.",
    "workshops": "Tallers de xanques, circ, bombolles de sabó i música per a infants i persones adultes, juntament amb els nostres espectacles. Viatgem al vostre espai des de Barcelona.",
    "downloads": "Dossiers, riders tècnics, fotos de premsa i logotips de la Cia. VENDAVAL en 7 idiomes, per a la programació i la premsa.",
    "crew": "Uneix-te a la tripulació de VENDAVAL: troba el teu nom de criatura marina i juga amb la banda.",
-   "play": "Juga amb VENDAVAL: troba el teu nom de tripulant, canta amb el cor de les quimeres i desperta el drac de foc amagat al web."
+   "play": "Juga amb VENDAVAL: troba el teu nom de tripulant, canta amb el cor de les quimeres i desperta el drac de foc."
   }
  },
  "nav": {
@@ -31,23 +31,26 @@
   "more": "més opcions"
  },
  "hero": {
-  "kicker": "Barcelona · Terrassa",
-  "title": "Jocs i música en viu al carrer",
-  "sub": "Una banda de vents itinerant amb personatges fantàstics en xanques i monocicle, dirigida en directe amb senyals de mà.",
-  "cta_book": "Contracteu-nos",
-  "cta_video": "Mireu el vídeo"
+  "kicker": "Banda de carrer i circ · Barcelona · Terrassa",
+  "title": "Una banda de vents que obeeix el públic",
+  "sub": "Sis músics, una persona en xanques i una en monocicle. Dirigim la banda amb senyals de mans, els ensenyem a la gent que ens envolta i deixem que prenguin el comandament.",
+  "cta_book": "Demana una data",
+  "cta_video": "Mira el tràiler",
+  "cta_docs": "Dossiers i riders"
  },
  "about": {
-  "title": "La companyia",
+  "title": "Qui som",
   "p": [
-   "La Cia. VENDAVAL és un col·lectiu de música i circ amb seu a Barcelona i Terrassa. Des del 2024 omplim l'espai públic amb una banda de vents i percussió, personatges fantàstics en xanques i monocicle, malabars i jocs participatius. Els músics venen d'Europa i de les Amèriques, i els seus ritmes barregen funk, balcànic, swing i cúmbia.",
+   "VENDAVAL neix de la necessitat de tocar al carrer, de combinar el circ amb la música en directe. Després de diverses residències vam crear un espectacle flexible, VENDAVAL Brass, que s'adapta a l'espai i a les necessitats de la programació.",
+   "La Cia. VENDAVAL és un col·lectiu de música i circ amb seu a Barcelona i Terrassa. Des del 2024 transformem l'espai públic amb una banda de vents i percussió, personatges fantàstics en xanques i monocicle, malabars i jocs participatius. Els músics venen d'Europa i de les Amèriques, i els seus ritmes barregen funk, balcànic, swing i cúmbia.",
    "Dirigim la banda amb senyals de mà, de manera que cada actuació es compon davant del públic. Coproduïm amb la Cia. Filigranes, i la nostra base de creació és l'Associació de circ Tub d'assaig 7.70, a Terrassa. Els músics també toquen junts a la banda La Senyal.",
    "Hem actuat a Catalunya, Andorra i Alemanya, entre altres a la Fira del Vapor i, a Frankfurt del Main, als festivals de teatre Sommerwerft i Unterwegs."
-  ]
+  ],
+  "alt": "La banda i la persona en xanques davant d'un edifici modernista de maó"
  },
  "shows": {
   "title": "Espectacles",
-  "intro": "Circ de carrer, des d'un personatge amb un sol xanquista fins a grans cercaviles amb 8 artistes i músics.",
+  "intro": "Quatre espectacles, d'un sol personatge en xanques a una cercavila de vuit.",
   "back": "Tots els espectacles",
   "photos": "Fotos",
   "status": {
@@ -55,17 +58,17 @@
    "coproduction": "Coproducció amb la Cia. Filigranes",
    "new": "Nou"
   },
-  "facts": "Fitxa",
+  "facts": "En resum",
   "more": "Més informació",
-  "see": "Veure l'espectacle"
+  "see": "Sobre l'espectacle",
+  "sheet": "Fitxa"
  },
  "show": {
   "brass": {
    "name": "VENDAVAL Brass",
    "kicker": "Itinerant de carrer amb música en viu",
    "text": [
-    "VENDAVAL Brass és una banda itinerant que converteix el carrer en una festa en moviment: un poble de dracs errant amb atrezzo mariner. Comença amb una cúmbia encomanadissa mentre dos personatges clownescos omplen l'espai d'humor amb xanques, monocicle i malabars.",
-    "Tres saxos, trompeta, sousàfon i bateria portàtil marquen el ritme i improvisen en directe amb senyals de mà. Amb vestuari i atrezzo mariners i jocs participatius, VENDAVAL proposa un viatge festiu, poètic i compartit. Pot portar el públic d'un escenari a l'altre o fer-se seva una plaça durant un passi de 30 minuts."
+    "Sis músics vestits de criatures marines, una persona en xanques i una en monocicle. Toquen cúmbia, funk i balcànic seguint senyals de mans, i ensenyen els senyals al públic."
    ],
    "facts": [
     "Itinerant de carrer, de dia o de nit",
@@ -79,14 +82,37 @@
    "extra_title": "Concert enmig del públic",
    "extra_text": "Per a festivals de música: la banda toca a la plaça, davant de l'escenari, durant els canvis entre concerts. 30 minuts, màxim 2 passis al dia, so amplificat amb 8 micròfons sense fils al PA del festival. Les xanques, sempre entre el públic; la banda pot pujar a l'escenari.",
    "access_title": "Accessibilitat",
-   "access": "No calen paraules: els jocs s'expliquen amb gestos i saludem el públic en la seva llengua. A petició: visita tàctil abans de cada espectacle i una versió relaxada, més tranquil·la, per a grups previstos. Amb l'espai podem afegir audiodescripció, bucles magnètics, motxilles vibratòries i llengua de signes. Tots els detalls al rider d'accessibilitat."
+   "access": "No calen paraules: els jocs s'expliquen amb gestos i saludem el públic en la seva llengua. A petició: visita tàctil abans de cada espectacle i una versió relaxada, més tranquil·la, per a grups previstos. Amb l'espai podem afegir audiodescripció, bucles magnètics, motxilles vibratòries i llengua de signes. Tots els detalls al rider d'accessibilitat.",
+   "line": "8 artistes, 30 minuts, sense personal tècnic, fins a tres passis al dia.",
+   "sheet": [
+    {
+     "a": "Durada",
+     "b": "Passis de 30 minuts, fins a tres al dia, pausa de 10 minuts"
+    },
+    {
+     "a": "Artistes",
+     "b": "8: 6 músics i 2 artistes de circ (mínim 4 músics)"
+    },
+    {
+     "a": "Tècnics",
+     "b": "No cal"
+    },
+    {
+     "a": "So",
+     "b": "Acústic; en una plaça, amb els nostres micròfons sense fil"
+    },
+    {
+     "a": "Públic",
+     "b": "Totes les edats, de dia o de nit, itinerant o en una plaça"
+    }
+   ]
   },
   "joc": {
    "status": "creation",
    "name": "El Joc Etern",
    "kicker": "Espectacle itinerant amb escenari mòbil · títol provisional",
    "text": [
-    "Aquesta obra en procés és pura fantasia: dracs, mags i criatures mitològiques que juguen amb les persones. Tres criatures del mar, entre clownesques i mitològiques, busquen el Joc Etern, una relíquia màgica que permet jugar per sempre a qui la toca, i conviden totes les persones que troben pel camí a sumar-se a la recerca.",
+    "Una obra en procés plena de dracs, mags i criatures mitològiques que juguen amb les persones. Tres criatures del mar, entre còmiques i mitològiques, busquen el Joc Etern, una relíquia que permet jugar per sempre a qui la toca. Demanen ajuda a totes les persones que troben.",
     "Una tripulació de cinc intèrprets viatja amb el Windy, una Vespa elèctrica de tres rodes que remolca un vaixell, tots dos en construcció des del 2025. A l'inici del 2027, el nostre equip de música i de circ multidisciplinari està a punt per començar els assajos amb aquest escenari mòbil. Jordi Torrens condueix el Windy; Albert Pérez i tyle fernández van en xanques. Quan el Windy s'atura, Jordi salta al monocicle i es passa maces de malabars amb l'Albert, dalt de les xanques. Albert, Jordi i tyle porten els jocs i el fil teatral de la història.",
     "La música la fan Alián Rodrigues i Stefano Ferraro, a partir de la seva experiència amb Yiflauki i amb el duo d'electrònica 3L3M3NTS: loop station, sons electrònics, bateria, un xilòfon i didgeridoos de tubs de plàstic fets a mà, i micròfons piezoelèctrics que converteixen el vaixell en un instrument. tyle s'hi suma amb trompeta o acordió.",
     "Dedicarem un període de recerca a crear i provar jocs participatius inclusius, amb el tacte, la vibració o la llengua de signes integrats des del principi, i a tancar la història i els personatges. L'estrena arribarà després de la recerca."
@@ -97,6 +123,25 @@
     "60 minuts (en procés)",
     "5 intèrprets, repartiment fix (en procés)",
     "Per a festivals de circ, teatre i música, festes majors i escoles"
+   ],
+   "line": "Tres criatures del mar i Windy, una Vespa elèctrica de tres rodes que arrossega una barca, en construcció des del 2025. Els assajos comencen el 2027; l'estrena arribarà després d'un període de recerca sobre jocs inclusius amb tacte, vibració i llengua de signes.",
+   "sheet": [
+    {
+     "a": "Durada",
+     "b": "60 minuts (en procés)"
+    },
+    {
+     "a": "Artistes",
+     "b": "5, repartiment fix (en procés)"
+    },
+    {
+     "a": "Escenari",
+     "b": "Windy, un escenari mòbil elèctric (4,66 × 1,55 × 3 m)"
+    },
+    {
+     "a": "Per a",
+     "b": "Festivals de circ, teatre i música, festes majors i escoles"
+    }
    ]
   },
   "freakfrac": {
@@ -104,14 +149,31 @@
    "name": "Freak Frac",
    "kicker": "Itinerant amb música en viu, xanques, malabars i salt de corda",
    "text": [
-    "Una colla de personatges clownescos molt alts recorre els carrers darrere la banda i el seu director. Pel camí s'aturen a fer malabars amb maces i diàbolos i a saltar a corda, sempre amb música en viu. Creat el 2013 per la Cia. Filigranes i l'Associació de circ Tub d'assaig.",
-    "Ideal per a fires, mercats, cavalcades i rues, on el contacte amb el públic és el primer."
+    "Personatges molt alts en xanques caminen darrere la banda i el seu director, i s'aturen per fer malabars i saltar a corda. Creat el 2013 per la Cia. Filigranes i Tub d'assaig. Per a fires, mercats, cavalcades i cercaviles."
    ],
    "facts": [
     "A l'aire lliure o en interior",
     "Per a tots els públics",
     "Durada i nombre d'artistes adaptables a l'esdeveniment",
     "Preparació: 1 h 30 min"
+   ],
+   "sheet": [
+    {
+     "a": "Durada",
+     "b": "S'adapta a l'esdeveniment"
+    },
+    {
+     "a": "Artistes",
+     "b": "S'adapta a l'esdeveniment"
+    },
+    {
+     "a": "Preparació",
+     "b": "1 h 30 min"
+    },
+    {
+     "a": "On",
+     "b": "A l'aire lliure o en interior, totes les edats"
+    }
    ]
   },
   "friend": {
@@ -130,22 +192,45 @@
     "30 minuts",
     "Sol, amb música en viu o amb acrobàcies"
    ],
-   "dossier_soon": "Dossier disponible a petició."
+   "dossier_soon": "Dossier disponible a petició.",
+   "sheet": [
+    {
+     "a": "Durada",
+     "b": "30 minuts"
+    },
+    {
+     "a": "Artistes",
+     "b": "1–2"
+    },
+    {
+     "a": "Formats",
+     "b": "Sol, amb música en directe o amb acrobàcies"
+    },
+    {
+     "a": "Públic",
+     "b": "Totes les edats, itinerant, de dia o de nit"
+    }
+   ]
   }
  },
  "video": {
   "title": "Vídeo",
-  "intro": "Mira VENDAVAL al carrer.",
+  "intro": "",
   "play": "Reprodueix el vídeo",
   "consent": "En prémer el botó es carregarà el vídeo des de YouTube, que pot instal·lar galetes.",
   "watch_on": "Mireu-lo a",
   "items": {
    "brass_trailer": "Tràiler de VENDAVAL Brass"
-  }
+  },
+  "channel": "Més vídeos al nostre canal de YouTube",
+  "pause": "Pausa",
+  "resume": "Reprodueix",
+  "sound_on": "Activa el so",
+  "sound_off": "Silencia"
  },
  "workshops": {
   "title": "Tallers",
-  "intro": "Les artistes de VENDAVAL ofereixen tallers de circ i de música per a joves i adults, impartits per professionals en actiu. Els oferim en combinació amb un dels nostres espectacles i venim de Barcelona.",
+  "intro": "Xanques, circ i música, el mateix dia que l'espectacle.",
   "groups": {
    "stilts": {
     "title": "Xanques",
@@ -171,19 +256,20 @@
    }
   },
   "ask": "Demana'ls aquí.",
-  "note": "Tota la informació als dossiers dels tallers."
+  "note": "Tota la informació als dossiers dels tallers.",
+  "more": "Tots els tallers"
  },
  "agenda": {
   "title": "Agenda",
   "upcoming": "Properes dates",
-  "past": "Hem estat a",
+  "past": "Dates passades",
   "none": "Aviat anunciarem noves dates.",
   "all": "Totes les dates",
   "show_dates": "Dates de l'espectacle"
  },
  "artists": {
   "title": "Artistes",
-  "intro": "Les artistes que donen vida al VENDAVAL.",
+  "intro": "Els músics i artistes de circ de VENDAVAL.",
   "link": "Web de l'artista",
   "subs_title": "Percussió de suplència",
   "people": {
@@ -264,7 +350,7 @@
  },
  "contact": {
   "title": "Contacte",
-  "intro": "Estem disponibles per a contractacions, tallers, premsa i col·laboracions. Expliqueu-nos la vostra idea i us respondrem aviat.",
+  "intro": "Digue'ns la data i el poble.",
   "invoice": "Contractació i facturació a través de l'Associació de circ Tub d'assaig 7.70 (Terrassa).",
   "morse": "També ens podeu escriure en codi Morse.",
   "form": {
@@ -288,7 +374,7 @@
  },
  "footer": {
   "credits": "Fotografia: David Ugalde (ROAR), Barbara Walzer, Jordi Largo, Albert Garcia · Vestuari: Imaginario de Mónica, Tropidelia · Logo: Sara Posillipo · Disseny gràfic: bicialta",
-  "hosted": "Web feta amb programari lliure, sense galetes ni seguiment.",
+  "hosted": "",
   "top": "Torna a dalt",
   "roles": {
    "photo": "Fotografia",
@@ -296,7 +382,8 @@
    "logo": "Logo",
    "design": "Disseny gràfic"
   },
-  "colon": ":"
+  "colon": ":",
+  "games": "Jocs"
  },
  "a11y": {
   "title": "Accessibilitat",
@@ -360,9 +447,9 @@
  },
  "play": {
   "title": "Juga amb VENDAVAL",
-  "lede": "Jocs per a tota la tripulació: descobreix la teva feina a bord, canta amb el cor de les quimeres i desperta el drac de foc amagat en aquest web.",
+  "lede": "Jocs per a tota la tripulació: descobreix la teva feina a bord, canta amb el cor de les quimeres i desperta el drac de foc amagat en aquesta pàgina.",
   "dragon_title": "El drac de foc i el seu món",
-  "dragon_text": "A cada pàgina d'aquest web hi ha un drac de foc amagat, i darrere seu, tot un món de mar. Així hi entres:",
+  "dragon_text": "En aquesta pàgina hi ha un drac de foc amagat, i darrere seu, tot un món de mar.",
   "dragon_steps": [
    "Mantén premut un espai buit de la pàgina (no un enllaç, un botó o una imatge). Funciona amb el ratolí i amb el dit.",
    "Continua prement: la xarxa comença a fer malabars i després neix un drac de foc que s'enrosca al voltant del teu dit.",
@@ -407,6 +494,50 @@
     "a": "Els remolins",
     "b": "Llisca el dit per l'aigua: cada toc nou pinta remolins d'un altre color i empeny una mica tot el que troba."
    }
-  ]
+  ],
+  "steps_title": "Com s'hi entra"
+ },
+ "home_order": [
+  "shows",
+  "about",
+  "glance",
+  "agenda",
+  "workshops",
+  "contact"
+ ],
+ "glance": {
+  "title": "D'un cop d'ull",
+  "lead": "",
+  "rows": [
+   {
+    "a": "Format",
+    "b": "Espectacles itinerants de carrer per a totes les edats, de dia o de nit"
+   },
+   {
+    "a": "Repartiment",
+    "b": "D'1 artista (Amigui Imaginari) a 8 (VENDAVAL Brass)"
+   },
+   {
+    "a": "Passis",
+    "b": "VENDAVAL Brass: 30 minuts, fins a tres al dia, amb 10 minuts de pausa entre passis"
+   },
+   {
+    "a": "So",
+    "b": "Acústic. En una plaça portem els nostres micròfons sense fil. No cal personal tècnic"
+   },
+   {
+    "a": "Accessibilitat",
+    "b": "Jocs explicats sense paraules. Touch Tour i versió relaxada a demanda"
+   },
+   {
+    "a": "Desplaçament",
+    "b": "Des de Barcelona. Tallers el mateix dia que l'espectacle"
+   },
+   {
+    "a": "Documents",
+    "b": "Dossiers i riders en 7 llengües"
+   }
+  ],
+  "more": "Dossiers, riders i fotos de premsa"
  }
 }

@@ -241,6 +241,11 @@ collections:
         widget: string
         required: false
         i18n: true
+      - name: cta_docs
+        label: Cta docs
+        widget: string
+        required: false
+        i18n: true
       i18n: true
     - name: about
       label: Home · the company
@@ -255,6 +260,11 @@ collections:
       - name: p
         label: P
         widget: list
+        required: false
+        i18n: true
+      - name: alt
+        label: Alt
+        widget: string
         required: false
         i18n: true
       i18n: true
@@ -319,6 +329,11 @@ collections:
         widget: string
         required: false
         i18n: true
+      - name: sheet
+        label: Sheet
+        widget: string
+        required: false
+        i18n: true
       i18n: true
     - name: show
       label: Shows · each show page
@@ -371,6 +386,29 @@ collections:
           widget: text
           required: false
           i18n: true
+        - name: line
+          label: Line
+          widget: text
+          required: false
+          i18n: true
+        - name: sheet
+          label: Sheet
+          widget: list
+          collapsed: true
+          fields:
+          - name: a
+            label: Column 1
+            widget: string
+            required: false
+            i18n: true
+          - name: b
+            label: Column 2
+            widget: string
+            required: false
+            i18n: true
+          summary: '{{fields.a}} · {{fields.b}}'
+          required: false
+          i18n: true
         i18n: true
       - name: joc
         label: Joc
@@ -402,6 +440,29 @@ collections:
           widget: list
           required: false
           i18n: true
+        - name: line
+          label: Line
+          widget: text
+          required: false
+          i18n: true
+        - name: sheet
+          label: Sheet
+          widget: list
+          collapsed: true
+          fields:
+          - name: a
+            label: Column 1
+            widget: string
+            required: false
+            i18n: true
+          - name: b
+            label: Column 2
+            widget: string
+            required: false
+            i18n: true
+          summary: '{{fields.a}} · {{fields.b}}'
+          required: false
+          i18n: true
         i18n: true
       - name: freakfrac
         label: Freakfrac
@@ -431,6 +492,24 @@ collections:
         - name: facts
           label: Facts
           widget: list
+          required: false
+          i18n: true
+        - name: sheet
+          label: Sheet
+          widget: list
+          collapsed: true
+          fields:
+          - name: a
+            label: Column 1
+            widget: string
+            required: false
+            i18n: true
+          - name: b
+            label: Column 2
+            widget: string
+            required: false
+            i18n: true
+          summary: '{{fields.a}} · {{fields.b}}'
           required: false
           i18n: true
         i18n: true
@@ -467,6 +546,24 @@ collections:
         - name: dossier_soon
           label: Dossier soon
           widget: string
+          required: false
+          i18n: true
+        - name: sheet
+          label: Sheet
+          widget: list
+          collapsed: true
+          fields:
+          - name: a
+            label: Column 1
+            widget: string
+            required: false
+            i18n: true
+          - name: b
+            label: Column 2
+            widget: string
+            required: false
+            i18n: true
+          summary: '{{fields.a}} · {{fields.b}}'
           required: false
           i18n: true
         i18n: true
@@ -512,6 +609,31 @@ collections:
           required: false
           i18n: true
         i18n: true
+      - name: channel
+        label: Channel
+        widget: string
+        required: false
+        i18n: true
+      - name: pause
+        label: Pause
+        widget: string
+        required: false
+        i18n: true
+      - name: resume
+        label: Resume
+        widget: string
+        required: false
+        i18n: true
+      - name: sound_on
+        label: Sound on
+        widget: string
+        required: false
+        i18n: true
+      - name: sound_off
+        label: Sound off
+        widget: string
+        required: false
+        i18n: true
       i18n: true
     - name: workshops
       label: Workshops
@@ -525,7 +647,7 @@ collections:
         i18n: true
       - name: intro
         label: Intro
-        widget: text
+        widget: string
         required: false
         i18n: true
       - name: groups
@@ -589,6 +711,11 @@ collections:
         i18n: true
       - name: note
         label: Note
+        widget: string
+        required: false
+        i18n: true
+      - name: more
+        label: More
         widget: string
         required: false
         i18n: true
@@ -991,7 +1118,7 @@ collections:
         i18n: true
       - name: intro
         label: Intro
-        widget: text
+        widget: string
         required: false
         i18n: true
       - name: invoice
@@ -1139,6 +1266,11 @@ collections:
         i18n: true
       - name: colon
         label: Colon
+        widget: string
+        required: false
+        i18n: true
+      - name: games
+        label: Games
         widget: string
         required: false
         i18n: true
@@ -1478,6 +1610,56 @@ collections:
           required: false
           i18n: true
         summary: '{{fields.a}} · {{fields.b}}'
+        required: false
+        i18n: true
+      - name: steps_title
+        label: Steps title
+        widget: string
+        required: false
+        i18n: true
+      i18n: true
+    - name: home_order
+      label: Home · order of the sections
+      hint: Section ids in the order they appear on the home page of this language. Don’t rename them.
+      widget: list
+      required: false
+      i18n: true
+    - name: glance
+      label: Home · at a glance
+      widget: object
+      collapsed: true
+      fields:
+      - name: title
+        label: Title
+        widget: string
+        required: false
+        i18n: true
+      - name: lead
+        label: Lead
+        widget: string
+        required: false
+        i18n: true
+      - name: rows
+        label: Rows
+        widget: list
+        collapsed: true
+        fields:
+        - name: a
+          label: Column 1
+          widget: string
+          required: false
+          i18n: true
+        - name: b
+          label: Column 2
+          widget: text
+          required: false
+          i18n: true
+        summary: '{{fields.a}} · {{fields.b}}'
+        required: false
+        i18n: true
+      - name: more
+        label: More
+        widget: string
         required: false
         i18n: true
       i18n: true

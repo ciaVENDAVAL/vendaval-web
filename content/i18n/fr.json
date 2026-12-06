@@ -3,15 +3,15 @@
  "lang_name": "Français",
  "skip": "Aller au contenu",
  "meta": {
-  "title": "Cia. VENDAVAL – Jeux et musique live dans la rue",
-  "description": "Fanfare déambulatoire avec des personnages fantastiques sur échasses et monocycle. Spectacles de rue tout public, depuis Barcelone et Terrassa.",
+  "title": "Cia. VENDAVAL – fanfare de rue et cirque de Barcelone",
+  "description": "Une fanfare déambulatoire avec des personnages sur échasses et monocycle. Le public apprend nos signes de la main et dirige la fanfare. Spectacles de rue pour tous les âges, depuis Barcelone et Terrassa.",
   "pages": {
    "agenda": "Prochaines et anciennes représentations de la Cia. VENDAVAL dans des festivals et des villes de Catalogne et de toute l'Europe.",
    "artists": "L'équipe de musique et de cirque de la Cia. VENDAVAL : cuivres, saxophones, batterie, échasses, monocycle et jonglage, depuis Barcelone et Terrassa.",
    "workshops": "Ateliers d'échasses, de cirque, de bulles de savon et de musique pour enfants et adultes, en lien avec nos spectacles. Nous venons jusqu'à votre lieu depuis Barcelone.",
    "downloads": "Dossiers, fiches techniques, photos presse et logos de la Cia. VENDAVAL en 7 langues, pour la programmation et la presse.",
    "crew": "Rejoignez l'équipage de VENDAVAL : trouvez votre nom de créature marine et jouez avec la fanfare.",
-   "play": "Joue avec VENDAVAL : trouve ton nom de marin, chante avec le chœur des chimères et réveille le dragon de feu caché dans le site."
+   "play": "Joue avec VENDAVAL : trouve ton nom de marin, chante avec le chœur des chimères et réveille le dragon de feu."
   }
  },
  "nav": {
@@ -31,23 +31,26 @@
   "more": "plus d'options"
  },
  "hero": {
-  "kicker": "Barcelone · Terrassa",
-  "title": "Jeux et musique live dans la rue",
-  "sub": "Une fanfare déambulatoire avec des personnages fantastiques sur échasses et monocycle, dirigée en direct par des signes de la main.",
-  "cta_book": "Nous programmer",
-  "cta_video": "Voir la vidéo"
+  "kicker": "Fanfare de rue et cirque · Barcelone · Terrassa",
+  "title": "Une fanfare qui obéit au public",
+  "sub": "Six musicien·nes, un personnage sur échasses et un sur monocycle. Nous dirigeons la fanfare avec des signes de la main, nous les apprenons au public autour de nous, puis nous le laissons prendre les commandes.",
+  "cta_book": "Demander une date",
+  "cta_video": "Voir la bande-annonce",
+  "cta_docs": "Dossiers et fiches techniques"
  },
  "about": {
-  "title": "La compagnie",
+  "title": "Qui sommes-nous",
   "p": [
-   "La Cia. VENDAVAL est un collectif de musique et de cirque basé à Barcelone et à Terrassa. Depuis 2024, nous investissons l'espace public avec une fanfare de cuivres et percussions, des personnages fantastiques sur échasses et monocycle, de la jonglerie et des jeux participatifs. Les musicien·nes viennent d'Europe et des Amériques, et leurs rythmes mêlent funk, balkan, swing et cumbia.",
+   "VENDAVAL est né du besoin de jouer dans la rue, d'associer le cirque à la musique live. Après plusieurs résidences, nous avons créé un spectacle flexible, VENDAVAL Brass, qui s'adapte au lieu et aux besoins de la programmation.",
+   "La Cia. VENDAVAL est un collectif de musique et de cirque basé à Barcelone et à Terrassa. Depuis 2024, nous transformons l'espace public avec une fanfare de cuivres et percussions, des personnages fantastiques sur échasses et monocycle, de la jonglerie et des jeux participatifs. Les musicien·nes viennent d'Europe et des Amériques, et leurs rythmes mêlent funk, balkan, swing et cumbia.",
    "Nous dirigeons la fanfare par des signes de la main : chaque représentation se compose devant le public. Nous coproduisons avec la Cia. Filigranes, et notre base de création est l'association de cirque Tub d'assaig 7.70 à Terrassa. Les musicien·nes jouent aussi ensemble dans le groupe La Senyal.",
    "Nous avons joué en Catalogne, en Andorre et en Allemagne, notamment à la Fira del Vapor et, à Francfort-sur-le-Main, aux festivals de théâtre Sommerwerft et Unterwegs."
-  ]
+  ],
+  "alt": "La fanfare et le personnage sur échasses devant un bâtiment moderniste en brique"
  },
  "shows": {
   "title": "Spectacles",
-  "intro": "Du cirque de rue, d'un seul personnage sur échasses à une grande parade avec 8 artistes et musicien·nes.",
+  "intro": "Quatre spectacles, d'un seul personnage sur échasses à une parade de huit.",
   "back": "Tous les spectacles",
   "photos": "Photos",
   "status": {
@@ -55,17 +58,17 @@
    "coproduction": "Coproduction avec la Cia. Filigranes",
    "new": "Nouveau"
   },
-  "facts": "Fiche",
+  "facts": "En bref",
   "more": "En savoir plus",
-  "see": "Voir le spectacle"
+  "see": "À propos du spectacle",
+  "sheet": "Fiche"
  },
  "show": {
   "brass": {
    "name": "VENDAVAL Brass",
    "kicker": "Déambulation avec musique live",
    "text": [
-    "VENDAVAL Brass est une fanfare déambulatoire qui transforme la rue en fête en mouvement : un peuple de dragons nomade aux accessoires de marins. Tout commence par une cumbia entraînante, pendant que deux personnages clownesques remplissent l'espace d'humour sur échasses, monocycle et en jonglant.",
-    "Trois saxophones, une trompette, un soubassophone et une batterie portable donnent le rythme et improvisent en direct par signes de la main. Avec des costumes et accessoires marins et des jeux participatifs, VENDAVAL propose un voyage festif, poétique et partagé. Elle peut emmener le public d'une scène à l'autre ou faire vivre une place le temps d'un passage de 30 minutes."
+    "Six musicien·nes en créatures marines, un personnage sur échasses et un sur monocycle. Ils jouent cumbia, funk et balkan sur des signes de la main, et apprennent les signes au public."
    ],
    "facts": [
     "Déambulation, de jour comme de nuit",
@@ -79,14 +82,37 @@
    "extra_title": "Concert au milieu du public",
    "extra_text": "Pour les festivals de musique : la fanfare joue sur la place, devant la scène, pendant les changements de plateau. 30 minutes, 2 passages par jour au maximum, son amplifié avec 8 micros sans fil sur la sono du festival. Le personnage sur échasses reste toujours dans le public ; la fanfare peut monter sur scène.",
    "access_title": "Accessibilité",
-   "access": "Pas besoin de mots : les jeux s'expliquent par des gestes et nous saluons le public dans sa langue. Sur demande : visite tactile avant chaque spectacle et une version relax, plus calme et plus lente, pour des groupes prévus. Avec le lieu, nous pouvons ajouter audiodescription, boucles magnétiques, gilets vibrants et langue des signes. Tous les détails dans la fiche accessibilité."
+   "access": "Pas besoin de mots : les jeux s'expliquent par des gestes et nous saluons le public dans sa langue. Sur demande : visite tactile avant chaque spectacle et une version relax, plus calme et plus lente, pour des groupes prévus. Avec le lieu, nous pouvons ajouter audiodescription, boucles magnétiques, gilets vibrants et langue des signes. Tous les détails dans la fiche accessibilité.",
+   "line": "8 artistes, 30 minutes, sans technicien·ne, jusqu'à trois passages par jour.",
+   "sheet": [
+    {
+     "a": "Durée",
+     "b": "Passages de 30 minutes, jusqu'à trois par jour, pause de 10 minutes"
+    },
+    {
+     "a": "Artistes",
+     "b": "8 : 6 musicien·nes et 2 artistes de cirque (minimum 4 musicien·nes)"
+    },
+    {
+     "a": "Technique",
+     "b": "Aucun·e technicien·ne nécessaire"
+    },
+    {
+     "a": "Son",
+     "b": "Acoustique ; sur une place, avec nos micros sans fil"
+    },
+    {
+     "a": "Public",
+     "b": "Tous les âges, de jour comme de nuit, en déambulation ou sur une place"
+    }
+   ]
   },
   "joc": {
    "status": "creation",
    "name": "El Joc Etern (Le Jeu Éternel)",
    "kicker": "Déambulation avec scène mobile · titre provisoire",
    "text": [
-    "Cette création en cours est pure fantaisie : dragons, mages et créatures mythiques qui jouent avec les humains. Trois créatures de la mer, entre clownesques et mythologiques, cherchent le Jeu Éternel, une relique magique qui permet de jouer pour toujours à qui la touche. Elles invitent tous ceux qu'elles croisent à se joindre à la quête.",
+    "Une création en cours peuplée de dragons, de mages et de créatures mythiques qui jouent avec les humains. Trois créatures de la mer, mi-comiques, mi-mythiques, cherchent le Jeu Éternel, une relique qui permet de jouer pour toujours à qui la touche. Elles demandent de l'aide à toutes les personnes qu'elles croisent.",
     "Un équipage de cinq artistes voyage avec Windy, une Vespa électrique à trois roues qui tire un bateau, tous deux en construction depuis 2025. Début 2027, notre ensemble de musique et de cirque pluridisciplinaire est prêt à commencer les répétitions avec cette scène mobile. Jordi Torrens conduit Windy ; Albert Pérez et tyle fernández sont sur échasses. Quand Windy s'arrête, Jordi saute sur son monocycle et s'échange des massues avec Albert, perché sur ses échasses. Albert, Jordi et tyle mènent les jeux et le fil théâtral de l'histoire.",
     "La musique est signée Alián Rodrigues et Stefano Ferraro, forts de leur expérience avec Yiflauki et avec leur duo électro 3L3M3NTS : loop station, sons électroniques, batterie, un xylophone et des didgeridoos en tubes de plastique faits main, et des micros piézo qui transforment le bateau en instrument. tyle les rejoint à la trompette ou à l'accordéon.",
     "Pendant une période de recherche, nous créerons et testerons des jeux participatifs inclusifs, où le toucher, la vibration ou la langue des signes sont intégrés dès le départ, et nous finaliserons l'histoire et les personnages. La première suivra la recherche."
@@ -97,6 +123,25 @@
     "60 minutes (en cours)",
     "5 artistes, distribution fixe (en cours)",
     "Pour festivals de cirque, de théâtre et de musique, fêtes locales et écoles"
+   ],
+   "line": "Trois créatures de la mer et Windy, une Vespa électrique à trois roues qui tire un bateau, en construction depuis 2025. Les répétitions commencent en 2027 ; la première suivra une période de recherche sur des jeux inclusifs avec le toucher, la vibration et la langue des signes.",
+   "sheet": [
+    {
+     "a": "Durée",
+     "b": "60 minutes (en cours)"
+    },
+    {
+     "a": "Artistes",
+     "b": "5, distribution fixe (en cours)"
+    },
+    {
+     "a": "Scène",
+     "b": "Windy, une scène mobile électrique (4,66 × 1,55 × 3 m)"
+    },
+    {
+     "a": "Pour",
+     "b": "Festivals de cirque, de théâtre et de musique, fêtes locales et écoles"
+    }
    ]
   },
   "freakfrac": {
@@ -104,14 +149,31 @@
    "name": "Freak Frac",
    "kicker": "Déambulation avec musique live, échasses, jonglerie et corde à sauter",
    "text": [
-    "Une troupe de personnages clownesques très grands parcourt les rues derrière la fanfare et son chef. En chemin, ils s'arrêtent pour jongler avec des massues et des diabolos et sauter à la corde, toujours en musique live. Créé en 2013 par la Cia. Filigranes et l'association de cirque Tub d'assaig.",
-    "Idéal pour les foires, marchés, cavalcades et carnavals, où le contact avec le public passe avant tout."
+    "De très grands personnages sur échasses marchent derrière la fanfare et son chef, et s'arrêtent pour jongler et sauter à la corde. Créé en 2013 par la Cia. Filigranes et Tub d'assaig. Pour les foires, marchés, cavalcades et parades."
    ],
    "facts": [
     "En extérieur ou en intérieur",
     "Tout public",
     "Durée et nombre d'artistes adaptables à l'événement",
     "Préparation : 1 h 30"
+   ],
+   "sheet": [
+    {
+     "a": "Durée",
+     "b": "S'adapte à l'événement"
+    },
+    {
+     "a": "Artistes",
+     "b": "S'adapte à l'événement"
+    },
+    {
+     "a": "Préparation",
+     "b": "1 h 30"
+    },
+    {
+     "a": "Lieu",
+     "b": "En extérieur ou en intérieur, tous les âges"
+    }
    ]
   },
   "friend": {
@@ -130,22 +192,45 @@
     "30 minutes",
     "Seul, avec musique live ou avec acrobaties"
    ],
-   "dossier_soon": "Dossier sur demande."
+   "dossier_soon": "Dossier sur demande.",
+   "sheet": [
+    {
+     "a": "Durée",
+     "b": "30 minutes"
+    },
+    {
+     "a": "Artistes",
+     "b": "1–2"
+    },
+    {
+     "a": "Formats",
+     "b": "Solo, avec musique live ou avec acrobaties"
+    },
+    {
+     "a": "Public",
+     "b": "Tous les âges, en déambulation, de jour comme de nuit"
+    }
+   ]
   }
  },
  "video": {
   "title": "Vidéo",
-  "intro": "Découvrez VENDAVAL dans la rue.",
+  "intro": "",
   "play": "Lire la vidéo",
   "consent": "En appuyant sur lecture, la vidéo se charge depuis YouTube, qui peut déposer des cookies.",
   "watch_on": "Voir sur",
   "items": {
    "brass_trailer": "Bande-annonce VENDAVAL Brass"
-  }
+  },
+  "channel": "Plus de vidéos sur notre chaîne YouTube",
+  "pause": "Pause",
+  "resume": "Lecture",
+  "sound_on": "Activer le son",
+  "sound_off": "Couper le son"
  },
  "workshops": {
   "title": "Ateliers",
-  "intro": "Les artistes de VENDAVAL proposent des ateliers de cirque et de musique pour jeunes et adultes, animés par des professionnel·les en activité. Nous les proposons en complément de l'un de nos spectacles et venons de Barcelone.",
+  "intro": "Échasses, cirque et musique, le même jour que le spectacle.",
   "groups": {
    "stilts": {
     "title": "Échasses",
@@ -171,19 +256,20 @@
    }
   },
   "ask": "Demandez-les ici.",
-  "note": "Toutes les informations sont dans les dossiers des ateliers."
+  "note": "Toutes les informations sont dans les dossiers des ateliers.",
+  "more": "Tous les ateliers"
  },
  "agenda": {
   "title": "Agenda",
   "upcoming": "Prochaines dates",
-  "past": "Nous sommes passés par",
+  "past": "Dates passées",
   "none": "De nouvelles dates arrivent bientôt.",
   "all": "Toutes les dates",
   "show_dates": "Dates du spectacle"
  },
  "artists": {
   "title": "Artistes",
-  "intro": "Les artistes qui donnent vie à VENDAVAL.",
+  "intro": "Les musicien·nes et artistes de cirque de VENDAVAL.",
   "link": "Page de l'artiste",
   "subs_title": "Percussions (remplacement)",
   "people": {
@@ -264,7 +350,7 @@
  },
  "contact": {
   "title": "Contact",
-  "intro": "Nous sommes disponibles pour la programmation, les ateliers, la presse et les collaborations. Parlez-nous de votre projet, nous vous répondrons vite.",
+  "intro": "Dites-nous la date et la ville.",
   "invoice": "Programmation et facturation via l'association de cirque Tub d'assaig 7.70 (Terrassa).",
   "morse": "Vous pouvez aussi nous écrire en morse.",
   "form": {
@@ -288,7 +374,7 @@
  },
  "footer": {
   "credits": "Photographie : David Ugalde (ROAR), Barbara Walzer, Jordi Largo, Albert Garcia · Costumes : Imaginario de Mónica, Tropidelia · Logo : Sara Posillipo · Graphisme : bicialta",
-  "hosted": "Site fait avec des logiciels libres, sans cookies ni pistage.",
+  "hosted": "",
   "top": "Retour en haut",
   "roles": {
    "photo": "Photographie",
@@ -296,7 +382,8 @@
    "logo": "Logo",
    "design": "Graphisme"
   },
-  "colon": " :"
+  "colon": " :",
+  "games": "Jeux"
  },
  "a11y": {
   "title": "Accessibilité",
@@ -360,9 +447,9 @@
  },
  "play": {
   "title": "Joue avec VENDAVAL",
-  "lede": "Des jeux pour tout l'équipage : découvre ton poste à bord, chante avec le chœur des chimères et réveille le dragon de feu caché dans ce site.",
+  "lede": "Des jeux pour tout l'équipage : découvre ton poste à bord, chante avec le chœur des chimères et réveille le dragon de feu caché sur cette page.",
   "dragon_title": "Le dragon de feu et son monde",
-  "dragon_text": "Sur chaque page de ce site se cache un dragon de feu, et derrière lui, tout un monde marin. Voici comment y entrer :",
+  "dragon_text": "Sur cette page se cache un dragon de feu, et derrière lui, tout un monde marin.",
   "dragon_steps": [
    "Appuie longuement sur un espace vide de la page (pas un lien, un bouton ou une image). Ça marche avec la souris et avec le doigt.",
    "Garde le doigt appuyé : le filet se met à jongler, puis un dragon de feu éclot et s'enroule autour de ton doigt.",
@@ -407,6 +494,50 @@
     "a": "Les tourbillons",
     "b": "Glisse le doigt sur l'eau : chaque nouveau toucher peint des tourbillons d'une autre couleur et pousse un peu tout ce qu'il rencontre."
    }
-  ]
+  ],
+  "steps_title": "Comment y entrer"
+ },
+ "home_order": [
+  "shows",
+  "about",
+  "glance",
+  "agenda",
+  "workshops",
+  "contact"
+ ],
+ "glance": {
+  "title": "En bref",
+  "lead": "",
+  "rows": [
+   {
+    "a": "Format",
+    "b": "Spectacles déambulatoires de rue pour tous les âges, de jour comme de nuit"
+   },
+   {
+    "a": "Distribution",
+    "b": "De 1 artiste (Amigui Imaginari) à 8 (VENDAVAL Brass)"
+   },
+   {
+    "a": "Passages",
+    "b": "VENDAVAL Brass : 30 minutes, jusqu'à trois par jour, 10 minutes de pause entre les passages"
+   },
+   {
+    "a": "Son",
+    "b": "Acoustique. Sur une place, nous apportons nos micros sans fil. Pas besoin de technicien·ne"
+   },
+   {
+    "a": "Accessibilité",
+    "b": "Jeux expliqués sans paroles. Touch Tour et version relax sur demande"
+   },
+   {
+    "a": "Déplacement",
+    "b": "Depuis Barcelone. Ateliers le même jour qu'un spectacle"
+   },
+   {
+    "a": "Documents",
+    "b": "Dossiers et fiches techniques en 7 langues"
+   }
+  ],
+  "more": "Dossiers, fiches techniques et photos presse"
  }
 }

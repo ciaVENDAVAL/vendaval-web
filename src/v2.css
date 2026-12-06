@@ -59,17 +59,13 @@ a:hover{color:var(--rust)}
 #nav>ul a{font-family:var(--label);font-weight:500;font-size:var(--fs-label);letter-spacing:.02em}
 #nav .sub a{font-family:var(--body);font-weight:400;font-size:var(--fs-body);letter-spacing:0;color:var(--navy)}
 #nav .sub a::before{content:none}
-.a11y-btn{position:static;width:auto;height:auto;border-radius:0;box-shadow:none;opacity:1;background:none!important;color:var(--navy);font:500 var(--fs-label) var(--label);padding:.7em .2em;cursor:pointer;text-decoration:underline;text-underline-offset:.25em;border:0;display:inline-block}
-.a11y-btn:hover{color:var(--rust)}
 @media(min-width:1000px){
   #nav>ul a{border-radius:0}
   #nav>ul a:hover{background:none;color:var(--rust)}
   #nav>ul a[aria-current]{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.35em}
   .top .langs summary,.langs summary{border-radius:var(--radius);font-family:var(--label);font-weight:500;font-size:var(--fs-body)}
-  .a11y-btn{padding:.35em .6em}
   #nav{gap:10px}
 }
-.a11y-panel{top:calc(72px + env(safe-area-inset-top,0px));bottom:auto;right:16px;left:auto;border-radius:var(--radius);box-shadow:0 10px 30px rgba(8,47,64,.25)}
 .a11y-panel button{border-radius:var(--radius)}
 
 /* hero: the trailer, as big as the screen allows (whole frame, never cropped) */
@@ -175,7 +171,7 @@ a:hover{color:var(--rust)}
 html.a11y-dark .top{background:#071d28;border-color:#6fd3db}
 html.a11y-dark .hero2{background:#071d28}
 html.a11y-dark .hero2 h1,html.a11y-dark .sr-body h3 a{color:#f5ebdd}
-html.a11y-dark a,html.a11y-dark .a11y-btn{color:#9fe3ea}
+html.a11y-dark a{color:#9fe3ea}
 html.a11y-dark .btn-line{border-color:#f5ebdd;color:#f5ebdd}
 html.a11y-dark :is(.ws-group,.artist){background:none}
 html.a11y-dark :is(.hero2-where,.sr-status,.glance dt,.artist .origin,.badge,.sheet caption){color:#ff9f80}
@@ -239,3 +235,18 @@ html.a11y-dark .top .langs ul{background:#0d2b3a}
 html.a11y-dark .langs a,html.a11y-dark .langs summary{color:#f5ebdd}
 @media(max-width:999px){#nav .langs{border-bottom:1px solid var(--line)}}
 .langs[open] summary{color:var(--navy)}
+
+/* Play page: instructions in closed boxes (open on click) */
+.play-box{margin:1em 0;border-top:1px solid rgba(255,255,255,.35);border-bottom:1px solid rgba(255,255,255,.35)}
+.play-box summary{cursor:pointer;list-style:none;font:500 var(--fs-sub) var(--label);color:#fff;padding:.7em 0;display:flex;justify-content:space-between;align-items:center}
+.play-box summary::-webkit-details-marker{display:none}
+.play-box summary::after{content:"+";font-size:1.4em;line-height:1}
+.play-box[open] summary::after{content:"−"}
+.play-box>*:not(summary){margin-top:0}
+.play-box .play-steps,.play-box .play-world{margin-bottom:1em}
+.play-more{padding-top:clamp(48px,7vw,96px)}
+/* Japanese: Anton has no Japanese glyphs, so titles use a heavy Japanese sans; no breaks inside words */
+html[lang=ja] :is(h1,h2,h3,h4,.sub-title,.hero2-where,.btn,#nav>ul a,.langs summary,.sheet th,.sheet caption,.glance dt,.timeline time){font-family:"Hiragino Sans","Hiragino Kaku Gothic ProN","Noto Sans JP","Yu Gothic",sans-serif}
+html[lang=ja] :is(h1,h2,h3){font-weight:800;letter-spacing:0;line-height:1.2}
+html[lang=ja] :is(h1,h2,h3,.hero2-sub){word-break:keep-all;overflow-wrap:anywhere}
+html[lang=ja] .hero2 h1{font-size:clamp(2rem,5.6vw,4.6rem)}

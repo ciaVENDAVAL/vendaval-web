@@ -4,6 +4,7 @@
 // 3 A lifebuoy floats around the back-to-top button; flick it to throw it; when it stops it fades out and reappears on the button.
 (function () {
   var root = document.documentElement;
+  var PLAY = !!document.querySelector('main.page-play');   // v2: bubbles, juggling and the dragon only on the Play page; the lifebuoy everywhere
   function off() { return root.classList.contains('a11y-motion') || root.classList.contains('fluid-game'); }   // also off while the dragon's world is open
   var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
 
@@ -110,7 +111,7 @@
   var NOHOLD = 'a,button,input,textarea,select,label,summary,img,video,.toy-buoy,.a11y,.lightbox';
   function trail(x, y) { var n = performance.now(); if (n - last < 150) return; last = n; spawn(x, y); }
   document.addEventListener('pointerdown', function (e) {
-    if (off() || !e.isPrimary || (e.pointerType === 'mouse' && e.button !== 0)) return;
+    if (!PLAY || off() || !e.isPrimary || (e.pointerType === 'mouse' && e.button !== 0)) return;
     if (e.target.closest && e.target.closest('.toy-buoy,.a11y,.lightbox')) return;
     kind = e.pointerType; start = { x: e.clientX, y: e.clientY }; anchor = start;
     if (!hitBubble(e.clientX, e.clientY)) spawn(e.clientX, e.clientY);
