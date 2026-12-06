@@ -3,15 +3,15 @@
  "lang_name": "English",
  "skip": "Skip to content",
  "meta": {
-  "title": "Cia. VENDAVAL – Games and live music in the street",
-  "description": "A roaming brass band with fantastical characters on stilts and unicycle. Street shows for all ages, from Barcelona and Terrassa.",
+  "title": "Cia. VENDAVAL – street band and circus from Barcelona",
+  "description": "A roaming brass band with characters on stilts and unicycle. The audience learns our hand signals and conducts the band. Street shows for all ages, from Barcelona and Terrassa.",
   "pages": {
    "agenda": "Upcoming and past shows of Cia. VENDAVAL at festivals and towns in Catalonia and across Europe.",
    "artists": "Meet the musicians and circus artists of Cia. VENDAVAL: brass, saxophones, drums, stilts, unicycle and juggling, from Barcelona and Terrassa.",
    "workshops": "Stilts, circus, soap-bubble and music workshops for children and adults, alongside our shows. We travel to your venue from Barcelona.",
    "downloads": "Dossiers, technical riders, press photos and logos of Cia. VENDAVAL in 7 languages, for programmers and the press.",
    "crew": "Join the VENDAVAL crew: find your sea-creature name and play along with the band.",
-   "play": "Play with VENDAVAL: find your crew name, sing with the Chimera choir and wake the fire dragon hidden in the website."
+   "play": "Play with VENDAVAL: find your crew name, sing with the Chimera choir and wake the fire dragon."
   }
  },
  "nav": {
@@ -31,23 +31,25 @@
   "more": "more options"
  },
  "hero": {
-  "kicker": "Barcelona · Terrassa",
-  "title": "Games and live music in the street",
-  "sub": "A roaming brass band with fantastical characters on stilts and unicycle, conducted live with hand signals.",
-  "cta_book": "Book us",
-  "cta_video": "Watch the video"
+  "kicker": "Street band and circus · Barcelona · Terrassa",
+  "title": "A brass band that takes orders from the audience",
+  "sub": "Six musicians, a stilt-walker and a unicyclist. We lead the band with hand signals, teach them to the people around us, and let them take over.",
+  "cta_book": "Ask for a date",
+  "cta_video": "Watch the trailer",
+  "alt": "VENDAVAL Brass in the street: a unicyclist with a flag, trumpet, sousaphone and a sea creature on stilts"
  },
  "about": {
-  "title": "About",
+  "title": "Who we are",
   "p": [
-   "Cia. VENDAVAL is a music and circus collective based in Barcelona and Terrassa. Since 2024 we have taken over public space with a brass and percussion band, fantastical characters on stilts and unicycle, juggling and participatory games. The musicians come from Europe and the Americas, and their rhythms mix funk, Balkan, swing and cumbia.",
-   "We conduct the band with hand signals, so every performance is composed in front of the audience. We co-produce with Cia. Filigranes, and our creative base is the circus association Tub d'assaig 7.70 in Terrassa. The musicians also play together in the band La Senyal.",
-   "We have performed in Catalonia, Andorra and Germany, including Fira del Vapor and, in Frankfurt am Main, the Sommerwerft and Unterwegs theatre festivals."
-  ]
+   "VENDAVAL is a street band with circus: saxophones, trumpet, sousaphone and drums, plus characters on stilts and a unicycle who juggle and start games with the audience. The musicians come from Argentina, Italy and Portugal, the artists from Catalonia, the USA and Germany, so the music moves between funk, Balkan, swing and cumbia.",
+   "There is no fixed set list. The band follows hand signals, we teach those signals to the audience, and from then on anyone can lead.",
+   "We started in 2024 with a residency at Ateneu la Bòbila in Barcelona. Since then we have played in Catalonia, Andorra and Germany, including Fira del Vapor and, in Frankfurt am Main, the Sommerwerft and Unterwegs theatre festivals. We rehearse at the circus association Tub d'assaig 7.70 in Terrassa and co-produce with Cia. Filigranes. The musicians also play together in the band La Senyal."
+  ],
+  "alt": "The band and the stilt-walker posing in front of a modernist brick building"
  },
  "shows": {
   "title": "Shows",
-  "intro": "Street circus, from a single character on stilts to a full parade with 8 artists and musicians.",
+  "intro": "Four shows, from one character on stilts to a full parade of eight.",
   "back": "All shows",
   "photos": "Photos",
   "status": {
@@ -55,17 +57,17 @@
    "coproduction": "Co-production with Cia. Filigranes",
    "new": "New"
   },
-  "facts": "Key facts",
+  "facts": "In short",
   "more": "More information",
-  "see": "See the show"
+  "see": "About the show"
  },
  "show": {
   "brass": {
    "name": "VENDAVAL Brass",
    "kicker": "Roaming street show with live music",
    "text": [
-    "VENDAVAL Brass is a roaming band that turns the street into a moving party: a wandering dragon folk with sailors' props. It opens with a catchy cumbia while two clownesque characters fill the space with humour on stilts, unicycle and juggling.",
-    "Three saxophones, trumpet, sousaphone and portable drums set the rhythm and improvise live with hand signals. With sea-themed costumes, props and participatory games, VENDAVAL offers a festive, poetic, shared journey. It can walk the audience from one stage to the next, or take over a square for a 30-minute set."
+    "A roaming band of sea creatures carrying sailors' props. It opens with a cumbia, and two characters on stilts and unicycle join in with juggling, jokes and games.",
+    "Three saxophones, trumpet, sousaphone and portable drums. The music is improvised live on hand signals, and the audience gets to give the signals too. The band can walk people from one stage to the next, or hold a square for a 30-minute set."
    ],
    "facts": [
     "Roaming street show, day or night",
@@ -79,14 +81,15 @@
    "extra_title": "Concert in the audience",
    "extra_text": "For music festivals: the band plays on the square in front of the stage during changeovers between concerts. 30 minutes, maximum 2 sets a day, amplified with 8 wireless mics into the festival PA. The stilt-walker always stays in the crowd; the band can go up on stage.",
    "access_title": "Accessibility",
-   "access": "No words needed: the games are explained with gestures and we greet people in their own language. On request: a Touch Tour before every show and a quieter, slower relaxed version for planned groups. With the venue we can add audio description, hearing loops, vibrating backpacks and sign language. All details in the access rider."
+   "access": "No words needed: the games are explained with gestures and we greet people in their own language. On request: a Touch Tour before every show and a quieter, slower relaxed version for planned groups. With the venue we can add audio description, hearing loops, vibrating backpacks and sign language. All details in the access rider.",
+   "line": "Six musicians and two circus artists. 30-minute sets, acoustic."
   },
   "joc": {
    "status": "creation",
    "name": "El Joc Etern (The Eternal Game)",
    "kicker": "Roaming show with a mobile stage · working title",
    "text": [
-    "This work in progress is pure fantasy: dragons, wizards and mythical creatures playing games with humans. Three sea creatures, part clownesque, part mythical, search for the Eternal Game, a magical relic that lets whoever touches it play forever. They invite everyone they meet to join the hunt.",
+    "A work in progress full of dragons, wizards and mythical creatures playing games with humans. Three sea creatures, part comic, part mythical, are looking for the Eternal Game, a relic that lets whoever touches it play forever. They ask everyone they meet to help.",
     "A crew of five performers travels with Windy, a three-wheeled electric Vespa towing a boat, both in the making since 2025. As 2027 begins, our ensemble of musicians and multidisciplinary circus artists is ready to start rehearsing with this mobile stage. Jordi Torrens drives Windy; Albert Pérez and tyle fernández are on stilts. When Windy stops, Jordi jumps onto his unicycle and passes juggling clubs with Albert up on his stilts. Albert, Jordi and tyle lead the games and the theatrical storyline.",
     "The music comes from Alián Rodrigues and Stefano Ferraro, drawing on their work with Yiflauki and their electronic duo 3L3M3NTS: loop station, electronic sounds, drum kit, a handmade xylophone and didgeridoos made from plastic tubes, and piezo microphones that turn the boat into an instrument. tyle joins in on trumpet or accordion.",
     "We will spend a research period creating and testing inclusive participatory games, with touch, vibration or sign language built in from the start, and finalising the story and the characters. The premiere will follow the research."
@@ -97,14 +100,15 @@
     "60 minutes (in progress)",
     "5 performers, fixed cast (in progress)",
     "For circus, theatre and music festivals, local festivals and schools"
-   ]
+   ],
+   "line": "Three sea creatures and Windy, an electric Vespa towing a boat. Rehearsals start in 2027."
   },
   "freakfrac": {
    "status": "coproduction",
    "name": "Freak Frac",
    "kicker": "Roaming show with live music, stilts, juggling and jump rope",
    "text": [
-    "A troupe of very tall clownesque characters walks the streets behind the band and its conductor. Along the way they stop for juggling with clubs and diabolos and a round of jump rope, always with live music. Created in 2013 by Cia. Filigranes and the circus association Tub d'assaig.",
+    "A troupe of very tall characters on stilts walks the streets behind the band and its conductor. On the way they stop for club and diabolo juggling and a round of jump rope, always with live music. Created in 2013 by Cia. Filigranes and the circus association Tub d'assaig.",
     "It suits fairs, markets, cavalcades and parades, where contact with the audience comes first."
    ],
    "facts": [
@@ -112,7 +116,8 @@
     "All ages",
     "Duration and number of artists adapt to the event",
     "Preparation: 1 h 30 min"
-   ]
+   ],
+   "line": "Very tall characters behind a band and its conductor. For fairs, parades and cavalcades."
   },
   "friend": {
    "status": "new",
@@ -130,12 +135,13 @@
     "30 minutes",
     "Solo, with live music or with acrobatics"
    ],
-   "dossier_soon": "Dossier on request."
+   "dossier_soon": "Dossier on request.",
+   "line": "One giant stuffed animal looking for someone to play with. 30 minutes, 1–2 artists."
   }
  },
  "video": {
   "title": "Video",
-  "intro": "See VENDAVAL in the street.",
+  "intro": "VENDAVAL Brass in the street.",
   "play": "Play video",
   "consent": "Pressing play loads the video from YouTube, which may set cookies.",
   "watch_on": "Watch on",
@@ -145,7 +151,7 @@
  },
  "workshops": {
   "title": "Workshops",
-  "intro": "VENDAVAL's artists offer circus and music workshops for young people and adults, led by working professionals. Workshops are booked together with one of our shows, and we travel to your venue from Barcelona.",
+  "intro": "Stilts, circus and music workshops for young people and adults, taught by the artists in our shows. We give them on the same day as a show, at your venue; we travel from Barcelona.",
   "groups": {
    "stilts": {
     "title": "Stilts",
@@ -171,19 +177,20 @@
    }
   },
   "ask": "Request them here.",
-  "note": "All the details are in the workshop dossiers."
+  "note": "All the details are in the workshop dossiers.",
+  "more": "All workshops"
  },
  "agenda": {
   "title": "Agenda",
   "upcoming": "Coming up",
-  "past": "We've been at",
+  "past": "Past dates",
   "none": "New dates coming soon.",
   "all": "All dates",
   "show_dates": "Show dates"
  },
  "artists": {
   "title": "Artists",
-  "intro": "The artists who breathe life into VENDAVAL.",
+  "intro": "The musicians and circus artists of VENDAVAL.",
   "link": "Artist's page",
   "subs_title": "Substitute percussion",
   "people": {
@@ -264,7 +271,7 @@
  },
  "contact": {
   "title": "Contact",
-  "intro": "We're available for bookings, workshops, press and collaborations. Tell us your idea and we'll get back to you soon.",
+  "intro": "For bookings, workshops and press. Tell us the date, the town and what you have in mind.",
   "invoice": "Bookings and invoicing through the circus association Tub d'assaig 7.70 (Terrassa).",
   "morse": "You can also write to us in Morse code.",
   "form": {
@@ -288,7 +295,7 @@
  },
  "footer": {
   "credits": "Photography: David Ugalde (ROAR), Barbara Walzer, Jordi Largo, Albert Garcia · Clothing: Imaginario de Mónica, Tropidelia · Logo: Sara Posillipo · Graphic design: bicialta",
-  "hosted": "Built with free software, no cookies or tracking.",
+  "hosted": "No cookies, no tracking.",
   "top": "Back to top",
   "roles": {
    "photo": "Photography",
@@ -296,7 +303,8 @@
    "logo": "Logo",
    "design": "Graphic design"
   },
-  "colon": ":"
+  "colon": ":",
+  "games": "Games"
  },
  "a11y": {
   "title": "Accessibility",
@@ -360,9 +368,9 @@
  },
  "play": {
   "title": "Play with VENDAVAL",
-  "lede": "Games for the whole crew: find your job on board, sing with the Chimera choir, and wake the fire dragon hiding in this website.",
+  "lede": "Games for the whole crew: find your job on board, sing with the Chimera choir, and wake the fire dragon hiding on this page.",
   "dragon_title": "The fire dragon and its world",
-  "dragon_text": "A fire dragon hides on every page of this website, and behind it, a whole world of sea. Here's how to get in:",
+  "dragon_text": "A fire dragon hides on this page, and behind it a whole world of sea. Here's how to get in:",
   "dragon_steps": [
    "Touch and hold an empty spot on the page (not a link, a button or a picture). It works with a mouse and with a finger.",
    "Keep holding: the net starts juggling, then a fire dragon hatches and curls around your finger.",
@@ -408,5 +416,49 @@
     "b": "Swipe across the water: each new touch paints swirls in another colour and gives a little push to whatever it meets."
    }
   ]
+ },
+ "home_order": [
+  "video",
+  "shows",
+  "about",
+  "glance",
+  "agenda",
+  "workshops",
+  "contact"
+ ],
+ "glance": {
+  "title": "For programmers",
+  "lead": "The short version. Details per show are in the dossiers and riders.",
+  "rows": [
+   [
+    "Format",
+    "Roaming street shows for all ages, by day or night"
+   ],
+   [
+    "Cast",
+    "From 1 artist (Imaginary Friend) to 8 (VENDAVAL Brass)"
+   ],
+   [
+    "Sets",
+    "VENDAVAL Brass: 30 minutes, up to three a day, 10-minute break between sets"
+   ],
+   [
+    "Sound",
+    "Acoustic. On a square we bring our own wireless mics. No technicians needed"
+   ],
+   [
+    "Access",
+    "Games explained without words. Touch Tour and relaxed version on request"
+   ],
+   [
+    "Travel",
+    "From Barcelona. Workshops on the same day as a show"
+   ],
+   [
+    "Documents",
+    "Dossiers and riders in 7 languages"
+   ]
+  ],
+  "more": "Dossiers, riders and press photos"
  }
 }

@@ -25,8 +25,9 @@
 <link rel="icon" href="{{ R }}img/icon-192.png" type="image/png" sizes="192x192">
 <link rel="apple-touch-icon" href="{{ R }}img/apple-touch-icon.png">
 <link rel="manifest" href="{{ R }}site.webmanifest">
-<link rel="preload" href="{{ R }}fonts/bricolage-grotesque-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="{{ R }}fonts/anton-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="{{ R }}assets/style.css?v={{ version }}">
+<link rel="stylesheet" href="{{ R }}assets/v2.css?v={{ version }}">
   <link rel="me" href="https://social.anartist.org/@bicialta">
 </head>
 <body>
@@ -67,6 +68,7 @@
           {% elif sk == 'chimera' %}<li><a href="{{ R }}chimera-opera/?lang={{ lang }}">VENDAVAL Chimera Opera</a></li>{% endif %}
         {% endfor %}</ul>{% endif %}</li>{% endfor %}
     </ul>
+    <button type="button" class="a11y-btn" aria-expanded="false" aria-controls="a11y-panel">{{ t.a11y.title }}</button>
     {#- social icons at the end of the phone menu (on wide screens they are in the footer) #}
     <ul class="socials nav-socials">
       {% for so in socials %}<li><a class="soc soc-{{ so.id }}" href="{{ so.url }}" rel="noopener" target="_blank" aria-label="{{ so.label }}">{{ icon(so.id) }}</a></li>{% endfor %}
@@ -76,23 +78,20 @@
 
 <main id="main" class="page-{{ page }}">
 {% if page == 'home' %}
-<section class="hero">
-  <div class="slides" aria-roledescription="carousel">
-    {% for sl in hero_slides %}
-    <figure class="slide{% if loop.first %} on{% endif %}"{% if not loop.first %} aria-hidden="true"{% endif %}>
-      <img class="slide-bg" src="{{ R }}img/{{ sl.image }}-800.webp" alt="" aria-hidden="true"{% if not loop.first %} loading="lazy"{% endif %}>
-      <picture>
-        <source media="(max-width: 700px)" srcset="{{ R }}img/{{ sl.image }}-800.webp">
-        <img src="{{ R }}img/{{ sl.image }}-1600.webp" alt="{{ t.show[sl.show].name }}"{% if loop.first %} fetchpriority="high"{% else %} loading="lazy"{% endif %}>
-      </picture>
-    </figure>
-    {% endfor %}
-  </div>
-  <div class="hero-in">
+<section class="hero2">
+  <div class="wrap hero2-text">
+    <p class="hero2-where">{{ t.hero.kicker }}</p>
     <h1>{{ t.hero.title }}</h1>
-    <p class="ctas"><a class="btn btn-hot" href="#contact">{{ t.hero.cta_book }}</a></p>
-    <p class="dots">{% for sl in hero_slides %}<button type="button" aria-label="{{ t.show[sl.show].name }}" data-href="{{ H }}{{ slugs[sl.show] }}/" data-name="{{ t.show[sl.show].name }}"{% if loop.first %} aria-current="true"{% endif %}></button>{% endfor %}<a class="slide-link" href="{{ H }}{{ slugs[hero_slides[0].show] }}/">{{ icon('camera') }}<span>{{ t.show[hero_slides[0].show].name }}</span> →</a></p>
+    <p class="hero2-sub">{{ t.hero.sub }}</p>
+    <p class="ctas"><a class="btn btn-hot" href="#contact">{{ t.hero.cta_book }}</a> <a class="btn btn-line" href="#video">{{ t.hero.cta_video }}</a></p>
   </div>
+  {% set hi = hero_image or hero_slides[0].image %}
+  <figure class="hero2-photo">
+    <picture>
+      <source media="(max-width: 700px)" srcset="{{ R }}img/{{ hi }}-800.webp">
+      <img src="{{ R }}img/{{ hi }}-1600.webp" alt="{{ t.hero.alt }}" fetchpriority="high">
+    </picture>
+  </figure>
 </section>
 
 <!--sec:glance-->{% if t.glance %}
@@ -101,7 +100,7 @@
     <h2>{{ t.glance.title }}</h2>
     {% if t.glance.lead %}<p class="lead">{{ t.glance.lead }}</p>{% endif %}
     <dl class="glance">{% for k, v in t.glance.rows %}<div><dt>{{ k }}</dt><dd>{{ v }}</dd></div>{% endfor %}</dl>
-    {% if t.glance.more %}<p><a class="btn btn-small" href="{{ H }}downloads/">{{ t.glance.more }} →</a></p>{% endif %}
+    {% if t.glance.more %}<p class="plain-link"><a href="{{ H }}downloads/">{{ t.glance.more }}</a></p>{% endif %}
   </div>
 </section>{% endif %}<!--/sec:glance-->
 <!--sec:why-->{% if t.why %}
@@ -118,7 +117,7 @@
       {% if t.easy.about %}<div class="std">{% endif %}{% for p in t.about.p %}<p>{{ p|festlinks }}</p>{% endfor %}{% if t.easy.about %}</div>
       <div class="easy">{% for p in t.easy.about %}<p>{{ p }}</p>{% endfor %}</div>{% endif %}
     </div>
-    <figure class="tilt"><img loading="lazy" src="{{ R }}img/{{ about_image }}-800.webp" alt="" width="800"></figure>
+    <figure class="about-photo"><img loading="lazy" src="{{ R }}img/{{ about_image }}-800.webp" alt="{{ t.about.alt }}" width="800"></figure>
   </div>
 </section><!--/sec:about-->
 
@@ -126,19 +125,21 @@
   <div class="wrap">
     <h2>{{ t.shows.title }}</h2>
     <p class="lead{% if t.easy.shows %} std{% endif %}">{{ t.shows.intro }}</p>{% if t.easy.shows %}<p class="lead easy">{{ t.easy.shows }}</p>{% endif %}
-    <div class="show-cards">
+    <ol class="show-list">
       {% for s in shows %}{% set st = t.show[s.id] %}
-      <a class="show-card" href="{{ H }}{{ s.slug }}/">
-        <img loading="lazy" src="{{ R }}img/{{ s.cover }}-800.webp" alt="">
-        <span class="sc-body">
-          {% if st.status %}<span class="badge badge-{{ st.status }}">{{ t.shows.status[st.status] }}</span>{% endif %}
-          <span class="sc-name">{{ st.name }}</span>
-          <span class="sc-kicker">{{ st.kicker }}</span>
-          <span class="sc-more">{{ t.shows.see }} →</span>
-        </span>
-      </a>
+      <li class="show-row">
+        <a class="sr-img" href="{{ H }}{{ s.slug }}/" tabindex="-1" aria-hidden="true"><img loading="lazy" src="{{ R }}img/{{ s.cover }}-800.webp" alt=""></a>
+        <div class="sr-body">
+          <h3><a href="{{ H }}{{ s.slug }}/">{{ st.name }}</a></h3>
+          {% if st.status %}<p class="sr-status">{{ t.shows.status[st.status] }}</p>{% endif %}
+          <p class="sr-kicker">{{ st.kicker }}</p>
+          {% if st.line %}<p class="sr-line">{{ st.line }}</p>{% endif %}
+          <p class="plain-link"><a href="{{ H }}{{ s.slug }}/">{{ t.shows.see }}<span class="sr-only">: {{ st.name }}</span></a></p>
+        </div>
+      </li>
       {% endfor %}
-    </div>
+    </ol>
+  </div>
   </div>
 </section><!--/sec:shows-->
 
@@ -150,10 +151,10 @@
       {% for g in workshop_groups %}{% set tg = t.workshops.groups[g.id] %}<a class="ws-group ws-{{ g.kind }} ws-link" href="{{ H }}workshops/#ws-{{ g.id }}">
         <img loading="lazy" src="{{ R }}img/{{ g.photo }}-800.webp" alt="">
         <h3>{{ tg.title }} <small>· {{ g.by }}</small></h3>
-        <ul class="tags">{% for w in tg['items'] %}<li>{{ w }}</li>{% endfor %}</ul>
+        <p class="ws-items">{{ tg['items']|join(' · ') }}</p>
       </a>{% endfor %}
     </div>
-    <p><a class="btn btn-small btn-line" href="{{ H }}workshops/">{{ t.nav.workshops }} →</a></p>
+    <p class="plain-link"><a href="{{ H }}workshops/">{{ t.workshops.more }}</a></p>
   </div>
 </section><!--/sec:workshops-->
 
@@ -169,7 +170,6 @@
       </div>
       <figcaption>{{ t.video['items'][video.key] }} · <a href="https://www.youtube.com/watch?v={{ video.id }}" rel="noopener" target="_blank">{{ t.video.watch_on }} YouTube</a></figcaption>
     </figure>
-    <p class="channels"><a class="btn btn-line-light" href="https://www.youtube.com/@vendaval.youtube" rel="noopener" target="_blank">{{ icon('youtube') }} YouTube</a></p>
   </div>
 </section><!--/sec:video-->
 
@@ -179,39 +179,13 @@
     <h3 class="ag-up">{{ t.agenda.upcoming }}</h3>
     <ol class="timeline up" data-max="3">{% for e in agenda_up[:6] %}{% include 'agenda_item.html' %}{% endfor %}</ol>
     <p class="none"{% if agenda_up %} hidden{% endif %}>{{ t.agenda.none }}</p>
-    <p><a class="btn btn-small btn-line" href="{{ H }}agenda/">{{ t.agenda.all }} →</a></p>
+    <p class="plain-link"><a href="{{ H }}agenda/">{{ t.agenda.all }}</a></p>
   </div>
 </section><!--/sec:agenda-->
 
 <!--sec:contact-->{% include 'contact.html' %}<!--/sec:contact-->
 
-<!--sec:crew--><section id="home-crew" class="sec">
-  <div class="wrap home-crew">
-    <svg class="crew-pennants" viewBox="0 0 240 14" preserveAspectRatio="none" aria-hidden="true" focusable="false">{% for i in range(10) %}<polygon class="p{{ loop.index0 % 4 + 1 }}" points="{{ i*24 }},0 {{ i*24+24 }},0 {{ i*24+12 }},14"/>{% endfor %}</svg>
-    <div class="home-crew-body">
-      <div>
-        <h2>{{ t.crew.home_title }}</h2>
-        <p>{{ t.crew.home_text }}</p>
-        <p><a class="btn btn-hot" href="{{ H }}crew/">{{ t.crew.home_btn }} →</a></p>
-      </div>
-      <a class="crew-card crew-sample" href="{{ H }}crew/" aria-label="{{ t.crew.sample }}: {{ t.crew.sample_name }}, {{ t.crew.sample_job }}">
-        <svg class="crew-pennants" viewBox="0 0 240 14" preserveAspectRatio="none" aria-hidden="true" focusable="false">{% for i in range(10) %}<polygon class="p{{ loop.index0 % 4 + 1 }}" points="{{ i*24 }},0 {{ i*24+24 }},0 {{ i*24+12 }},14"/>{% endfor %}</svg>
-        <span class="crew-body" aria-hidden="true">
-          <span class="crew-eyebrow"><span>{{ t.crew.plate }}</span></span>
-          <span class="crew-cargo">{{ t.crew.sample_job }}</span>
-          <span class="crew-nombre">{{ t.crew.sample_name }}</span>
-          <span class="crew-sign"><span class="flip">🎷</span><span>💨</span><span class="flip">⛵</span> VENDAVAL.cat</span>
-          <span class="crew-sample-tag">{{ t.crew.sample }}</span>
-        </span>
-      </a>
-    </div>
-  </div>
-</section><!--/sec:crew-->
 
-<!--sec:chimera--><section id="home-chimera" class="sec cream"><div class="wrap"><a class="chimera-card" href="{{ R }}chimera-opera/?lang={{ lang }}">
-  <img loading="lazy" src="{{ R }}img/chimera-opera-800.webp" alt="VENDAVAL Chimera Opera">
-  <span class="cc-text"><strong>{{ t.chimera.title }}</strong> {{ t.chimera.text }} <span class="btn btn-small">{{ t.chimera.cta }} →</span></span>
-</a></div></section><!--/sec:chimera-->
 
 {% elif page == 'show' %}
 {% set st = t.show[s.id] %}
@@ -223,8 +197,8 @@
         {% for sd in s.side %}<img loading="lazy" src="{{ R }}img/{{ sd }}-800.webp" alt="{{ st.name }}">{% endfor %}
       </div>
       <div class="show-text">
-        {% if st.status %}<p class="badge badge-{{ st.status }}">{{ t.shows.status[st.status] }}</p>{% endif %}
         <h1 class="show-title">{{ st.name }}</h1>
+        {% if st.status %}<p class="sr-status">{{ t.shows.status[st.status] }}</p>{% endif %}
         <p class="kicker">{{ st.kicker }}</p>
         {% set ez = t.easy.get('show', {}).get(s.id) %}{% if ez %}<div class="std">{% endif %}{% for p in st.text %}<p>{{ p }}</p>{% endfor %}{% if ez %}</div>
         <div class="easy">{% for p in ez %}<p>{{ p }}</p>{% endfor %}</div>{% endif %}
@@ -238,24 +212,21 @@
     <div class="wrap show-facts">
       <div class="facts">
         <h2>{{ t.shows.facts }}</h2>
-        <ul>{% for f in st.facts %}<li>{{ f }}</li>{% endfor %}</ul>
+        <ul class="fact-list">{% for f in st.facts %}<li>{{ f }}</li>{% endfor %}</ul>
       </div>
       {% if st.extra_title %}<div class="facts"><h2>{{ st.extra_title }}</h2><p>{{ st.extra_text }}</p></div>{% endif %}
       {% if st.access %}<p class="access"><strong>{{ st.access_title }}:</strong> {{ st.access }}</p>{% endif %}
       {% if s.link %}<p class="show-links"><a class="btn btn-small btn-line" href="{{ s.link }}" rel="noopener" target="_blank">{{ t.shows.more }} {{ icon('open-in-new') }}</a></p>{% endif %}
     </div>
-    <p class="wrap back-shows"><a href="{{ H }}#shows">← {{ t.shows.back }}</a></p>
-    {% if s.id == 'joc' %}<div class="wrap"><a class="chimera-card" href="{{ R }}chimera-opera/?lang={{ lang }}">
-      <img loading="lazy" src="{{ R }}img/chimera-opera-800.webp" alt="VENDAVAL Chimera Opera">
-      <span class="cc-text"><strong>{{ t.chimera.title }}</strong> {{ t.chimera.text }} <span class="btn btn-small">{{ t.chimera.cta }} →</span></span>
-    </a></div>{% endif %}
+    <p class="wrap back-shows"><a href="{{ H }}#shows">{{ t.shows.back }}</a></p>
+    {% if s.id == 'joc' %}<p class="wrap plain-link joc-chimera">{{ t.chimera.text }} <a href="{{ R }}chimera-opera/?lang={{ lang }}">VENDAVAL Chimera Opera</a></p>{% endif %}
     {% set sup = agenda_up|selectattr('show', 'equalto', s.id)|list %}{% set spast = agenda_past|selectattr('show', 'equalto', s.id)|list %}
     {% if sup or spast %}<div class="wrap agenda show-agenda" data-today="{{ today }}">
       <h2>{{ t.agenda.show_dates }}</h2>
       <h3 class="ag-up">{{ t.agenda.upcoming }}</h3>
       <ol class="timeline up">{% for e in sup %}{% include 'agenda_item.html' %}{% endfor %}</ol>
       <p class="none"{% if sup %} hidden{% endif %}>{{ t.agenda.none }}</p>
-      <p><a class="btn btn-small btn-line" href="{{ H }}agenda/">{{ t.agenda.all }} →</a></p>
+      <p class="plain-link"><a href="{{ H }}agenda/">{{ t.agenda.all }}</a></p>
       <h3>{{ t.agenda.past }}</h3>
       <ol class="timeline past">{% for e in spast %}{% include 'agenda_item.html' %}{% endfor %}</ol>
     </div>{% endif %}
@@ -272,7 +243,7 @@
       {% for g in workshop_groups %}{% set tg = t.workshops.groups[g.id] %}<article class="ws-group ws-{{ g.kind }}" id="ws-{{ g.id }}">
         <img loading="lazy" src="{{ R }}img/{{ g.photo }}-800.webp" alt="{{ t.workshops.title }}: {{ tg.title }}">
         <h2>{{ tg.title }} <small>· <a href="{{ g.url_l }}" rel="noopener" target="_blank">{{ g.by }}</a></small></h2>
-        <ul class="tags">{% for w in tg['items'] %}<li>{{ w }}</li>{% endfor %}</ul>
+        <p class="ws-items">{{ tg['items']|join(' · ') }}</p>
         {% if g.dossier %}{% set f = dlfile(g.dossier) %}<p><a class="btn btn-small" href="{{ R }}{{ f.url }}" download>{{ icon('download') }} {{ t.downloads.kinds.workshop }} <small>{{ i18n[f.lang].lang_name }}</small></a></p>{% endif %}
       </article>{% endfor %}
     </div>
@@ -328,7 +299,7 @@
       <div>
         <h2>{{ t.crew.home_title }}</h2>
         <p>{{ t.crew.home_text }}</p>
-        <p><a class="btn btn-hot" href="{{ H }}crew/">{{ t.crew.home_btn }} →</a></p>
+        <p><a class="btn btn-hot" href="{{ H }}crew/">{{ t.crew.home_btn }}</a></p>
       </div>
       <a class="crew-card crew-sample" href="{{ H }}crew/" aria-label="{{ t.crew.sample }}: {{ t.crew.sample_name }}, {{ t.crew.sample_job }}">
         <svg class="crew-pennants" viewBox="0 0 240 14" preserveAspectRatio="none" aria-hidden="true" focusable="false">{% for i in range(10) %}<polygon class="p{{ loop.index0 % 4 + 1 }}" points="{{ i*24 }},0 {{ i*24+24 }},0 {{ i*24+12 }},14"/>{% endfor %}</svg>
@@ -336,7 +307,7 @@
           <span class="crew-eyebrow"><span>{{ t.crew.plate }}</span></span>
           <span class="crew-cargo">{{ t.crew.sample_job }}</span>
           <span class="crew-nombre">{{ t.crew.sample_name }}</span>
-          <span class="crew-sign"><span class="flip">🎷</span><span>💨</span><span class="flip">⛵</span> VENDAVAL.cat</span>
+          <span class="crew-sign">www.VENDAVAL.cat</span>
           <span class="crew-sample-tag">{{ t.crew.sample }}</span>
         </span>
       </a>
@@ -344,7 +315,7 @@
   </div>
   <div id="play-chimera" class="wrap"><a class="chimera-card" href="{{ R }}chimera-opera/?lang={{ lang }}">
   <img loading="lazy" src="{{ R }}img/chimera-opera-800.webp" alt="VENDAVAL Chimera Opera">
-  <span class="cc-text"><strong>{{ t.chimera.title }}</strong> {{ t.chimera.text }} <span class="btn btn-small">{{ t.chimera.cta }} →</span></span>
+  <span class="cc-text"><strong>{{ t.chimera.title }}</strong> {{ t.chimera.text }} <span class="btn btn-small">{{ t.chimera.cta }}</span></span>
 </a></div>
 </section>
 <section id="play-dragon" class="sec navy">
@@ -356,7 +327,7 @@
       <h2>{{ P.dragon_title }}</h2>
       <p>{{ P.dragon_text }}</p>
       <ol class="play-steps">{% for x in P.dragon_steps %}<li>{{ x }}</li>{% endfor %}</ol>
-      <div class="play-try"><span aria-hidden="true">🐉</span> {{ P.try }}</div>
+      <div class="play-try">{{ P.try }}</div>
       <div class="play-note"><p>{{ P.dragon_note }}</p><button type="button" class="play-a11y" aria-label="{{ t.a11y.title }}" title="{{ t.a11y.title }}" onclick="event.stopPropagation();var b=document.querySelector('.a11y-btn');if(b)b.click()"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="4" r="2"/><path d="M21 9h-6v13h-2v-6h-2v6H9V9H3V7h18z"/></svg></button></div>
       {% if P.world %}<h3 class="play-world-h">{{ P.world_title }}</h3>
       <p>{{ P.world_text }}</p>
@@ -385,7 +356,7 @@
         <p class="crew-eyebrow"><span>{{ C.plate }}</span></p>
         <p class="crew-cargo" id="crew-cargo"></p>
         <h2 class="crew-nombre" id="crew-nombre"></h2>
-        <p class="crew-sign" aria-label="VENDAVAL.cat"><span class="flip" aria-hidden="true">🎷</span><span aria-hidden="true">💨</span><span class="flip" aria-hidden="true">⛵</span> VENDAVAL.cat</p>
+        <p class="crew-sign" aria-label="VENDAVAL.cat">www.VENDAVAL.cat</p>
       </div>
     </section>
     <div class="crew-actions">
@@ -446,35 +417,33 @@
       {% for so in socials %}<li><a class="soc soc-{{ so.id }}" href="{{ so.url }}" rel="noopener" target="_blank" aria-label="{{ so.label }}">{{ icon(so.id) }}</a></li>{% endfor %}
     </ul>
     <p class="credits">{% for c in credits %}<span><strong>{{ t.footer.roles[c.role] }}{{ t.footer.colon }}</strong> {% for pp in c.people %}{% if pp.url %}<a href="{{ pp.url }}" rel="noopener" target="_blank">{{ pp.name }}</a>{% else %}{{ pp.name }}{% endif %}{% if not loop.last %}, {% endif %}{% endfor %}</span>{% if not loop.last %} · {% endif %}{% endfor %}</p>
-    <p class="foot-links"><a href="{{ H }}downloads/">{{ t.nav.downloads }}</a> · <a href="{{ H }}artists/">{{ t.nav.artists }}</a> · <a href="{{ H }}#contact">{{ t.nav.contact }}</a></p>
+    <p class="foot-links"><a href="{{ H }}downloads/">{{ t.nav.downloads }}</a> · <a href="{{ H }}artists/">{{ t.nav.artists }}</a> · <a href="{{ H }}#contact">{{ t.nav.contact }}</a> · <a href="{{ H }}play/">{{ t.footer.games }}</a></p>
     <p>© Cia. VENDAVAL · {{ t.footer.hosted }}</p>
-    <p><a href="#top">{{ icon('arrow-up') }} {{ t.footer.top }}</a></p>
+    <p><a href="#top">{{ t.footer.top }}</a></p>
   </div>
 </footer>
 
-<a class="to-top" href="#top" aria-label="{{ t.footer.top }}" title="{{ t.footer.top }}" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5l-7 7 1.4 1.4L11 8.8V20h2V8.8l4.6 4.6L19 12z"/></svg></a>
 <div class="a11y">
-  <button type="button" class="a11y-btn" aria-expanded="false" aria-controls="a11y-panel" aria-label="{{ t.a11y.title }}" title="{{ t.a11y.title }}"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="4" r="2"/><path d="M21 9h-6v13h-2v-6h-2v6H9V9H3V7h18z"/></svg></button>
   <div id="a11y-panel" class="a11y-panel" role="group" aria-label="{{ t.a11y.title }}" hidden>
     <p class="a11y-title">{{ t.a11y.title }}</p>
-    <button type="button" data-a="motion" aria-pressed="false"><span class="a11y-emo" aria-hidden="true">⏸️</span>{{ t.a11y.motion }}</button>
+    <button type="button" data-a="motion" aria-pressed="false">{{ t.a11y.motion }}</button>
     <div class="a11y-theme" role="group" aria-label="{{ t.a11y.theme }}">
-      <button type="button" data-a="day" aria-pressed="true"><span class="a11y-emo" aria-hidden="true">☀️</span>{{ t.a11y.day }}</button>
-      <button type="button" data-a="night" aria-pressed="false"><span class="a11y-emo" aria-hidden="true">🌙</span>{{ t.a11y.night }}</button>
+      <button type="button" data-a="day" aria-pressed="true">{{ t.a11y.day }}</button>
+      <button type="button" data-a="night" aria-pressed="false">{{ t.a11y.night }}</button>
     </div>
-    <button type="button" data-a="contrast" aria-pressed="false"><span class="a11y-emo" aria-hidden="true">🌗</span>{{ t.a11y.contrast }}</button>
-    <button type="button" data-a="links" aria-pressed="false"><span class="a11y-emo" aria-hidden="true">🔗</span>{{ t.a11y.links }}</button>
-    <button type="button" data-a="spacing" aria-pressed="false"><span class="a11y-emo" aria-hidden="true">↕️</span>{{ t.a11y.spacing }}</button>
-    <button type="button" data-a="easy" aria-pressed="false" lang="{{ t.html_lang }}"><span class="a11y-emo" aria-hidden="true">📖</span>{{ t.a11y.easy }}</button>
-    <div class="a11y-size"><button type="button" data-a="smaller" aria-label="{{ t.a11y.smaller }}">A−</button><span><span class="a11y-emo" aria-hidden="true">🔠</span>{{ t.a11y.size }}</span><button type="button" data-a="bigger" aria-label="{{ t.a11y.bigger }}">A+</button></div>
-    <button type="button" data-a="reset" class="a11y-reset"><span class="a11y-emo" aria-hidden="true">🔄</span>{{ t.a11y.reset }}</button>
+    <button type="button" data-a="contrast" aria-pressed="false">{{ t.a11y.contrast }}</button>
+    <button type="button" data-a="links" aria-pressed="false">{{ t.a11y.links }}</button>
+    <button type="button" data-a="spacing" aria-pressed="false">{{ t.a11y.spacing }}</button>
+    <button type="button" data-a="easy" aria-pressed="false" lang="{{ t.html_lang }}">{{ t.a11y.easy }}</button>
+    <div class="a11y-size"><button type="button" data-a="smaller" aria-label="{{ t.a11y.smaller }}">A−</button><span>{{ t.a11y.size }}</span><button type="button" data-a="bigger" aria-label="{{ t.a11y.bigger }}">A+</button></div>
+    <button type="button" data-a="reset" class="a11y-reset">{{ t.a11y.reset }}</button>
   </div>
 </div>
 <dialog class="lightbox"><button type="button" class="lb-close" aria-label="{{ t.gallery.close }}">×</button><button type="button" class="lb-nav lb-prev" aria-label="{{ t.gallery.prev }}">‹</button><img alt=""><button type="button" class="lb-nav lb-next" aria-label="{{ t.gallery.next }}">›</button></dialog>
 <script src="{{ R }}assets/site.js?v={{ version }}" defer></script>
-<script src="{{ R }}assets/toys.js?v={{ version }}" defer></script>
+{% if page == 'play' %}<script src="{{ R }}assets/toys.js?v={{ version }}" defer></script>
 <script>window.FLUID_DRAGON={holdMs:1600}</script>
-<script src="{{ R }}assets/fluid-dragon.js?v={{ version }}" defer></script>
+<script src="{{ R }}assets/fluid-dragon.js?v={{ version }}" defer></script>{% endif %}
 <script>/* edit on the page: open any page with #edit (see static/assets/edit.js and /admin/) */try{if(location.hash==="#edit"||sessionStorage.getItem("ls-edit")){sessionStorage.setItem("ls-edit","1");
 window.LS_EDIT={repo:"ciaVENDAVAL/vendaval-web",branch:"main",base:"",lang:"{{ lang }}",
   files:["content/i18n/{lang}.json","content/easy/{lang}.json","content/data.json"],
