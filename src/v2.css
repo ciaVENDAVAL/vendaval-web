@@ -222,3 +222,20 @@ html.a11y-dark .sheet th{color:#f5ebdd}
 .foot .foot-links a{font-weight:700}
 /* phones: stop the browser enlarging some text blocks on its own (Chrome/Android font boosting) */
 html{-webkit-text-size-adjust:100%;-moz-text-size-adjust:100%;text-size-adjust:100%}
+/* language menu: a normal menu item with a dropdown, like Shows or Workshops (no pill box) */
+.top .langs summary,.langs summary{border:0!important;border-radius:0;padding:.7em .2em;font:500 var(--fs-label) var(--label);letter-spacing:.02em;color:var(--navy);white-space:nowrap;background:none}
+.langs summary:hover{color:var(--rust)}
+.top .langs ul,.langs ul{position:static;display:block;width:auto;margin:0 0 .3em;padding:0 0 0 1em;border:0;box-shadow:none;background:none;list-style:none}
+.langs a{font:400 var(--fs-body) var(--body);padding:.5em .2em;border-radius:0;color:var(--navy)}
+.langs a[aria-current]{background:none;color:var(--navy);font-weight:700;text-decoration:underline;text-underline-offset:.3em}
+.langs a:hover{background:none;color:var(--rust)}
+@media(min-width:1000px){
+  .top .langs{position:relative;order:3}
+  .top .langs summary{padding:.55em .7em}
+  .top .langs ul{position:absolute;left:auto;right:0;top:100%;min-width:180px;margin:0;padding:8px;background:#fff;border:1px solid var(--line);border-radius:var(--radius);box-shadow:0 12px 32px rgba(8,47,64,.15);z-index:60}
+  .top .langs a{padding:.5em .8em;white-space:nowrap}
+}
+html.a11y-dark .top .langs ul{background:#0d2b3a}
+html.a11y-dark .langs a,html.a11y-dark .langs summary{color:#f5ebdd}
+@media(max-width:999px){#nav .langs{border-bottom:1px solid var(--line)}}
+.langs[open] summary{color:var(--navy)}
