@@ -220,3 +220,5 @@ html.a11y-dark .sheet th{color:#f5ebdd}
 .foot .credits strong{font-weight:400}
 .foot .credits a{font-weight:400}
 .foot .foot-links a{font-weight:700}
+/* phones: stop the browser enlarging some text blocks on its own (Chrome/Android font boosting) */
+html{-webkit-text-size-adjust:100%;-moz-text-size-adjust:100%;text-size-adjust:100%}
