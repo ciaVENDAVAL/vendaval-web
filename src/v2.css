@@ -252,3 +252,11 @@ html[lang=ja] :is(h1,h2,h3,.hero2-sub){word-break:keep-all;overflow-wrap:anywher
 html[lang=ja] .hero2 h1{font-size:clamp(2rem,5.6vw,4.6rem)}
 /* phone menu: social icons centred in their boxes, like the footer (the menu-link padding was pushing them bottom left) */
 #nav .nav-socials .soc{display:grid;place-items:center;padding:0;border:0;width:44px;height:44px}
+/* header shrinks when scrolling */
+.top,.brand img{transition:padding .2s ease,width .2s ease}
+.top.scrolled{padding-top:4px;padding-bottom:4px}
+.top.scrolled .brand img{width:64px}
+.top.scrolled .menu-btn{padding:.45em .9em}
+@media(min-width:1000px){.top.scrolled .brand img{width:76px}}
+@media (prefers-reduced-motion:reduce){.top,.brand img{transition:none}}
+html.a11y-motion .top,html.a11y-motion .brand img{transition:none}

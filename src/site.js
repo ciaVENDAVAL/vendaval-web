@@ -244,3 +244,11 @@
     blinkT = setTimeout(function () { box.classList.remove('blink'); }, 180);
   });
 })();
+
+// v2: the header shrinks once the page is scrolled (smaller logo, less padding)
+(function () {
+  var top = document.querySelector('.top'); if (!top) return;
+  var on = false;
+  function check() { var s = window.scrollY > 40; if (s !== on) { on = s; top.classList.toggle('scrolled', s); } }
+  window.addEventListener('scroll', check, { passive: true }); check();
+})();
