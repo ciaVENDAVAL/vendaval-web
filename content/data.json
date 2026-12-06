@@ -68,7 +68,6 @@
    "pos": "50% 40%"
   }
  ],
- "hero_image": "vendaval-003",
  "about_image": "vendaval-firavapor001",
  "shows": [
   {
@@ -726,6 +725,26 @@
     "all": "Cavalcada de Reis, Roses"
    },
    "note": {},
+   "ws": {}
+  },
+  {
+   "start": "2027-01-25",
+   "end": "2027-01-29",
+   "show": "joc",
+   "url": "https://tubdassaig.com/",
+   "precision": "day",
+   "place": {
+    "all": "Tub d'assaig, Terrassa"
+   },
+   "note": {
+    "ca": "Residència artística",
+    "es": "Residencia artística",
+    "en": "Artistic residency",
+    "de": "Künstlerische Residenz",
+    "fr": "Résidence artistique",
+    "it": "Residenza artistica",
+    "ja": "アーティスト・イン・レジデンス"
+   },
    "ws": {}
   },
   {

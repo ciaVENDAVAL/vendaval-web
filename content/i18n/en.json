@@ -35,13 +35,13 @@
   "title": "A brass band that takes orders from the audience",
   "sub": "Six musicians, a stilt-walker and a unicyclist. We lead the band with hand signals, teach them to the people around us, and let them take over.",
   "cta_book": "Ask for a date",
-  "cta_video": "Watch the trailer",
-  "alt": "VENDAVAL Brass in the street: a unicyclist with a flag, trumpet, sousaphone and a sea creature on stilts"
+  "cta_docs": "Dossiers and riders",
+  "cta_video": "Watch the trailer"
  },
  "about": {
   "title": "Who we are",
   "p": [
-   "We started in May 2024 as a long-term music residency at Ateneu la Bòbila in Barcelona, rehearsing in public and learning the hand signals on whoever turned up; that December the band took a dance masterclass, \"Music in Movement\", with Dada Draženka Večerin, and on 1 March 2025 VENDAVAL Brass premiered at the Festes de Porta. In May 2026 we drove to Germany for the Unterwegs theatre festival in Mühlheim am Main and Dreieich, came back for Fira del Vapor in Sant Vicenç de Castellet, and returned in July to the Sommerwerft festival in Frankfurt am Main, this time with workshops and a concert made with the audience. Our creative base is the circus association Tub d'assaig 7.70 in Terrassa; we co-produce with Cia. Filigranes, and the musicians also play together as La Senyal.",
+   "VENDAVAL grew out of three residencies. The first was a long-term music residency at Ateneu la Bòbila in Barcelona, from May 2024 to March 2025: we rehearsed in public and learned the hand signals on whoever turned up; that December the band took a dance masterclass, \"Music in Movement\", with Dada Draženka Večerin, and on 1 March 2025 VENDAVAL Brass premiered at the Festes de Porta. The second, in March 2026, was a week at the circus association Tub d'assaig 7.70 in Terrassa to start El Joc Etern; the third brings that crew back to Tub d'assaig from 25 to 29 January 2027. In between, the band drove to Germany for the Unterwegs theatre festival in Mühlheim am Main and Dreieich, came back for Fira del Vapor in Sant Vicenç de Castellet, and returned in July to the Sommerwerft festival in Frankfurt am Main, with workshops and a concert made with the audience. Tub d'assaig is still our creative base; we co-produce with Cia. Filigranes, and the musicians also play together as La Senyal.",
    "Funk, Balkan, swing, cumbia. No set list."
   ],
   "alt": "The band and the stilt-walker posing in front of a modernist brick building"
@@ -219,7 +219,8 @@
   "watch_on": "Watch on",
   "items": {
    "brass_trailer": "VENDAVAL Brass trailer"
-  }
+  },
+  "channel": "More videos on our YouTube channel"
  },
  "workshops": {
   "title": "Workshops",
@@ -490,7 +491,6 @@
   ]
  },
  "home_order": [
-  "video",
   "shows",
   "about",
   "glance",

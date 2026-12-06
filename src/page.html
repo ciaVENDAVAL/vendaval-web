@@ -63,7 +63,7 @@
           {% elif k == 'shows' %}{% set sh = shows_by_id[sk] %}<li><a href="{{ H }}{{ sh.slug }}/"{% if page == 'show' and s and s.id == sk %} aria-current="page"{% endif %}>{{ t.show[sk].name }}</a></li>
           {% elif k == 'workshops' %}<li><a href="{{ H }}workshops/#ws-{{ sk }}">{{ t.workshops.groups[sk].title }}</a></li>
           {% elif sk == 'artists' %}<li><a href="{{ H }}artists/"{% if page == 'artists' %} aria-current="page"{% endif %}>{{ t.nav.artists }}</a></li>
-          {% elif sk == 'video' %}<li><a href="{{ H }}#video">{{ t.nav.video }}</a></li>
+          {% elif sk == 'video' %}<li><a href="https://youtube.com/@VENDAVAL.youtube" rel="noopener" target="_blank">{{ t.nav.video }}</a></li>
           {% elif sk == 'crew' %}<li><a href="{{ H }}crew/"{% if page == 'crew' %} aria-current="page"{% endif %}>{{ t.crew.home_title }}</a></li>
           {% elif sk == 'chimera' %}<li><a href="{{ R }}chimera-opera/?lang={{ lang }}">VENDAVAL Chimera Opera</a></li>{% endif %}
         {% endfor %}</ul>{% endif %}</li>{% endfor %}
@@ -78,20 +78,23 @@
 
 <main id="main" class="page-{{ page }}">
 {% if page == 'home' %}
+<section class="hero-video" id="video" aria-label="{{ t.video['items'][video.key] }}">
+  <div class="hv-frame">
+    <div class="lite" data-src="https://www.youtube-nocookie.com/embed/{{ video.id }}?autoplay=1&rel=0">
+      <img src="{{ R }}img/{{ video.poster }}-1600.webp" alt="" fetchpriority="high">
+      <button type="button" class="play" aria-label="{{ t.video.play }}: {{ t.video['items'][video.key] }}">{{ icon('play') }}</button>
+      <p class="consent">{{ t.video.consent }}</p>
+    </div>
+  </div>
+  <p class="hv-cap wrap">{{ t.video['items'][video.key] }} · <a href="https://youtube.com/@VENDAVAL.youtube" rel="noopener" target="_blank">{{ t.video.channel }}</a></p>
+</section>
 <section class="hero2">
   <div class="wrap hero2-text">
     <p class="hero2-where">{{ t.hero.kicker }}</p>
     <h1>{{ t.hero.title }}</h1>
     <p class="hero2-sub">{{ t.hero.sub }}</p>
-    <p class="ctas"><a class="btn btn-hot" href="#contact">{{ t.hero.cta_book }}</a> <a class="btn btn-line" href="#video">{{ t.hero.cta_video }}</a></p>
+    <p class="ctas"><a class="btn btn-hot" href="#contact">{{ t.hero.cta_book }}</a> <a class="btn btn-line" href="{{ H }}downloads/">{{ t.hero.cta_docs }}</a></p>
   </div>
-  {% set hi = hero_image or hero_slides[0].image %}
-  <figure class="hero2-photo">
-    <picture>
-      <source media="(max-width: 700px)" srcset="{{ R }}img/{{ hi }}-800.webp">
-      <img src="{{ R }}img/{{ hi }}-1600.webp" alt="{{ t.hero.alt }}" fetchpriority="high">
-    </picture>
-  </figure>
 </section>
 
 <!--sec:glance-->{% if t.glance %}
@@ -130,9 +133,8 @@
       <li class="show-row">
         <a class="sr-img" href="{{ H }}{{ s.slug }}/" tabindex="-1" aria-hidden="true"><img loading="lazy" src="{{ R }}img/{{ s.cover }}-800.webp" alt=""></a>
         <div class="sr-body">
+          <p class="sub-title">{% if st.status %}<span class="sr-status">{{ t.shows.status[st.status] }}</span> · {% endif %}{{ st.kicker }}</p>
           <h3><a href="{{ H }}{{ s.slug }}/">{{ st.name }}</a></h3>
-          {% if st.status %}<p class="sr-status">{{ t.shows.status[st.status] }}</p>{% endif %}
-          <p class="sr-kicker">{{ st.kicker }}</p>
           {% if st.line %}<p class="sr-line">{{ st.line }}</p>{% endif %}
           <p class="plain-link"><a href="{{ H }}{{ s.slug }}/">{{ t.shows.see }}<span class="sr-only">: {{ st.name }}</span></a></p>
         </div>
@@ -158,20 +160,7 @@
   </div>
 </section><!--/sec:workshops-->
 
-<!--sec:video--><section id="video" class="sec navy">
-  <div class="wrap">
-    <h2>{{ t.video.title }}</h2>
-    {% if t.video.intro %}<p class="lead">{{ t.video.intro }}</p>{% endif %}
-    <figure class="video">
-      <div class="lite" data-src="https://www.youtube-nocookie.com/embed/{{ video.id }}?autoplay=1&rel=0">
-        <img loading="lazy" src="{{ R }}img/{{ video.poster }}-1600.webp" alt="">
-        <button type="button" class="play" aria-label="{{ t.video.play }}: {{ t.video['items'][video.key] }}">{{ icon('play') }}</button>
-        <p class="consent">{{ t.video.consent }}</p>
-      </div>
-      <figcaption>{{ t.video['items'][video.key] }} · <a href="https://www.youtube.com/watch?v={{ video.id }}" rel="noopener" target="_blank">{{ t.video.watch_on }} YouTube</a></figcaption>
-    </figure>
-  </div>
-</section><!--/sec:video-->
+
 
 <!--sec:agenda--><section id="agenda" class="sec cream">
   <div class="wrap agenda" data-today="{{ today }}">
@@ -197,9 +186,8 @@
         {% for sd in s.side %}<img loading="lazy" src="{{ R }}img/{{ sd }}-800.webp" alt="{{ st.name }}">{% endfor %}
       </div>
       <div class="show-text">
+        <p class="sub-title">{% if st.status %}<span class="sr-status">{{ t.shows.status[st.status] }}</span> · {% endif %}{{ st.kicker }}</p>
         <h1 class="show-title">{{ st.name }}</h1>
-        {% if st.status %}<p class="sr-status">{{ t.shows.status[st.status] }}</p>{% endif %}
-        <p class="kicker">{{ st.kicker }}</p>
         {% set ez = t.easy.get('show', {}).get(s.id) %}{% if ez %}<div class="std">{% endif %}{% for p in st.text %}<p>{{ p }}</p>{% endfor %}{% if ez %}</div>
         <div class="easy">{% for p in ez %}<p>{{ p }}</p>{% endfor %}</div>{% endif %}
         {% if st.sheet %}<table class="sheet"><caption>{{ t.shows.sheet }}</caption>{% for k, v in st.sheet %}<tr><th scope="row">{{ k }}</th><td>{{ v }}</td></tr>{% endfor %}</table>{% endif %}
