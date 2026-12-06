@@ -477,6 +477,26 @@
  },
  "agenda": [
   {
+   "start": "2023-09-01",
+   "end": "2024-04-30",
+   "show": "brass",
+   "url": null,
+   "precision": "month",
+   "place": {
+    "all": "Kanderground, El Masnou"
+   },
+   "note": {
+    "ca": "Residència de llarga durada: recerca que combina circ i música en directe, títol provisional «Brass Funk Circus»",
+    "es": "Residencia de larga duración: investigación que combina circo y música en directo, título provisional «Brass Funk Circus»",
+    "en": "Long-term residency: research combining circus with live music, working title \"Brass Funk Circus\"",
+    "de": "Langzeitresidenz: Recherche, die Zirkus und Live-Musik verbindet, Arbeitstitel „Brass Funk Circus“",
+    "fr": "Résidence de longue durée : recherche associant cirque et musique live, titre provisoire « Brass Funk Circus »",
+    "it": "Residenza di lunga durata: ricerca che unisce circo e musica dal vivo, titolo provvisorio «Brass Funk Circus»",
+    "ja": "長期レジデンス：サーカスと生演奏を組み合わせるリサーチ（仮題「Brass Funk Circus」）"
+   },
+   "ws": {}
+  },
+  {
    "start": "2024-05-01",
    "end": "2025-03-01",
    "show": "brass",

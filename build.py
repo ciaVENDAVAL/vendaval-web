@@ -255,7 +255,7 @@ def render():
     shows = data['shows']; slugs = {s['id']: s['slug'] for s in shows}
     agenda = data['agenda']
     up = sorted([e for e in agenda if e['end'] >= today], key=lambda e: e['start'])
-    past = sorted([e for e in agenda if e['end'] < today], key=lambda e: (e['end'], e['start']), reverse=True)
+    past = sorted([e for e in agenda if e['end'] < today], key=lambda e: (e['start'], e['end']), reverse=True)   # by first date
     boxes = {b['id']: b for b in data['download_boxes']}
     urls = []
     for lang in langs:
