@@ -220,7 +220,11 @@
   "items": {
    "brass_trailer": "VENDAVAL Brass trailer"
   },
-  "channel": "More videos on our YouTube channel"
+  "channel": "More videos on our YouTube channel",
+  "sound_on": "Sound on",
+  "sound_off": "Sound off",
+  "pause": "Pause",
+  "resume": "Play"
  },
  "workshops": {
   "title": "Workshops",

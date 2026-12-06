@@ -80,13 +80,37 @@
 {% if page == 'home' %}
 <section class="hero-video" id="video" aria-label="{{ t.video['items'][video.key] }}">
   <div class="hv-frame">
-    <div class="lite" data-src="https://www.youtube-nocookie.com/embed/{{ video.id }}?autoplay=1&rel=0">
-      <img src="{{ R }}img/{{ video.poster }}-1600.webp" alt="" fetchpriority="high">
-      <button type="button" class="play" aria-label="{{ t.video.play }}: {{ t.video['items'][video.key] }}">{{ icon('play') }}</button>
-      <p class="consent">{{ t.video.consent }}</p>
+    <div class="hv-box" data-yt="{{ video.id }}">
+      {% if video.file %}<video class="hv-media" src="{{ R }}{{ video.file }}" poster="{{ R }}img/{{ video.poster }}-1600.webp" muted loop playsinline preload="metadata" aria-label="{{ t.video['items'][video.key] }}"></video>
+      {% else %}<img class="hv-poster" src="{{ R }}img/{{ video.poster }}-1600.webp" alt="" fetchpriority="high">{% endif %}
     </div>
   </div>
-  <p class="hv-cap wrap">{{ t.video['items'][video.key] }} · <a href="https://youtube.com/@VENDAVAL.youtube" rel="noopener" target="_blank">{{ t.video.channel }}</a></p>
+  <p class="hv-bar wrap">
+    <button type="button" class="hv-btn" data-act="sound" aria-pressed="false" data-on="{{ t.video.sound_on }}" data-off="{{ t.video.sound_off }}">{{ t.video.sound_on }}</button>
+    <button type="button" class="hv-btn" data-act="pause" aria-pressed="false" data-on="{{ t.video.pause }}" data-off="{{ t.video.resume }}">{{ t.video.pause }}</button>
+    <span class="hv-cap">{{ t.video['items'][video.key] }} · <a href="https://youtube.com/@VENDAVAL.youtube" rel="noopener" target="_blank">{{ t.video.channel }}</a></span>
+  </p>
+  <script>(function(){
+    /* plays muted on load; "Sound on" unmutes; "Pause" stops it. No autoplay with "Stop animations" or reduced motion: then the first press starts it. */
+    var sec=document.currentScript.parentNode, box=sec.querySelector('.hv-box'), vid=box.querySelector('video'), yt=null, playing=false, muted=true, h=document.documentElement;
+    var bS=sec.querySelector('[data-act=sound]'), bP=sec.querySelector('[data-act=pause]');
+    function still(){return h.classList.contains('a11y-motion')||(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches)}
+    function cmd(f,a){if(yt&&yt.contentWindow)yt.contentWindow.postMessage(JSON.stringify({event:'command',func:f,args:a||[]}),'*')}
+    function start(){
+      if(vid){vid.muted=muted;var pr=vid.play();pr&&pr.catch(function(){});}
+      else if(!yt){yt=document.createElement('iframe');var id=box.dataset.yt;
+        yt.src='https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&mute='+(muted?1:0)+'&loop=1&playlist='+id+'&controls=0&playsinline=1&rel=0&modestbranding=1&enablejsapi=1';
+        yt.title=sec.getAttribute('aria-label');yt.allow='autoplay; encrypted-media; picture-in-picture';yt.setAttribute('allowfullscreen','');box.appendChild(yt);}
+      else cmd('playVideo');
+      playing=true;sync();}
+    function stop(){if(vid)vid.pause();else cmd('pauseVideo');playing=false;sync();}
+    function sync(){bS.textContent=muted?bS.dataset.on:bS.dataset.off;bS.setAttribute('aria-pressed',!muted);
+      bP.textContent=playing?bP.dataset.on:bP.dataset.off;bP.setAttribute('aria-pressed',!playing);}
+    bS.addEventListener('click',function(){muted=!muted;if(vid)vid.muted=muted;else cmd(muted?'mute':'unMute');if(!playing)start();sync();});
+    bP.addEventListener('click',function(){playing?stop():start();});
+    if(still()){playing=false;sync();}else start();
+    new MutationObserver(function(){if(still()&&playing)stop();}).observe(h,{attributes:true,attributeFilter:['class']});
+  })();</script>
 </section>
 <section class="hero2">
   <div class="wrap hero2-text">

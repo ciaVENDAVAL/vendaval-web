@@ -75,9 +75,15 @@ a:hover{color:var(--rust)}
 /* hero: the trailer, as big as the screen allows (whole frame, never cropped) */
 .hero-video{background:#000;color:#d9e6ea;padding:0 0 .2em}
 .hv-frame{display:grid;place-items:center}
-.hero-video .lite{width:min(100%,calc((100svh - 100px - 2.6em) * 16 / 9));aspect-ratio:16/9;border-radius:0;background:#000}
-.hero-video .lite img{object-fit:contain;opacity:1}
-.hv-cap{margin:.6em auto .4em;font-size:var(--fs-small)}
+.hv-box{position:relative;width:min(100%,calc((100svh - 100px - 3.6em) * 16 / 9));aspect-ratio:16/9;background:#000;overflow:hidden}
+.hv-box>*{position:absolute;inset:0;width:100%;height:100%;border:0;object-fit:contain}
+.hv-box iframe{pointer-events:none}
+.hv-bar{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;margin:.7em auto .6em}
+.hv-btn{font:500 var(--fs-body)/1 var(--label);background:#fff;color:var(--navy);border:0;border-radius:var(--radius);padding:.6em 1em;cursor:pointer}
+.hv-btn:hover{background:#ffd9cc}
+.hv-btn[data-act=sound]{background:var(--rust);color:#fff}
+.hv-btn[data-act=sound]:hover{background:var(--rust-d)}
+.hv-cap{font-size:var(--fs-small)}
 .hv-cap a{color:#fff}
 /* headline under the video */
 .hero2{background:#fff;padding:clamp(32px,5vw,64px) 0 clamp(36px,5vw,64px)}
