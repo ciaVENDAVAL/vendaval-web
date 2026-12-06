@@ -433,7 +433,7 @@
     </ul>
     <p class="credits">{% for c in credits %}<span><strong>{{ t.footer.roles[c.role] }}{{ t.footer.colon }}</strong> {% for pp in c.people %}{% if pp.url %}<a href="{{ pp.url }}" rel="noopener" target="_blank">{{ pp.name }}</a>{% else %}{{ pp.name }}{% endif %}{% if not loop.last %}, {% endif %}{% endfor %}</span>{% if not loop.last %} · {% endif %}{% endfor %}</p>
     <p class="foot-links"><a href="{{ H }}downloads/">{{ t.nav.downloads }}</a> · <a href="{{ H }}artists/">{{ t.nav.artists }}</a> · <a href="{{ H }}#contact">{{ t.nav.contact }}</a> · <a href="{{ H }}play/">{{ t.footer.games }}</a></p>
-    <p>© Cia. VENDAVAL · {{ t.footer.hosted }}</p>
+    <p>© Cia. VENDAVAL{% if t.footer.hosted %} · {{ t.footer.hosted }}{% endif %}</p>
     <p><a href="#top">{{ t.footer.top }}</a></p>
   </div>
 </footer>
