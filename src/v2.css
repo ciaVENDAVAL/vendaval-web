@@ -215,3 +215,8 @@ html.a11y-dark .sheet th{color:#f5ebdd}
 .ws-block-head h2{border:0!important;padding:0!important;margin:0 0 .25em}
 .ws-block .gallery{padding-top:18px;padding-bottom:0}
 #workshops .note{margin-top:clamp(40px,6vw,72px)}
+/* footer: credits and links at one size; links in bold, credits regular */
+.foot .credits,.foot .credits *,.foot .foot-links,.foot .foot-links *{font-size:var(--fs-small)!important;line-height:1.6}
+.foot .credits strong{font-weight:400}
+.foot .credits a{font-weight:400}
+.foot .foot-links a{font-weight:700}
