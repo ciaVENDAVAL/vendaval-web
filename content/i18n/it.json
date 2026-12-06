@@ -454,7 +454,7 @@
    "Tieni premuto uno spazio vuoto della pagina (non un link, un pulsante o un'immagine). Funziona con il mouse e con il dito.",
    "Continua a premere: la rete inizia a fare giocoleria, poi nasce un drago di fuoco che si avvolge intorno al tuo dito.",
    "Scorri veloce e volerà via. Oppure continua a premere: si apre il mondo del drago. Prima arrivano i pesci, poi la luna e infine la barca.",
-   "Il mondo resta finché giochi. Dopo 7 secondi senza toccare nulla, torni alla pagina."
+   "Il mondo resta finché giochi. Chiudilo con la X in alto a destra."
   ],
   "dragon_note": "Non succede niente? Disattiva «Ferma le animazioni» nel menu di accessibilità. Funziona nei browser con WebGL (quasi tutti).",
   "dragon_video": "Breve demo: un drago di fuoco rosso nasce sulla pagina e nuota nell'acqua profonda lasciando scie di fuoco.",

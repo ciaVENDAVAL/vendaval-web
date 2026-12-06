@@ -1263,7 +1263,8 @@
   var ptrs = {};
   on('pointerdown', function (e) {
     if (!WEB && e.target.closest && e.target.closest('button')) return;
-    lastAct = performance.now(); if (FADING) unfade();
+    if (e.target.closest && e.target.closest('.dw-close')) return;
+    lastAct = performance.now(); if (FADING && !CLOSING) unfade();
     var now = performance.now(), x = e.clientX, y = e.clientY, role = 'swirl';
     var busy = busyDragon(), s0 = scale();
     friendLook(x);
@@ -1344,7 +1345,7 @@
   };
 
   // ---------- main loop ----------
-  var raf = 0, last = 0, lastW = 0, lastAct = performance.now(), FADING = 0, LOWQ = false, ftAvg = 1 / 60, slowFor = 0, INTRO = null, ENDED = false;
+  var raf = 0, last = 0, lastW = 0, lastAct = performance.now(), FADING = 0, LOWQ = false, ftAvg = 1 / 60, slowFor = 0, INTRO = null, ENDED = false, CLOSING = false;
   function introStep(now) {                                  // the web world arrives: fish now, the moon at 2 s, the boat at 4 s
     var age = (now - INTRO.t0) / 1000;
     if (!INTRO.fish) { INTRO.fish = 1; spawnSchool(now, 16); spawnSchool(now, 12); nextSchool = now + rnd(10000, 18000); }
@@ -1367,9 +1368,7 @@
     // slow frames the fluid switches to a lighter resolution
     ftAvg += (raw - ftAvg) * 0.05;
     if (!LOWQ) { slowFor = ftAvg > 0.028 ? slowFor + raw : 0; if (slowFor > 2) { LOWQ = true; resize(true); wipe(); } }
-    if (WEB) {                                               // the web world: 7 s without touching → back to the page
-      if (Object.keys(ptrs).length) lastAct = now;
-      if (!FADING && now - lastAct > 7000) fadeOut();
+    if (WEB) {                                               // the web world stays until the X (or Esc) closes it
       if (FADING && now - FADING > 1300) { stop(); return; }
     }
     if (INTRO) introStep(now);
@@ -1440,6 +1439,15 @@
     ptrs[OPTS.pointerId] = { x: OPTS.x, y: OPTS.y, t: t0, role: 'dragon', ci: 0, sx: OPTS.x, sy: OPTS.y, t0: t0 };
     SKY.mode = 'hidden'; B.hidden = true; INTRO = { t0: t0 }; nextSchool = t0 + 1e9;
     FD.state = 'moon'; FD.fade = 0;
+    // X button (top right) and Esc: back to the page
+    var XL = { ca: 'Tanca el joc', es: 'Cerrar el juego', en: 'Close the game', de: 'Spiel schließen', fr: 'Fermer le jeu', it: 'Chiudi il gioco', ja: 'ゲームを閉じる' };
+    var xlang = (document.documentElement.lang || 'en').slice(0, 2), xb = document.createElement('button');
+    xb.type = 'button'; xb.className = 'dw-close'; xb.setAttribute('aria-label', XL[xlang] || XL.en); xb.title = XL[xlang] || XL.en;
+    xb.innerHTML = '<svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19" stroke="currentColor" stroke-width="3" stroke-linecap="round" fill="none"/></svg>';
+    document.body.appendChild(xb);
+    var closeWorld = function () { if (CLOSING) return; CLOSING = true; fadeOut(); xb.style.opacity = '0'; setTimeout(function () { if (xb.parentNode) xb.parentNode.removeChild(xb); }, 400); };
+    xb.addEventListener('click', function (e) { e.preventDefault(); e.stopPropagation(); closeWorld(); });
+    on('keydown', function (e) { if (e.key === 'Escape') closeWorld(); });
   } else {
     dragon = new Dragon(innerWidth - 70, 200, 1.57, scale() * 0.9);
     dragon.sleep = 1; dragon.fold = 1; dragon.nextBreath = 1e9; dragon.maxBend = 2 * Math.PI / (N - 1);
@@ -1449,6 +1457,7 @@
 
   function stop() {                                          // the web world ends: everything is removed
     if (ENDED) return; ENDED = true;
+    var xe = document.querySelector('.dw-close'); if (xe && xe.parentNode) xe.parentNode.removeChild(xe);
     cancelAnimationFrame(raf);
     LISTEN.forEach(function (l) { window.removeEventListener(l[0], l[1], l[2]); });
     try { var lc = gl && gl.getExtension('WEBGL_lose_context'); if (lc) lc.loseContext(); } catch (e) {}

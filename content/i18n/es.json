@@ -454,7 +454,7 @@
    "Mantén pulsado un espacio vacío de la página (no un enlace, un botón o una imagen). Funciona con el ratón y con el dedo.",
    "Sigue pulsando: la red empieza a hacer malabares y luego nace un dragón de fuego que se enrosca alrededor de tu dedo.",
    "Desliza rápido y saldrá volando. O sigue pulsando: se abre el mundo del dragón. Primero llegan los peces, luego la luna y al final la barca.",
-   "El mundo se queda mientras juegas. Tras 7 segundos sin tocar nada, vuelves a la página."
+   "El mundo se queda mientras juegas. Ciérralo con la X de arriba a la derecha."
   ],
   "dragon_note": "¿No pasa nada? Desactiva «Detener las animaciones» en el menú de accesibilidad. Funciona en navegadores con WebGL (casi todos).",
   "dragon_video": "Demostración breve: un dragón de fuego rojo nace en la página y nada por el agua profunda dejando estelas de fuego.",
