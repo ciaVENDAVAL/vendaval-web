@@ -252,19 +252,21 @@
   <div class="wrap">
     <h1>{{ t.workshops.title }}</h1>
     <p class="lead{% if t.easy.workshops %} std{% endif %}">{{ t.workshops.intro }}</p>{% if t.easy.workshops %}<div class="easy">{% for p in t.easy.workshops %}<p class="lead">{{ p }}</p>{% endfor %}</div>{% endif %}
-    <div class="ws-cards">
-      {% for g in workshop_groups %}{% set tg = t.workshops.groups[g.id] %}<article class="ws-group ws-{{ g.kind }}" id="ws-{{ g.id }}">
-        <img loading="lazy" src="{{ R }}img/{{ g.photo }}-800.webp" alt="{{ t.workshops.title }}: {{ tg.title }}">
-        <h2>{{ tg.title }} <small>· <a href="{{ g.url_l }}" rel="noopener" target="_blank">{{ g.by }}</a></small></h2>
-        <p class="ws-items">{{ tg['items']|join(' · ') }}</p>
-        {% if g.dossier %}{% set f = dlfile(g.dossier) %}<p><a class="btn btn-small" href="{{ R }}{{ f.url }}" download>{{ icon('download') }} {{ t.downloads.kinds.workshop }} <small>{{ i18n[f.lang].lang_name }}</small></a></p>{% endif %}
-      </article>{% endfor %}
+  </div>
+  {% for g in workshop_groups %}{% set tg = t.workshops.groups[g.id] %}
+  <article class="ws-block ws-{{ g.kind }}" id="ws-{{ g.id }}">
+    <div class="wrap ws-block-head">
+      <p class="sub-title"><a href="{{ g.url_l }}" rel="noopener" target="_blank">{{ g.by }}</a></p>
+      <h2>{{ tg.title }}</h2>
+      <p class="ws-items">{{ tg['items']|join(' · ') }}</p>
+      {% if g.dossier %}{% set f = dlfile(g.dossier) %}<p><a class="btn btn-small" href="{{ R }}{{ f.url }}" download>{{ icon('download') }} {{ t.downloads.kinds.workshop }} <small>{{ i18n[f.lang].lang_name }}</small></a></p>{% endif %}
     </div>
-    <p class="note">{{ t.workshops.note }} <a href="{{ H }}#contact">{{ t.workshops.ask }}</a></p>
-  </div>
-  <div class="gallery" aria-label="{{ t.shows.photos }} – {{ t.workshops.title }}">
-    {% for g in workshops_gallery %}<a href="{{ R }}img/{{ g }}-1600.webp" class="gal"><img loading="lazy" src="{{ R }}img/{{ g }}-800.webp" alt="{{ t.workshops.title }} – {{ t.shows.photos|lower }} {{ loop.index }}"></a>{% endfor %}
-  </div>
+    <div class="gallery" aria-label="{{ t.shows.photos }} – {{ t.workshops.title }}: {{ tg.title }}">
+      {% for ph in [g.photo] + g.gallery %}<a href="{{ R }}img/{{ ph }}-1600.webp" class="gal"><img loading="lazy" src="{{ R }}img/{{ ph }}-800.webp" alt="{{ t.workshops.title }}: {{ tg.title }} – {{ t.shows.photos|lower }} {{ loop.index }}"></a>{% endfor %}
+    </div>
+  </article>
+  {% endfor %}
+  <div class="wrap"><p class="note">{{ t.workshops.note }} <a href="{{ H }}#contact">{{ t.workshops.ask }}</a></p></div>
 </section>
 
 {% elif page == 'agenda' %}

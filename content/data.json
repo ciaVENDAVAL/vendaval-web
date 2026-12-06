@@ -878,7 +878,13 @@
    "url": {
     "all": "https://linktr.ee/bicialta"
    },
-   "dossier": "xanques_dossier"
+   "dossier": "xanques_dossier",
+   "gallery": [
+    "tallers-zancos-2",
+    "img-0622",
+    "photo-2026-09-09-20-43-56",
+    "vendaval-102"
+   ]
   },
   {
    "id": "circus",
@@ -890,7 +896,18 @@
     "es": "https://ciafiligranes.net/es/talleres/",
     "all": "https://ciafiligranes.net/en/workshops/"
    },
-   "dossier": null
+   "dossier": null,
+   "gallery": [
+    "talleres-1-circ",
+    "talleres-10-equilibrios",
+    "talleres-2-circ",
+    "talleres-3-circ",
+    "talleres-4-circ",
+    "talleres-5-circ",
+    "talleres-4",
+    "taller-circo-20-2",
+    "taller-circo-30"
+   ]
   },
   {
    "id": "music",
@@ -900,7 +917,11 @@
    "url": {
     "all": "https://yiflauki.com/"
    },
-   "dossier": null
+   "dossier": null,
+   "gallery": [
+    "talleres-9-musica",
+    "talleres-3"
+   ]
   }
  ],
  "workshops_gallery": [

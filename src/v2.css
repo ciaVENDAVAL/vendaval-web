@@ -206,3 +206,12 @@ html.a11y-dark .sheet th{color:#f5ebdd}
 @media(min-width:1180px){.gallery{padding-left:28px}}
 .gal{display:block;break-inside:avoid;margin:0 0 12px}
 .gal img,.gal:hover img{height:auto!important;width:100%;object-fit:initial;transform:none}
+
+/* more air between sections */
+.sec{padding:clamp(64px,9vw,128px) 0}
+/* workshops page: one block per workshop, with its own photos */
+.ws-block{margin-top:clamp(56px,8vw,104px)}
+.ws-block-head{border-top:3px solid var(--navy);padding-top:.8em}
+.ws-block-head h2{border:0!important;padding:0!important;margin:0 0 .25em}
+.ws-block .gallery{padding-top:18px;padding-bottom:0}
+#workshops .note{margin-top:clamp(40px,6vw,72px)}

@@ -47,7 +47,9 @@ def fix_photos():
     for k, v in data['press'].items(): data['press'][k] = [photo_ref(y) for y in v]
     for x in data['artists'] + data.get('substitutes', []):
         if x.get('photo'): x['photo'] = photo_ref(x['photo'])
-    for x in data['workshop_groups']: x['photo'] = photo_ref(x['photo'])
+    for x in data['workshop_groups']:
+        x['photo'] = photo_ref(x['photo'])
+        x['gallery'] = [photo_ref(y) for y in x.get('gallery', [])]
     data['workshops_gallery'] = [photo_ref(y) for y in data['workshops_gallery']]
 fix_photos()
 
