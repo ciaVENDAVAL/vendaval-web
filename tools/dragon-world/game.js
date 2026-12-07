@@ -1291,7 +1291,7 @@
   function logoBox() {                                       // where the finished logo sits: centred, at the bottom
     var room = innerWidth - 12 - 72;                         // everything stays left of the X (bottom right)
     var Lw = Math.min(room * 0.9, innerHeight * 0.5 / (LOGO.H / LOGO.W), 680), k = Lw / LOGO.W, Lh = LOGO.H * k;
-    return { k: k, x: 12 + (room - Lw) / 2, y: innerHeight - Lh - Math.max(76, innerHeight * 0.12), w: Lw, h: Lh };   // and above it
+    return { k: k, x: 12 + (room - Lw) / 2, y: innerHeight - Lh - 10 * scale(), w: Lw, h: Lh };
   }
   function startTsunami(now) {
     if (TS || busyDragon()) return;
