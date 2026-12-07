@@ -454,7 +454,7 @@
    "Touch and hold an empty spot on the page (not a link, a button or a picture). It works with a mouse and with a finger.",
    "Keep holding: the net starts juggling, then a fire dragon hatches and curls around your finger.",
    "Flick and it flies off. Or keep holding: the dragon's world opens. The fish arrive first, then the moon, and finally the boat.",
-   "The world stays while you play. Close it with the X at the top right."
+   "The world stays while you play. Close it with the X at the bottom right."
   ],
   "dragon_note": "Nothing happens? Switch off “Stop animations” in the accessibility menu. Works in browsers with WebGL (almost all of them).",
   "dragon_video": "Short demo: a red fire dragon hatches on the page and swims through deep water, leaving trails of fire.",
@@ -493,6 +493,10 @@
    {
     "a": "The swirls",
     "b": "Swipe across the water: each new touch paints swirls in another colour and gives a little push to whatever it meets."
+   },
+   {
+    "a": "Tsunami",
+    "b": "Now and then a big wave rolls in and turns into the VENDAVAL logo, then sinks back into the deep."
    }
   ],
   "steps_title": "How to get in"

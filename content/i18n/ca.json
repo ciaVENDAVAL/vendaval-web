@@ -454,7 +454,7 @@
    "Mantén premut un espai buit de la pàgina (no un enllaç, un botó o una imatge). Funciona amb el ratolí i amb el dit.",
    "Continua prement: la xarxa comença a fer malabars i després neix un drac de foc que s'enrosca al voltant del teu dit.",
    "Llisca ràpid i sortirà volant. O continua prement: s'obre el món del drac. Primer arriben els peixos, després la lluna i al final la barca.",
-   "El món es queda mentre hi jugues. Tanca'l amb la X de dalt a la dreta."
+   "El món es queda mentre hi jugues. Tanca'l amb la X de baix a la dreta."
   ],
   "dragon_note": "No passa res? Desactiva «Atura les animacions» al menú d'accessibilitat. Funciona als navegadors amb WebGL (gairebé tots).",
   "dragon_video": "Demostració breu: un drac de foc vermell neix a la pàgina i neda per l'aigua profunda deixant rastres de foc.",
@@ -493,6 +493,10 @@
    {
     "a": "Els remolins",
     "b": "Llisca el dit per l'aigua: cada toc nou pinta remolins d'un altre color i empeny una mica tot el que troba."
+   },
+   {
+    "a": "Tsunami",
+    "b": "De tant en tant arriba una onada gegant que es converteix en el logo de VENDAVAL i després s'enfonsa a les profunditats."
    }
   ],
   "steps_title": "Com s'hi entra"

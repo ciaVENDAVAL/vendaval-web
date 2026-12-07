@@ -146,7 +146,21 @@
     }
     return false;
   }
+  // the same move three times within 25 s (e.g. dodge the boat, spit, drift back, dodge again): break the loop and fly off
+  function looped(kind, now) {
+    var rh = D.rh || (D.rh = {}), arr = (rh[kind] || []).filter(function (t) { return now - t < 25000; }); arr.push(now); rh[kind] = arr;
+    if (arr.length >= 3) { rh[kind] = []; return true; }
+    return false;
+  }
+  function startAway(now) {                                  // somewhere else: the far side, away from the boat
+    var s = scale(), W = innerWidth, H = innerHeight;
+    if (D.mode === 'sleep' || D.mode === 'morph') { D.hd = Math.atan2(dragon.p[0].y - dragon.p[1].y, dragon.p[0].x - dragon.p[1].x); D.sp = 0; D.morph = null; }
+    D.mode = 'away'; D.at = 0; D.cool = now + rnd(12000, 20000);
+    D.ax = B.x < W / 2 ? rnd(0.6, 0.88) * W : rnd(0.12, 0.4) * W; D.ay = rnd(0.12, 0.5) * H;
+    if (Math.hypot(D.ax - dragon.p[0].x, D.ay - dragon.p[0].y) < 200 * s) D.ay = H - D.ay;
+  }
   function startDodge(now) {
+    if (looped('dodge', now)) { startAway(now); return; }
     var h = dragon.p[0], ax = h.x - B.x, ay = h.y - B.y, d = Math.hypot(ax, ay) || 1, s = scale(), M = 60 * s;
     if (D.mode === 'sleep' || D.mode === 'morph') {
       D.hd = Math.atan2(dragon.p[0].y - dragon.p[1].y, dragon.p[0].x - dragon.p[1].x); D.sp = 0; D.morph = null;
@@ -211,7 +225,7 @@
     }
     D.blowT -= dt; D.jolt = Math.max(0, D.jolt - dt * 3);
     if (D.blowT <= 0 && D.st > 0.45) {                       // a blast of fire into the sail
-      D.blowT = 1.3; dragon.breath = 0.45; D.jolt = 1;
+      D.blowT = Math.random() < 0.25 ? rnd(0.35, 0.6) : rnd(0.9, 2.2); dragon.breath = rnd(0.25, 0.7); D.jolt = 1;
       if (B.ptr == null) { B.vx += D.sx * 280 * s; B.vy += D.sy * 280 * s; }
       B.wind = -(B.face || 1) * 420;
     }
@@ -223,7 +237,7 @@
     D.fold += ((D.mode === 'sleep' ? 1 : D.mode === 'morph' ? 0.6 + 0.4 * D.morph.u : 0) - D.fold) * Math.min(1, dt * 4);
     dragon.fold = D.fold;
     if (busyDragon()) { updateMaskDragon(dt, now); return; }
-    var free = D.ptr == null && D.mode !== 'dodge' && D.mode !== 'sail' && !B.hidden && now > (D.cool || 0);
+    var free = D.ptr == null && D.mode !== 'dodge' && D.mode !== 'sail' && D.mode !== 'away' && !B.hidden && !B.locked && now > (D.cool || 0);
     if (D.mode === 'sleep' && free && boatTouches()) startDodge(now);
     else if (D.mode !== 'sleep' && free && boatNear(150 * s)) startDodge(now);
 
@@ -244,7 +258,7 @@
       var tg = delayed(now);
       var cap = Math.min(4200, 1300 + (p ? p.v || 0 : 0) * 1.3);   // a fast finger makes a fast dragon
       steer(clamp(tg.x, 20, innerWidth - 20), clamp(tg.y, 20, innerHeight - 20), 4.5, cap, dt);
-      if (!B.hidden && now > (D.sailCool || 0) && inBoatArea(dragon.p[0].x, dragon.p[0].y)) startSail(now);
+      if (!B.hidden && !B.locked && now > (D.sailCool || 0) && inBoatArea(dragon.p[0].x, dragon.p[0].y)) startSail(now);
     } else if (D.mode === 'sail') {                          // in the boat: blows fire into the big sail, the boat moves
       sailUpdate(dt, now); return;
     } else if (D.mode === 'coast' || D.mode === 'hover') {
@@ -266,6 +280,9 @@
       if (Math.hypot(dragon.p[0].x - ax, dragon.p[0].y - ay) < 45 * s) {
         D.mode = 'morph'; D.morph = { u: 0, from: dragon.p.map(function (q) { return { x: q.x, y: q.y }; }) };
       }
+    } else if (D.mode === 'away') {                          // breaking a loop: off to the far side, then drift
+      D.at += dt; steer(D.ax, D.ay, 3, 900, dt);
+      if (D.at > 4 || Math.hypot(dragon.p[0].x - D.ax, dragon.p[0].y - D.ay) < 50 * scale()) { D.mode = 'coast'; D.lastTouch = now; }
     } else if (D.mode === 'chase') {                         // curious: follows the fish for a moment
       D.ct += dt;
       if (D.school && schools.indexOf(D.school) >= 0) steer(D.school.x, D.school.y, 3, 520, dt); else D.ct = 9;
@@ -275,7 +292,7 @@
       if (D.dt < 0.55) steer(D.ex, D.ey, 6, 1700, dt);
       else {
         steer(B.x, B.y, 1.2, 170, dt);
-        if (!D.spat && faceBoat() < 0.5) { D.spat = true; dragon.breath = 0.9; }
+        if (!D.spat && faceBoat() < 0.5) { D.spat = true; dragon.breath = rnd(0.5, 1.3); }
         if (D.dt > 1.8) { D.mode = 'coast'; D.lastTouch = now; }
       }
     } else if (D.mode === 'morph') {
@@ -314,6 +331,7 @@
   function updateBoat(dt, now) {
     B.sail += ((D.mode === 'sail' ? 2.3 : 1) - B.sail) * Math.min(1, dt * 3);
     if (B.hidden) return;
+    if (B.locked) { B.vx = B.vy = 0; B.rot += (0 - B.rot) * Math.min(1, dt * 3); return; }
     var k = boatScale(), s = scale(), home = boatHome();
     if (B.ptr != null && ptrs[B.ptr]) {                      // dragged
       var p = ptrs[B.ptr], tx = p.x + B.gx, ty = p.y + B.gy, f = Math.min(1, dt * 12);
@@ -414,6 +432,7 @@
     }
     var t = now / 1000, dens = clamp(fogAt(B.x, B.y, t), 0, 1), bob = Math.sin(t * 1.6) * 4 * scale();
     var alpha = clamp(0.78 - dens * 0.55 + Math.sin(t * 0.7) * 0.06, 0.18, 0.85), blur = 0.4 + dens * 5;
+    alpha *= (B.ga == null ? 1 : B.ga); if (alpha <= 0.01) return;
     c.save(); c.setTransform(DPR, 0, 0, DPR, 0, 0);
     if (L && canBlur) {                                      // shadow on the water, away from the light
       var so = 16 * scale() * L.k;
@@ -516,7 +535,7 @@
       }
       if (hitDragon) {
         if (D.mode === 'sleep') D.stir = 1.4;                // sleeping: stirs, opens an eye
-        else if (D.ptr == null && (D.mode === 'coast' || D.mode === 'hover')) { D.mode = 'chase'; D.ct = 0; D.school = sc; }
+        else if (D.ptr == null && (D.mode === 'coast' || D.mode === 'hover') && now > (D.cool || 0)) { if (looped('chase', now)) startAway(now); else { D.mode = 'chase'; D.ct = 0; D.school = sc; } }
       }
       if (Math.random() < dt * 8) { var f0 = sc.fish[Math.floor(Math.random() * sc.fish.length)]; put(f0.x, f0.y, 6 * s, [0, 0, 0, 0.05], f0.vx * 0.8, f0.vy * 0.8); }
       return inside || now - sc.t0 < 3000;
@@ -1259,6 +1278,123 @@
     for (var i = 0; i < 6; i++) { var a = i * 1.047; put(x, y, 10 * s, [col[0] * lum, col[1] * lum, col[2] * lum, busyDragon() ? 0.15 : 0.4], Math.cos(a) * 500, Math.sin(a) * 500); }
   }
 
+  // ---------- now and then a tsunami rolls in and turns into the VENDAVAL logo ----------
+  // A big wave washes over the bottom quarter, then settles into the logo's blue wave; swirls gather into "endaval",
+  // the boat glides onto the tip of the wave, the unicycle drops from the sky and the saxophone rises out of the deep,
+  // behind the fog. The finished logo stays 3 s, then sinks back into the depths.
+  var LOGO = __LOGO__, LIM = {}, nextTsu = performance.now() + rnd(40000, 90000), TS = null;
+  Object.keys(LOGO.p).forEach(function (k) { var im = LIM[k] = new Image(); im.src = LOGO.p[k].img; });
+  function logoBox() {                                       // where the finished logo sits: centred, at the bottom
+    var Lw = Math.min(innerWidth * 0.86, innerHeight * 0.62 / (LOGO.H / LOGO.W), 760), k = Lw / LOGO.W, Lh = LOGO.H * k;
+    return { k: k, x: (innerWidth - Lw) / 2, y: innerHeight - Lh - 10 * scale(), w: Lw, h: Lh };
+  }
+  function startTsunami(now) {
+    var L = logoBox(), bp = LOGO.p.boat, bk = boatScale();
+    TS = { t0: now, L: L, sw: [], foam: [], bfrom: { x: B.x, y: B.y }, bto: { x: L.x + (bp.x + bp.w / 2) * L.k, y: L.y + (bp.y + bp.h / 2) * L.k } };
+    if (D.mode === 'sail') leaveBoat(now);
+    B.locked = true; B.ptr = null; B.ga = 1;
+    for (var i = 0; i < 70; i++) TS.foam.push({ u: Math.random(), ph: rnd(0, 6.3), r: rnd(1.5, 4.5), sp: rnd(0.6, 1.4) });
+  }
+  function tsT(now) { return TS ? (now - TS.t0) / 1000 : 0; }
+  function seg(t, a, b) { return clamp((t - a) / (b - a), 0, 1); }
+  function updateLogo(now) {
+    if (!TS) {
+      if (now > nextTsu && !INTRO && !busyDragon() && !B.hidden && D.mode !== 'sail') startTsunami(now);
+      else if (now > nextTsu) nextTsu = now + 8000;
+      return;
+    }
+    var t = tsT(now), L = TS.L, s = scale();
+    // the fluid feels the wave: water pushed right along the front, spray at the crest
+    if (t < 2.8) {
+      var fx = -0.15 * innerWidth + ease(seg(t, 0, 2.6)) * innerWidth * 1.3;
+      if (Math.random() < 0.6) put(fx - rnd(0, 120) * s, innerHeight - rnd(0.02, 0.22) * innerHeight, rnd(12, 22) * s, water(0.5), rnd(700, 1300), rnd(-200, 40));
+      if (Math.random() < 0.25) put(fx, innerHeight * 0.76 + rnd(-30, 30) * s, 10 * s, [0.3, 0.6, 0.7, 0.28], rnd(300, 800), rnd(-500, -100));
+    }
+    // swirls gather into the letters
+    if (t > 3.4 && t < 5.6 && Math.random() < 0.4) {
+      var lp = LOGO.p.letters, tx = L.x + (lp.x + Math.random() * lp.w) * L.k, ty = L.y + (lp.y + lp.h * rnd(0.3, 0.8)) * L.k, a = rnd(0, 6.3), d = rnd(60, 160) * s;
+      put(tx + Math.cos(a) * d, ty + Math.sin(a) * d, rnd(8, 14) * s, [0.03, 0.45, 0.6, 0.3], -Math.cos(a) * d * 6, -Math.sin(a) * d * 6);
+    }
+    // the boat glides onto the tip of the wave and fades into the logo's boat
+    var bu = ease(seg(t, 3.8, 5.4));
+    if (t < 5.6) { B.x = TS.bfrom.x + (TS.bto.x - TS.bfrom.x) * bu; B.y = TS.bfrom.y + (TS.bto.y - TS.bfrom.y) * bu - Math.sin(bu * Math.PI) * 60 * s; }
+    B.ga = 1 - seg(t, 4.8, 5.6);
+    if (t > 14.4) {                                          // gone into the deep: the real boat comes back later from the left
+      TS = null; B.locked = false; B.ga = 1; B.hidden = true; nextTsu = now + rnd(60000, 140000);
+      setTimeout(function () { if (ENDED) return; var k = boatScale(), h = boatHome(); B.hidden = false; B.x = -BOAT.hw * k; B.y = h.y; B.vx = B.vy = 0; B.enter = true; }, 2500);
+    }
+  }
+  function piece(c, name, L, dx, dy, alpha, blur, sc) {
+    var p = LOGO.p[name], im = LIM[name]; if (!im.complete || alpha <= 0.01) return;
+    sc = sc || 1;
+    var w = p.w * L.k * sc, h = p.h * L.k * sc, cx = L.x + (p.x + p.w / 2) * L.k + dx, cy = L.y + (p.y + p.h / 2) * L.k + dy;
+    c.save(); c.globalAlpha = clamp(alpha, 0, 1);
+    if (blur > 0.3 && canBlur) c.filter = 'blur(' + blur.toFixed(1) + 'px)';
+    c.drawImage(im, cx - w / 2, cy - h / 2, w, h); c.restore();
+  }
+  function paintTsunami(c, t) {                              // the rolling wave: deep body, lighter crest, curling lip, foam
+    var W = innerWidth, H = innerHeight, s = scale(), u = ease(seg(t, 0, 2.6)), fade = 1 - seg(t, 2.6, 4.2);
+    if (fade <= 0) return;
+    var front = -0.25 * W + u * W * 1.35, amp = H * 0.25 * (0.55 + 0.45 * Math.sin(Math.min(1, t / 2.6) * Math.PI * 0.5)), base = H + 4, tt = t * 2;
+    function top(x) {                                        // crest height: rises towards the front, swells behind it
+      var d = (front - x) / (W * 0.55); if (d < 0) return base;
+      var rise = d < 0.12 ? Math.sin(d / 0.12 * Math.PI / 2) : 1 - 0.35 * Math.min(1, (d - 0.12) / 0.9);
+      return base - amp * rise - Math.sin(x * 0.012 + tt) * 6 * s - Math.sin(x * 0.031 - tt * 1.7) * 3 * s;
+    }
+    c.save(); c.globalAlpha = 0.88 * fade;
+    var g = c.createLinearGradient(0, H - amp * 1.1, 0, H);
+    g.addColorStop(0, 'rgba(120,225,240,0.95)'); g.addColorStop(0.25, 'rgba(24,170,210,0.92)'); g.addColorStop(0.7, 'rgba(6,70,110,0.95)'); g.addColorStop(1, 'rgba(2,28,54,1)');
+    c.fillStyle = g; c.beginPath(); c.moveTo(-10, base);
+    for (var x = -10; x <= Math.min(W + 10, front); x += 8) c.lineTo(x, top(x));
+    // the lip curls forward and down at the front
+    if (front > -10 && front < W + 200) {
+      var cy = base - amp, lr = amp * 0.32;
+      c.quadraticCurveTo(front + lr * 1.1, cy - lr * 0.2, front + lr * 1.15, cy + lr * 0.7);
+      c.quadraticCurveTo(front + lr * 0.5, cy + lr * 0.5, front + lr * 0.25, cy + lr * 1.1);
+      c.lineTo(front + lr * 0.4, base);
+    }
+    c.closePath(); c.fill();
+    // light streaks inside the water
+    c.globalAlpha = 0.25 * fade; c.strokeStyle = 'rgba(200,250,255,0.8)'; c.lineWidth = 1.5 * s;
+    for (var j = 0; j < 5; j++) { c.beginPath(); for (var x2 = -10; x2 < Math.min(W, front); x2 += 14) { var y2 = top(x2) + (18 + j * 22) * s + Math.sin(x2 * 0.02 + tt * (1 + j * 0.3)) * 5 * s; if (x2 === -10) c.moveTo(x2, y2); else c.lineTo(x2, y2); } c.stroke(); }
+    // foam on the crest and spray at the lip
+    c.globalAlpha = 0.85 * fade; c.fillStyle = 'rgba(240,252,255,0.9)';
+    TS.foam.forEach(function (f) {
+      var fx = front - f.u * W * 0.5; if (fx < -10 || fx > W + 10) return;
+      var fy = top(fx) + Math.sin(f.ph + tt * f.sp) * 3 * s;
+      c.beginPath(); c.arc(fx, fy, f.r * s * (f.u < 0.1 ? 1.6 : 1), 0, 6.3); c.fill();
+    });
+    for (var k2 = 0; k2 < 18; k2++) {
+      var a = (k2 * 1.7 + tt * 3) % 6.3, rr = (k2 * 13 + t * 90) % 60;
+      c.globalAlpha = 0.5 * fade * (1 - rr / 60); c.beginPath(); c.arc(front + Math.cos(a) * rr * s + amp * 0.25, base - amp - Math.abs(Math.sin(a)) * rr * s, 2.2 * s, 0, 6.3); c.fill();
+    }
+    c.restore();
+  }
+  function paintLogo(c, now) {
+    if (!TS) return;
+    var t = tsT(now), L = TS.L, s = scale();
+    c.save(); c.setTransform(DPR, 0, 0, DPR, 0, 0);
+    paintTsunami(c, t);
+    var sink = ease(seg(t, 11.8, 14.2)), sy = sink * L.h * 0.55, sa = 1 - sink, sb = sink * 8;
+    // the blue wave of the logo comes out of the tsunami and settles
+    var wu = ease(seg(t, 2.4, 4.2));
+    piece(c, 'wave', L, (1 - wu) * -40 * s, (1 - wu) * 30 * s + sy, wu * sa, (1 - wu) * 6 + sb, 1.12 - 0.12 * wu);
+    // the letters form out of the swirls
+    var lu = seg(t, 3.6, 5.8);
+    piece(c, 'letters', L, 0, (1 - ease(lu)) * 12 * s + sy, ease(lu) * sa, (1 - lu) * 10 + sb, 1);
+    // the boat, now part of the logo
+    piece(c, 'boat', L, 0, sy + Math.sin(t * 1.6) * 2 * s * (1 - sink), seg(t, 4.8, 5.6) * sa, sb, 1);
+    // the unicycle drops from the sky and bounces once
+    var fu = seg(t, 5.4, 6.4), drop = 0;
+    if (t < 6.4) drop = -(1 - fu * fu) * (L.y + L.h);        // falling: accelerates like gravity
+    else if (t < 6.9) drop = -Math.sin(seg(t, 6.4, 6.9) * Math.PI) * 14 * s;   // one small bounce
+    piece(c, 'uni', L, 0, drop + sy, (t > 5.4 ? 1 : 0) * sa, sb, 1);
+    // the saxophone rises out of the deep, behind the fog
+    var xu = ease(seg(t, 6.2, 8.8));
+    piece(c, 'sax', L, 0, (1 - xu) * L.h * 0.45 + sy, xu * sa, (1 - xu) * 9 + sb, 1);
+    c.restore();
+  }
+
   // ---------- input: every pointer is the dragon's, the boat's, or draws a swirl ----------
   var ptrs = {};
   on('pointerdown', function (e) {
@@ -1278,7 +1414,7 @@
     else if (D.mode === 'rope' && FR && Math.abs(x - FR.hx) < 160 * s0 && Math.abs(y - FR.hy - 60 * s0) < 150 * s0) { role = 'nudge'; ROPE.om += (x < FR.hx ? -1 : 1) * 1.3; }
     else if (onKid(x, y)) { role = 'kid'; grabKid(onKid(x, y), e.pointerId); }
     else if (!busy && D.ptr == null && onDragon(x, y)) { role = 'dragon'; wakeDragon(e.pointerId, x, y, now); }
-    else if (B.ptr == null && onBoat(x, y)) { role = 'boat'; B.ptr = e.pointerId; B.bounces = 0; B.thrown = false; B.gx = B.x - x; B.gy = B.y - y; B.lastTouch = now; }
+    else if (B.ptr == null && !B.locked && onBoat(x, y)) { role = 'boat'; B.ptr = e.pointerId; B.bounces = 0; B.thrown = false; B.gx = B.x - x; B.gy = B.y - y; B.lastTouch = now; }
     else if (!CHOREO && onFish(x, y)) { role = 'fish'; onFish(x, y).ptr = e.pointerId; }
     else if (onFriend(x, y) && FD.ptr == null) { role = 'friend'; touchFriend(e.pointerId); }
     else if (SKY.ptrs.length === 1 && ptrs[SKY.ptrs[0]] && Math.hypot(x - SKY.x, y - SKY.y) < SKY.r * 1.8) {   // second finger: pinch
@@ -1390,6 +1526,7 @@
       updateKids(dt, tn);
       updateFriend(dt, tn);
     }
+    updateLogo(now);
     dt = raw;
     flush(); step(Math.min(raw, 1 / 20)); render(now);
     c2.setTransform(1, 0, 0, 1, 0, 0); c2.clearRect(0, 0, fig.width, fig.height);
@@ -1413,6 +1550,7 @@
       else if (!inBoat && !sailing && dragon.F) { dragon.paint(c2); if (D.mode === 'toboat' || D.mode === 'maskin') paintMaskOnHead(c2); }
     });
     safe(function () { paintMask(c2); });
+    safe(function () { paintLogo(c2, now); });
     safe(function () { paintFog(c2, dt); });
   }
   init();

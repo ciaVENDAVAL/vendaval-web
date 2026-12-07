@@ -454,7 +454,7 @@
    "Appuie longuement sur un espace vide de la page (pas un lien, un bouton ou une image). Ça marche avec la souris et avec le doigt.",
    "Garde le doigt appuyé : le filet se met à jongler, puis un dragon de feu éclot et s'enroule autour de ton doigt.",
    "Glisse vite et il s'envole. Ou garde le doigt appuyé : le monde du dragon s'ouvre. D'abord arrivent les poissons, puis la lune et enfin la barque.",
-   "Le monde reste tant que tu joues. Ferme-le avec le X en haut à droite."
+   "Le monde reste tant que tu joues. Ferme-le avec le X en bas à droite."
   ],
   "dragon_note": "Rien ne se passe ? Désactive « Arrêter les animations » dans le menu d'accessibilité. Fonctionne dans les navigateurs avec WebGL (presque tous).",
   "dragon_video": "Courte démo : un dragon de feu rouge éclot sur la page et nage dans l'eau profonde en laissant des traînées de feu.",
@@ -493,6 +493,10 @@
    {
     "a": "Les tourbillons",
     "b": "Glisse le doigt sur l'eau : chaque nouveau toucher peint des tourbillons d'une autre couleur et pousse un peu tout ce qu'il rencontre."
+   },
+   {
+    "a": "Tsunami",
+    "b": "De temps en temps, une vague géante déferle, se transforme en logo VENDAVAL, puis replonge dans les profondeurs."
    }
   ],
   "steps_title": "Comment y entrer"

@@ -454,7 +454,7 @@
    "Tieni premuto uno spazio vuoto della pagina (non un link, un pulsante o un'immagine). Funziona con il mouse e con il dito.",
    "Continua a premere: la rete inizia a fare giocoleria, poi nasce un drago di fuoco che si avvolge intorno al tuo dito.",
    "Scorri veloce e volerà via. Oppure continua a premere: si apre il mondo del drago. Prima arrivano i pesci, poi la luna e infine la barca.",
-   "Il mondo resta finché giochi. Chiudilo con la X in alto a destra."
+   "Il mondo resta finché giochi. Chiudilo con la X in basso a destra."
   ],
   "dragon_note": "Non succede niente? Disattiva «Ferma le animazioni» nel menu di accessibilità. Funziona nei browser con WebGL (quasi tutti).",
   "dragon_video": "Breve demo: un drago di fuoco rosso nasce sulla pagina e nuota nell'acqua profonda lasciando scie di fuoco.",
@@ -493,6 +493,10 @@
    {
     "a": "I vortici",
     "b": "Fai scorrere il dito sull'acqua: ogni nuovo tocco dipinge vortici di un altro colore e dà una piccola spinta a tutto ciò che incontra."
+   },
+   {
+    "a": "Tsunami",
+    "b": "Ogni tanto arriva un'onda gigante che si trasforma nel logo di VENDAVAL e poi sprofonda negli abissi."
    }
   ],
   "steps_title": "Come entrare"

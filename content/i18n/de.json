@@ -454,7 +454,7 @@
    "Eine leere Stelle der Seite gedrückt halten (keinen Link, keine Schaltfläche, kein Bild). Das klappt mit der Maus und mit dem Finger.",
    "Weiter gedrückt halten: Das Netz fängt an zu jonglieren, dann schlüpft ein Feuerdrache und ringelt sich um den Finger.",
    "Schnell wischen, und er fliegt davon. Oder weiter gedrückt halten: Die Welt des Drachen öffnet sich. Zuerst kommen die Fische, dann der Mond und zum Schluss das Boot.",
-   "Die Welt bleibt, solange gespielt wird. Mit dem X oben rechts geht es zurück zur Seite."
+   "Die Welt bleibt, solange gespielt wird. Mit dem X unten rechts geht es zurück zur Seite."
   ],
   "dragon_note": "Es passiert nichts? Schaltet „Animationen stoppen“ im Barrierefreiheitsmenü aus. Funktioniert in Browsern mit WebGL (fast alle).",
   "dragon_video": "Kurze Demo: Ein roter Feuerdrache schlüpft auf der Seite und schwimmt durch tiefes Wasser, mit Spuren aus Feuer.",
@@ -493,6 +493,10 @@
    {
     "a": "Die Wirbel",
     "b": "Mit dem Finger über das Wasser wischen: Jede neue Berührung malt Wirbel in einer anderen Farbe und schubst alles, was sie trifft, ein wenig an."
+   },
+   {
+    "a": "Tsunami",
+    "b": "Ab und zu rollt eine Riesenwelle heran, verwandelt sich in das VENDAVAL-Logo und versinkt dann wieder in der Tiefe."
    }
   ],
   "steps_title": "So geht es hinein"

@@ -343,7 +343,10 @@
     put(e2.x, e2.y, 3 * s, fire(rnd(10, 40), k * 0.08 * f), 0, 0);
     // fire breath now and then
     this.nextBreath -= dt;
-    if (this.nextBreath <= 0) { this.breath = 0.6; this.nextBreath = rnd(1.6, 3.2); }
+    if (this.nextBreath <= 0) {                             // irregular: short puffs, long blasts, quick doubles, long pauses
+      var r = Math.random(); this.breath = rnd(0.25, 1.05);
+      this.nextBreath = r < 0.2 ? rnd(0.25, 0.6) : r < 0.85 ? rnd(1.4, 4.2) : rnd(4.5, 8.5);
+    }
     this.jaw += ((this.breath > 0 ? 0.5 : 0.08 + 0.05 * Math.sin(t * 3)) - this.jaw) * Math.min(1, dt * 12);
     if (this.breath > 0) {
       this.breath -= dt;
