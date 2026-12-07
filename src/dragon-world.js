@@ -8,6 +8,7 @@
     '.dw-layer.dw-fig{z-index:10000;pointer-events:none}.dw-layer.fading{transition:opacity 1.2s ease}' +
     '.dw-fig.nogl{background:radial-gradient(ellipse at 50% 0,#0a5a78,#00203a 60%,#000b18)}html.fluid-game .squid,html.fluid-game .toys{display:none!important}' +
     '.dw-close{position:fixed;bottom:calc(14px + env(safe-area-inset-bottom,0px));right:calc(14px + env(safe-area-inset-right,0px));opacity:.5;z-index:10001;width:40px;height:40px;border-radius:50%;border:2px solid #fff;background:rgba(8,47,64,.85);color:#fff;display:grid;place-items:center;cursor:pointer;padding:0;transition:opacity .3s}' +
+    '.dw-fs{bottom:auto;right:auto;top:calc(14px + env(safe-area-inset-top,0px));left:calc(14px + env(safe-area-inset-left,0px))}' +
     '.dw-close:hover,.dw-close:focus-visible{background:#b33d1c;opacity:1}.dw-close:focus-visible{outline:3px solid #f4b740;outline-offset:3px}';
   document.head.appendChild(css);
   function world(OPTS) {
@@ -2100,7 +2101,22 @@
     xb.type = 'button'; xb.className = 'dw-close'; xb.setAttribute('aria-label', XL[xlang] || XL.en); xb.title = XL[xlang] || XL.en;
     xb.innerHTML = '<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19" stroke="currentColor" stroke-width="3" stroke-linecap="round" fill="none"/></svg>';
     document.body.appendChild(xb);
-    var closeWorld = function () { if (CLOSING) return; CLOSING = true; fadeOut(); xb.style.opacity = '0'; setTimeout(function () { if (xb.parentNode) xb.parentNode.removeChild(xb); }, 400); };
+    // full screen button (top left), where the browser allows it (not on iPhone)
+    var de = document.documentElement, fsOn = de.requestFullscreen || de.webkitRequestFullscreen, fb = null;
+    var FL = { ca: ['Pantalla completa', 'Surt de la pantalla completa'], es: ['Pantalla completa', 'Salir de pantalla completa'], en: ['Full screen', 'Exit full screen'], de: ['Vollbild', 'Vollbild beenden'], fr: ['Plein écran', 'Quitter le plein écran'], it: ['Schermo intero', 'Esci da schermo intero'], ja: ['全画面表示', '全画面表示を終了'] }[xlang] || ['Full screen', 'Exit full screen'];
+    var fsEl = function () { return document.fullscreenElement || document.webkitFullscreenElement; };
+    var fsExit = function () { var f = document.exitFullscreen || document.webkitExitFullscreen; if (fsEl() && f) try { f.call(document); } catch (er) {} };
+    if (fsOn) {
+      fb = document.createElement('button'); fb.type = 'button'; fb.className = 'dw-close dw-fs';
+      var fsIcon = function () {
+        var o = !!fsEl(); fb.setAttribute('aria-label', FL[o ? 1 : 0]); fb.title = FL[o ? 1 : 0];
+        fb.innerHTML = '<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="' + (o ? 'M9 4v5H4M15 4v5h5M9 20v-5H4M15 20v-5h5' : 'M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5') + '" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>';
+      };
+      fsIcon(); document.body.appendChild(fb);
+      fb.addEventListener('click', function (e) { e.preventDefault(); e.stopPropagation(); if (fsEl()) fsExit(); else try { var r = fsOn.call(de); if (r && r.catch) r.catch(function () {}); } catch (er) {} });
+      document.addEventListener('fullscreenchange', fsIcon); document.addEventListener('webkitfullscreenchange', fsIcon);
+    }
+    var closeWorld = function () { if (CLOSING) return; CLOSING = true; fsExit(); fadeOut(); [xb, fb].forEach(function (b) { if (!b) return; b.style.opacity = '0'; setTimeout(function () { if (b.parentNode) b.parentNode.removeChild(b); }, 400); }); };
     xb.addEventListener('click', function (e) { e.preventDefault(); e.stopPropagation(); closeWorld(); });
     on('keydown', function (e) { if (e.key === 'Escape') closeWorld(); });
   } else {
@@ -2112,7 +2128,7 @@
 
   function stop() {                                          // the web world ends: everything is removed
     if (ENDED) return; ENDED = true;
-    var xe = document.querySelector('.dw-close'); if (xe && xe.parentNode) xe.parentNode.removeChild(xe);
+    document.querySelectorAll('.dw-close').forEach(function (xe) { xe.parentNode.removeChild(xe); });
     cancelAnimationFrame(raf);
     LISTEN.forEach(function (l) { window.removeEventListener(l[0], l[1], l[2]); });
     try { var lc = gl && gl.getExtension('WEBGL_lose_context'); if (lc) lc.loseContext(); } catch (e) {}
