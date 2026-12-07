@@ -94,7 +94,7 @@ web = """/* VENDAVAL · the world of the fire dragon (long press on the page, ke
   css.textContent = '.dw-layer{position:fixed;inset:0;width:100%;height:100%;z-index:9999;display:block;touch-action:none;opacity:0;transition:opacity .35s ease}' +
     '.dw-layer.dw-fig{z-index:10000;pointer-events:none}.dw-layer.fading{transition:opacity 1.2s ease}' +
     '.dw-fig.nogl{background:radial-gradient(ellipse at 50% 0,#0a5a78,#00203a 60%,#000b18)}html.fluid-game .squid,html.fluid-game .toys{display:none!important}' +
-    '.dw-close{position:fixed;bottom:calc(14px + env(safe-area-inset-bottom,0px));right:calc(14px + env(safe-area-inset-right,0px));opacity:.5;z-index:10001;width:52px;height:52px;border-radius:50%;border:2px solid #fff;background:rgba(8,47,64,.85);color:#fff;display:grid;place-items:center;cursor:pointer;padding:0;transition:opacity .3s}' +
+    '.dw-close{position:fixed;bottom:calc(14px + env(safe-area-inset-bottom,0px));right:calc(14px + env(safe-area-inset-right,0px));opacity:.5;z-index:10001;width:40px;height:40px;border-radius:50%;border:2px solid #fff;background:rgba(8,47,64,.85);color:#fff;display:grid;place-items:center;cursor:pointer;padding:0;transition:opacity .3s}' +
     '.dw-close:hover,.dw-close:focus-visible{background:#b33d1c;opacity:1}.dw-close:focus-visible{outline:3px solid #f4b740;outline-offset:3px}';
   document.head.appendChild(css);
   function world(OPTS) {

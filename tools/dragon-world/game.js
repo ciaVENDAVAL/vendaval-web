@@ -1289,8 +1289,9 @@
   // timeline (s): boat to the corner, wave in, V + sax, letters, unicycle, hold, sink
   var TT = { corner: 2.0, wave: 4.4, v: 6.0, letters: 8.5, uni: 9.5, bounce: 10.0, hold: 13.0, sunk: 15.4 };
   function logoBox() {                                       // where the finished logo sits: centred, at the bottom
-    var Lw = Math.min(innerWidth * 0.86, innerHeight * 0.62 / (LOGO.H / LOGO.W), 760), k = Lw / LOGO.W, Lh = LOGO.H * k;
-    return { k: k, x: (innerWidth - Lw) / 2, y: innerHeight - Lh - 10 * scale(), w: Lw, h: Lh };
+    var room = innerWidth - 12 - 72;                         // everything stays left of the X (bottom right)
+    var Lw = Math.min(room, innerHeight * 0.62 / (LOGO.H / LOGO.W), 760), k = Lw / LOGO.W, Lh = LOGO.H * k;
+    return { k: k, x: 12 + (room - Lw) / 2, y: innerHeight - Lh - 10 * scale(), w: Lw, h: Lh };
   }
   function startTsunami(now) {
     if (TS || busyDragon()) return;
@@ -1626,7 +1627,7 @@
     var XL = { ca: 'Tanca el joc', es: 'Cerrar el juego', en: 'Close the game', de: 'Spiel schließen', fr: 'Fermer le jeu', it: 'Chiudi il gioco', ja: 'ゲームを閉じる' };
     var xlang = (document.documentElement.lang || 'en').slice(0, 2), xb = document.createElement('button');
     xb.type = 'button'; xb.className = 'dw-close'; xb.setAttribute('aria-label', XL[xlang] || XL.en); xb.title = XL[xlang] || XL.en;
-    xb.innerHTML = '<svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19" stroke="currentColor" stroke-width="3" stroke-linecap="round" fill="none"/></svg>';
+    xb.innerHTML = '<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19" stroke="currentColor" stroke-width="3" stroke-linecap="round" fill="none"/></svg>';
     document.body.appendChild(xb);
     var closeWorld = function () { if (CLOSING) return; CLOSING = true; fadeOut(); xb.style.opacity = '0'; setTimeout(function () { if (xb.parentNode) xb.parentNode.removeChild(xb); }, 400); };
     xb.addEventListener('click', function (e) { e.preventDefault(); e.stopPropagation(); closeWorld(); });
