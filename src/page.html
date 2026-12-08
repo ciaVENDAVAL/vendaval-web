@@ -88,7 +88,7 @@
   <p class="hv-bar wrap">
     <button type="button" class="hv-btn" data-act="sound" aria-pressed="false" data-on="{{ t.video.sound_on }}" data-off="{{ t.video.sound_off }}">{{ t.video.sound_on }}</button>
     <button type="button" class="hv-btn" data-act="pause" aria-pressed="false" data-on="{{ t.video.pause }}" data-off="{{ t.video.resume }}">{{ t.video.pause }}</button>
-    <span class="hv-cap">{{ t.video['items'][video.key] }} · <a href="https://youtube.com/@VENDAVAL.youtube" rel="noopener" target="_blank">{{ t.video.channel }}</a></span>
+    <span class="hv-cap"><a href="https://youtu.be/{{ video.id }}" rel="noopener" target="_blank">{{ t.video['items'][video.key] }}</a> · <a href="https://youtube.com/@VENDAVAL.youtube" rel="noopener" target="_blank">{{ t.video.channel }}</a></span>
   </p>
   <script>(function(){
     /* plays muted on load; "Sound on" unmutes; "Pause" stops it. No autoplay with "Stop animations" or reduced motion: then the first press starts it. */

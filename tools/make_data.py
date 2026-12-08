@@ -33,7 +33,7 @@ data = {
                  {'show': 'freakfrac', 'image': 'freak-frac-9', 'pos': '50% 40%'}, {'show': 'friend', 'image': 'amigui-5', 'pos': '50% 40%'}],
  'about_image': 'vendaval-firavapor001',
  'shows': shows,
- 'video': {'id': 'HpkRH-YxNXE', 'poster': 'vendaval-unterwegs002', 'key': 'brass_trailer'},
+ 'video': {'id': 'KoZJ08tk-xs', 'poster': 'vendaval-unterwegs002', 'key': 'promo'},
  'downloads': {
    'brass_dossier': {'show': 'brass', 'kind': 'dossier', 'short': 'brass', 'files': files('VENDAVAL-Brass_{L}_dossier_2026-10.pdf', ['ca','es','en','de','fr','it','pt','ja'])},
    'brass_rider': {'show': 'brass', 'kind': 'rider', 'short': 'brass', 'files': files('VENDAVAL-Brass_{L}_rider_2026-10.pdf', ['ca','es','en','de','fr','it','pt','ja'])},

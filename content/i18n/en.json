@@ -220,6 +220,7 @@
   "consent": "Pressing play loads the video from YouTube, which may set cookies.",
   "watch_on": "Watch on",
   "items": {
+   "promo": "VENDAVAL promo video",
    "brass_trailer": "VENDAVAL Brass trailer"
   },
   "channel": "More videos on our YouTube channel",

@@ -603,6 +603,11 @@ collections:
         widget: object
         collapsed: true
         fields:
+        - name: promo
+          label: Promo
+          widget: string
+          required: false
+          i18n: true
         - name: brass_trailer
           label: Brass trailer
           widget: string
