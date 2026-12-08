@@ -210,6 +210,7 @@ def build_links():
     # language-free page links: /brass/ -> /<visitor's language>/brass/ ; /music/ -> /<lang>/workshops/#ws-music
     pages = {s['slug']: s['slug'] + '/' for s in data['shows']}
     pages['workshops'] = 'workshops/'
+    for alias in ('tallers', 'talleres'): pages[alias] = 'workshops/'  # same as /workshops/ (visitor's language)
     for g in data['workshop_groups']: pages[g['id']] = f"workshops/#ws-{g['id']}"
     codes = json.dumps(langs); dl = 'en'
     for name, target in pages.items():

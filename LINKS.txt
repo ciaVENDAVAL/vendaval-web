@@ -100,6 +100,8 @@ https://vendaval.cat/imaginary-friend  (opens /<lang>/imaginary-friend/ in the r
 https://vendaval.cat/el-joc-etern  (opens /<lang>/el-joc-etern/ in the reader's language; pt/gl/eu → es, oc → ca, else en)
 https://vendaval.cat/freak-frac  (opens /<lang>/freak-frac/ in the reader's language; pt/gl/eu → es, oc → ca, else en)
 https://vendaval.cat/workshops  (opens /<lang>/workshops/ in the reader's language; pt/gl/eu → es, oc → ca, else en)
+https://vendaval.cat/tallers  (opens /<lang>/workshops/ in the reader's language; pt/gl/eu → es, oc → ca, else en)
+https://vendaval.cat/talleres  (opens /<lang>/workshops/ in the reader's language; pt/gl/eu → es, oc → ca, else en)
 https://vendaval.cat/stilts  (opens /<lang>/workshops/#ws-stilts in the reader's language; pt/gl/eu → es, oc → ca, else en)
 https://vendaval.cat/circus  (opens /<lang>/workshops/#ws-circus in the reader's language; pt/gl/eu → es, oc → ca, else en)
 https://vendaval.cat/music  (opens /<lang>/workshops/#ws-music in the reader's language; pt/gl/eu → es, oc → ca, else en)
