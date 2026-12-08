@@ -236,7 +236,21 @@
     "title": "Trampoli",
     "items": [
      "Trampoli"
-    ]
+    ],
+    "text": [
+     "I trampoli trasformano ogni persona in un piccolo palcoscenico in movimento. Insieme, il gruppo diventa una compagnia che può raggiungere ogni angolo dello spazio: quasi tutto quello che si fa a terra si può fare sui trampoli – ballare, cantare, suonare uno strumento, fare i matti. Due formati:"
+    ],
+    "points": [
+     {
+      "label": "Laboratorio per bambine e bambini",
+      "text": "(dagli 8 anni, fino a 10): imparano a camminare e ballare sui trampoli con la fisarmonica dal vivo e concludono con una parata in costume."
+     },
+     {
+      "label": "Laboratorio per giovani e adulti",
+      "text": "(fino a 20 persone): lavoriamo sul movimento di gruppo, trucchi e personaggi, e chiudiamo con una breve presentazione per il pubblico."
+     }
+    ],
+    "after": "2 ore ciascuno."
    },
    "circus": {
     "title": "Circo",
@@ -244,6 +258,23 @@
      "Clown",
      "Bolle di sapone",
      "Giocoleria ed equilibri"
+    ],
+    "text": [
+     "Jordi Torrens e Albert Pérez sono clown in scena dal 1996 e hanno molta esperienza nella conduzione di laboratori."
+    ],
+    "points": [
+     {
+      "label": "Giocoleria ed equilibri:",
+      "text": "clave, diabolo, devil stick, piatti cinesi e palline; sfera d'equilibrio, monociclo, rola bola, trampoli e filo. Si prova tutto e si resta con ciò che appassiona di più."
+     },
+     {
+      "label": "Bolle di sapone:",
+      "text": "bolle più grandi della tua testa. Prepariamo la miscela giusta e usiamo diversi strumenti per far ballare e volare le bolle. All'aperto, nella bella stagione."
+     },
+     {
+      "label": "Clown:",
+      "text": "ogni persona riceve un naso rosso da portare a casa. Con giochi di gruppo e di spontaneità impariamo a guardare attraverso il naso, una piccola maschera, e troviamo il nostro clown. Portiamo questo personaggio nel corpo e perdiamo la paura di esibirci in pubblico."
+     }
     ]
    },
    "music": {
@@ -252,6 +283,9 @@
      "Direzione con segni delle mani",
      "Respirazione circolare",
      "Strumenti riciclati"
+    ],
+    "text": [
+     "Alián Rodrigues, musicista di VENDAVAL, costruisce e restaura strumenti a fiato, dal didgeridoo al flauto, molti con materiali riciclati. Nel suo laboratorio si suonano questi strumenti, si impara la respirazione circolare e si sperimentano suono e ritmo attraverso giochi musicali. Con i segni delle mani di VENDAVAL, il gruppo impara anche a dirigere una banda dal vivo, e chiunque può prendere la bacchetta."
     ]
    }
   },

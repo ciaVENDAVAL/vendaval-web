@@ -236,7 +236,21 @@
     "title": "Échasses",
     "items": [
      "Échasses"
-    ]
+    ],
+    "text": [
+     "Les échasses font de chaque personne une petite scène en mouvement. Ensemble, le groupe devient une troupe capable de rejoindre n'importe quel coin du lieu : presque tout ce qu'on fait au sol, on peut le faire sur échasses – danser, chanter, jouer d'un instrument, faire le pitre. Deux formats :"
+    ],
+    "points": [
+     {
+      "label": "Atelier enfants",
+      "text": "(dès 8 ans, jusqu'à 10) : les enfants apprennent à marcher et à danser sur de l'accordéon joué en direct, et terminent par une parade costumée."
+     },
+     {
+      "label": "Atelier jeunes et adultes",
+      "text": "(jusqu'à 20 personnes) : nous travaillons le mouvement de groupe, des figures et des personnages, et terminons par une courte présentation devant le public."
+     }
+    ],
+    "after": "2 heures chacun."
    },
    "circus": {
     "title": "Cirque",
@@ -244,6 +258,23 @@
      "Clown",
      "Bulles de savon",
      "Jonglerie et équilibres"
+    ],
+    "text": [
+     "Jordi Torrens et Albert Pérez sont clowns sur scène depuis 1996 et ont une grande expérience des ateliers."
+    ],
+    "points": [
+     {
+      "label": "Jonglerie et équilibres :",
+      "text": "massues, diabolo, bâton du diable, assiettes chinoises et balles ; boule d'équilibre, monocycle, rola-bola, échasses et fil. On essaie tout et on garde ce qui attire le plus."
+     },
+     {
+      "label": "Bulles de savon :",
+      "text": "des bulles plus grandes que votre tête. Nous préparons le bon mélange et utilisons différents outils pour faire danser et voler les bulles. En extérieur, à la belle saison."
+     },
+     {
+      "label": "Clown :",
+      "text": "chaque personne reçoit un nez rouge à emporter. À travers des jeux de cohésion et de spontanéité, nous apprenons à regarder à travers le nez, ce tout petit masque, et à trouver notre propre clown. Nous incarnons ce personnage dans le corps et perdons la peur de jouer en public."
+     }
     ]
    },
    "music": {
@@ -252,6 +283,9 @@
      "Direction par signes de la main",
      "Respiration circulaire",
      "Instruments recyclés"
+    ],
+    "text": [
+     "Alián Rodrigues, musicien de VENDAVAL, fabrique et restaure des instruments à vent, du didgeridoo à la flûte, souvent en matériaux recyclés. Dans son atelier, le groupe joue de ces instruments, apprend la respiration circulaire et explore le son et le rythme à travers des jeux musicaux. Avec les signes de la main de VENDAVAL, le groupe apprend aussi à diriger une fanfare en direct, et n'importe qui peut prendre la baguette."
     ]
    }
   },

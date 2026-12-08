@@ -236,7 +236,21 @@
     "title": "Xanques",
     "items": [
      "Xanques"
-    ]
+    ],
+    "text": [
+     "Les xanques converteixen cada persona en un petit escenari en moviment. En grup, ens convertim en una companyia ambulant que pot arribar a qualsevol racó de l'espai: gairebé tot el que fas a terra ho pots fer amb xanques – ballar, cantar, tocar un instrument, fer el ximple. Dos formats:"
+    ],
+    "points": [
+     {
+      "label": "Taller infantil",
+      "text": "(a partir de 8 anys, fins a 10): els infants aprenen a caminar i ballar amb acordió en directe i acaben amb una cercavila de disfresses."
+     },
+     {
+      "label": "Taller per a joves i adults",
+      "text": "(fins a 20 persones): treballem el moviment de grup, trucs i personatges, i acabem amb una petita mostra per al públic."
+     }
+    ],
+    "after": "2 hores cadascun."
    },
    "circus": {
     "title": "Circ",
@@ -244,6 +258,23 @@
      "Pallasso",
      "Bombolles de sabó",
      "Malabars i equilibris"
+    ],
+    "text": [
+     "Jordi Torrens i Albert Pérez fan de pallassos als escenaris des del 1996 i tenen molta experiència dirigint tallers."
+    ],
+    "points": [
+     {
+      "label": "Malabars i equilibris:",
+      "text": "maces, diàbolo, pals i plats xinesos, boleies i boles; bola d'equilibri, monocicle, rulo, xanques i cable. Es prova tot i cadascú es queda amb el que més l'enganxa."
+     },
+     {
+      "label": "Bombolles de sabó:",
+      "text": "bombolles més grans que el teu cap. Preparem la mescla idònia i fem servir diferents aparells perquè les bombolles ballin i volin. A l'aire lliure, en temporada de calor."
+     },
+     {
+      "label": "Pallasso:",
+      "text": "cada persona rep un nas vermell per endur-se'l a casa. Amb jocs de cohesió de grup i espontaneïtat, aprenem a mirar a través del nas com una petita màscara i trobem el nostre pallasso. Posem aquest personatge al cos i perdem la por d'actuar en públic."
+     }
     ]
    },
    "music": {
@@ -252,6 +283,9 @@
      "Direcció amb senyals de mà",
      "Respiració circular",
      "Instruments reciclats"
+    ],
+    "text": [
+     "Alián Rodrigues, músic de VENDAVAL, construeix i restaura instruments de vent, des de didgeridoos fins a flautes, molts amb materials reciclats. Al seu taller, qui hi participa toca aquests instruments, aprèn respiració circular i experimenta amb el so i el ritme a través de jocs musicals. Amb els senyals de mà de VENDAVAL, el grup també aprèn a dirigir una banda en directe, i qualsevol persona pot agafar la batuta."
     ]
    }
   },

@@ -670,6 +670,34 @@ collections:
             widget: list
             required: false
             i18n: true
+          - name: text
+            label: Text
+            widget: list
+            required: false
+            i18n: true
+          - name: points
+            label: Points
+            widget: list
+            collapsed: true
+            fields:
+            - name: label
+              label: Label
+              widget: string
+              required: false
+              i18n: true
+            - name: text
+              label: Text
+              widget: text
+              required: false
+              i18n: true
+            summary: '{{fields.label}}'
+            required: false
+            i18n: true
+          - name: after
+            label: After
+            widget: string
+            required: false
+            i18n: true
           i18n: true
         - name: circus
           label: Circus
@@ -686,6 +714,29 @@ collections:
             widget: list
             required: false
             i18n: true
+          - name: text
+            label: Text
+            widget: list
+            required: false
+            i18n: true
+          - name: points
+            label: Points
+            widget: list
+            collapsed: true
+            fields:
+            - name: label
+              label: Label
+              widget: string
+              required: false
+              i18n: true
+            - name: text
+              label: Text
+              widget: text
+              required: false
+              i18n: true
+            summary: '{{fields.label}}'
+            required: false
+            i18n: true
           i18n: true
         - name: music
           label: Music
@@ -699,6 +750,11 @@ collections:
             i18n: true
           - name: items
             label: Items
+            widget: list
+            required: false
+            i18n: true
+          - name: text
+            label: Text
             widget: list
             required: false
             i18n: true

@@ -260,3 +260,9 @@ html[lang=ja] .hero2 h1{font-size:clamp(2rem,5.6vw,4.6rem)}
 @media(min-width:1000px){.top.scrolled .brand img{width:76px}}
 @media (prefers-reduced-motion:reduce){.top,.brand img{transition:none}}
 html.a11y-motion .top,html.a11y-motion .brand img{transition:none}
+
+.ws-text{max-width:42rem;margin:.4em 0 1em}
+.ws-text p{margin:0 0 .6em}
+.ws-text ul,.ws-text ol{margin:0 0 .6em;padding-left:1.3em}
+.ws-text li{margin:0 0 .45em}
+.ws-block.ws-circus .ws-text ul{list-style:none;padding-left:0}

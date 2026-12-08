@@ -236,7 +236,21 @@
     "title": "Stilts",
     "items": [
      "Stilts"
-    ]
+    ],
+    "text": [
+     "Stilts turn each person into a small moving stage. Together, the group becomes a troupe that can wander to any corner of the venue: almost anything you can do on the ground, you can do on stilts – dance, sing, play an instrument, play the fool. Two formats:"
+    ],
+    "points": [
+     {
+      "label": "Kids' workshop",
+      "text": "(8+, up to 10): children learn to walk and dance to live accordion music and finish with a costume parade."
+     },
+     {
+      "label": "Youth and adult workshop",
+      "text": "(up to 20 people): we work on group movement, tricks and characters, and end with a short show for the public."
+     }
+    ],
+    "after": "2 hours each."
    },
    "circus": {
     "title": "Circus",
@@ -244,6 +258,23 @@
      "Clown",
      "Soap bubbles",
      "Juggling and balance"
+    ],
+    "text": [
+     "Jordi Torrens and Albert Pérez have been clowns on stage since 1996 and have a lot of experience leading workshops."
+    ],
+    "points": [
+     {
+      "label": "Juggling and balance:",
+      "text": "clubs, diabolo, devil sticks, spinning plates and balls; balance ball, unicycle, rola bola, stilts and tightrope. Participants try everything and stay with what grabs them."
+     },
+     {
+      "label": "Soap bubbles:",
+      "text": "bubbles bigger than your head. We mix the right solution and use different tools to make the bubbles dance and fly. Outdoors, in the warmer months."
+     },
+     {
+      "label": "Clown:",
+      "text": "everyone gets a red nose to take home. Through games for group building and spontaneity, we learn to look through the nose as a tiny mask and find our own clown. We put that character in our bodies and lose the fear of performing in public."
+     }
     ]
    },
    "music": {
@@ -252,6 +283,9 @@
      "Conducting with hand signals",
      "Circular breathing",
      "Recycled instruments"
+    ],
+    "text": [
+     "Alián Rodrigues, a VENDAVAL musician, builds and restores wind instruments, from didgeridoos to flutes, many of them from recycled materials. In his workshop, participants play these instruments, learn circular breathing and experiment with sound and rhythm through musical games. With VENDAVAL's hand signals, the group also learns to conduct a band live, and anyone can take the lead."
     ]
    }
   },

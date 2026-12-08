@@ -236,7 +236,21 @@
     "title": "Zancos",
     "items": [
      "Zancos"
-    ]
+    ],
+    "text": [
+     "Los zancos convierten a cada persona en un pequeño escenario en movimiento. En grupo, nos convertimos en una compañía ambulante que puede llegar a cualquier rincón del espacio: casi todo lo que haces en el suelo lo puedes hacer en zancos – bailar, cantar, tocar un instrumento, hacer el tonto. Dos formatos:"
+    ],
+    "points": [
+     {
+      "label": "Taller infantil",
+      "text": "(desde 8 años, hasta 10): niñas y niños aprenden a caminar y bailar con acordeón en directo y terminan con un pasacalles de disfraces."
+     },
+     {
+      "label": "Taller para jóvenes y adultos",
+      "text": "(hasta 20 personas): trabajamos el movimiento en grupo, trucos y personajes, y terminamos con una pequeña muestra para el público."
+     }
+    ],
+    "after": "2 horas cada uno."
    },
    "circus": {
     "title": "Circo",
@@ -244,6 +258,23 @@
      "Clown",
      "Pompas de jabón",
      "Malabares y equilibrios"
+    ],
+    "text": [
+     "Jordi Torrens y Albert Pérez son payasos en escena desde 1996 y tienen mucha experiencia dirigiendo talleres."
+    ],
+    "points": [
+     {
+      "label": "Malabares y equilibrios:",
+      "text": "mazas, diábolo, palos y platos chinos, poi y pelotas; bola de equilibrio, monociclo, rola bola, zancos y cable. Se prueba todo y cada cual se queda con lo que más le engancha."
+     },
+     {
+      "label": "Pompas de jabón:",
+      "text": "pompas más grandes que tu cabeza. Preparamos la mezcla ideal y usamos diferentes herramientas para que las pompas bailen y vuelen. Al aire libre, en temporada de calor."
+     },
+     {
+      "label": "Clown:",
+      "text": "cada persona recibe una nariz roja para llevarse a casa. Con juegos de cohesión de grupo y espontaneidad, aprendemos a mirar a través de la nariz como una pequeña máscara y encontramos nuestro propio clown. Llevamos ese personaje al cuerpo y perdemos el miedo a actuar en público."
+     }
     ]
    },
    "music": {
@@ -252,6 +283,9 @@
      "Dirección con señas de mano",
      "Respiración circular",
      "Instrumentos reciclados"
+    ],
+    "text": [
+     "Alián Rodrigues, músico de VENDAVAL, construye y restaura instrumentos de viento, desde didgeridoos hasta flautas, muchos con materiales reciclados. En su taller, quienes participan tocan estos instrumentos, aprenden respiración circular y experimentan con el sonido y el ritmo a través de juegos musicales. Con las señas de mano de VENDAVAL, el grupo también aprende a dirigir una banda en directo, y cualquier persona puede tomar la batuta."
     ]
    }
   },

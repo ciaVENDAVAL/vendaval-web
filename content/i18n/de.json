@@ -236,7 +236,21 @@
     "title": "Stelzen",
     "items": [
      "Stelzen"
-    ]
+    ],
+    "text": [
+     "Stelzen machen aus jeder Person eine kleine, bewegliche Bühne. Gemeinsam wird die Gruppe zu einer Truppe, die jeden Winkel des Geländes erreicht: Fast alles, was man am Boden kann, geht auch auf Stelzen – tanzen, singen, ein Instrument spielen, herumalbern. Zwei Formate:"
+    ],
+    "points": [
+     {
+      "label": "Kinderworkshop",
+      "text": "(ab 8 Jahren, bis 10 Kinder): Die Kinder lernen, zu live gespieltem Akkordeon auf Stelzen zu gehen und zu tanzen. Zum Schluss gibt es eine Kostümparade."
+     },
+     {
+      "label": "Workshop für Jugendliche und Erwachsene",
+      "text": "(bis 20 Personen): Wir arbeiten an Bewegung in der Gruppe, Tricks und Figuren und zeigen am Ende eine kurze Präsentation für das Publikum."
+     }
+    ],
+    "after": "Je 2 Stunden."
    },
    "circus": {
     "title": "Zirkus",
@@ -244,6 +258,23 @@
      "Clown",
      "Seifenblasen",
      "Jonglage und Balance"
+    ],
+    "text": [
+     "Jordi Torrens und Albert Pérez stehen seit 1996 als Clowns auf der Bühne und haben viel Erfahrung in der Workshopleitung."
+    ],
+    "points": [
+     {
+      "label": "Jonglage und Balance:",
+      "text": "Keulen, Diabolo, Devilsticks, Teller und Bälle; Laufkugel, Einrad, Rola Bola, Stelzen und Drahtseil. Alle probieren alles aus und bleiben bei dem, was sie am meisten reizt."
+     },
+     {
+      "label": "Seifenblasen:",
+      "text": "Blasen, größer als der eigene Kopf. Wir mischen die richtige Lauge und lassen die Blasen mit verschiedenen Werkzeugen tanzen und fliegen. Draußen, in der warmen Jahreszeit."
+     },
+     {
+      "label": "Clown:",
+      "text": "Alle bekommen eine rote Nase zum Mitnehmen. Mit Spielen für Gruppengefühl und Spontaneität lernen wir, durch die Nase als winzige Maske zu schauen, und finden unseren eigenen Clown. Wir bringen diese Figur in den Körper und verlieren die Angst, vor Publikum aufzutreten."
+     }
     ]
    },
    "music": {
@@ -252,6 +283,9 @@
      "Dirigieren mit Handzeichen",
      "Zirkularatmung",
      "Recycling-Instrumente"
+    ],
+    "text": [
+     "Alián Rodrigues, Musiker bei VENDAVAL, baut und restauriert Blasinstrumente, vom Didgeridoo bis zur Flöte, viele davon aus Recyclingmaterial. In seinem Workshop spielen die Teilnehmenden diese Instrumente, lernen Zirkularatmung und experimentieren in musikalischen Spielen mit Klang und Rhythmus. Mit den Handzeichen von VENDAVAL lernt die Gruppe außerdem, eine Band live zu dirigieren – und alle können die Leitung übernehmen."
     ]
    }
   },

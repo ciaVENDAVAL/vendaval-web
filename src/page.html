@@ -259,6 +259,11 @@
       <p class="sub-title"><a href="{{ g.url_l }}" rel="noopener" target="_blank">{{ g.by }}</a></p>
       <h2>{{ tg.title }}</h2>
       <p class="ws-items">{{ tg['items']|join(' · ') }}</p>
+      {% if tg.text or tg.points %}<div class="ws-text">
+        {% for p in tg.text or [] %}<p>{{ p }}</p>{% endfor %}
+        {% if tg.points %}{% if g.id == 'stilts' %}<ol>{% else %}<ul>{% endif %}{% for pt in tg.points %}<li><strong>{{ pt.label }}</strong> {{ pt.text }}</li>{% endfor %}{% if g.id == 'stilts' %}</ol>{% else %}</ul>{% endif %}{% endif %}
+        {% if tg.after %}<p>{{ tg.after }}</p>{% endif %}
+      </div>{% endif %}
       {% if g.dossier %}{% set f = dlfile(g.dossier) %}<p><a class="btn btn-small" href="{{ R }}{{ f.url }}" download>{{ icon('download') }} {{ t.downloads.kinds.workshop }} <small>{{ i18n[f.lang].lang_name }}</small></a></p>{% endif %}
     </div>
     <div class="gallery" aria-label="{{ t.shows.photos }} – {{ t.workshops.title }}: {{ tg.title }}">
