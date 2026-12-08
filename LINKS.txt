@@ -95,3 +95,11 @@ https://vendaval.cat/dossier/stilts-easy/fr
 https://vendaval.cat/dossier/stilts-easy/it
 https://vendaval.cat/dossier/stilts-easy/ja
 https://vendaval.cat/dossier/stilts-easy  (opens in the reader's language)
+https://vendaval.cat/brass  (opens /<lang>/brass/ in the reader's language, else ca)
+https://vendaval.cat/imaginary-friend  (opens /<lang>/imaginary-friend/ in the reader's language, else ca)
+https://vendaval.cat/el-joc-etern  (opens /<lang>/el-joc-etern/ in the reader's language, else ca)
+https://vendaval.cat/freak-frac  (opens /<lang>/freak-frac/ in the reader's language, else ca)
+https://vendaval.cat/workshops  (opens /<lang>/workshops/ in the reader's language, else ca)
+https://vendaval.cat/stilts  (opens /<lang>/workshops/#ws-stilts in the reader's language, else ca)
+https://vendaval.cat/circus  (opens /<lang>/workshops/#ws-circus in the reader's language, else ca)
+https://vendaval.cat/music  (opens /<lang>/workshops/#ws-music in the reader's language, else ca)

@@ -198,6 +198,18 @@ def build_links():
         js = json.dumps(fs)
         (base/'index.html').write_text(f'<!doctype html><meta charset="utf-8"><meta name="robots" content="noindex"><script>var f={js},n=(navigator.languages||[navigator.language||"en"]).map(function(x){{return x.slice(0,2)}}),k=n.find(function(x){{return f[x]}})||(f.en?"en":Object.keys(f)[0]);location.replace("../../"+f[k]);</script>\n')
         lines.append(f'{SITE_URL}/{kind}/{d["short"]}  (opens in the reader\'s language)')
+    # language-free page links: /brass/ -> /<visitor's language>/brass/ ; /music/ -> /<lang>/workshops/#ws-music
+    pages = {s['slug']: s['slug'] + '/' for s in data['shows']}
+    pages['workshops'] = 'workshops/'
+    for g in data['workshop_groups']: pages[g['id']] = f"workshops/#ws-{g['id']}"
+    codes = json.dumps(langs); dl = data['site']['default_lang']
+    for name, target in pages.items():
+        d = OUT/name
+        if d.exists() and not (d/'.golink').exists() and any(d.iterdir()):
+            sys.exit(f'short link /{name}/ collides with an existing folder in docs/')
+        d.mkdir(parents=True, exist_ok=True); (d/'.golink').write_text('')
+        (d/'index.html').write_text(f'<!doctype html><meta charset="utf-8"><meta name="robots" content="noindex"><link rel="canonical" href="{SITE_URL}/{dl}/{target.split('#')[0]}"><script>var L={codes},n=(navigator.languages||[navigator.language||"{dl}"]).map(function(x){{return x.slice(0,2).toLowerCase()}}),k=n.find(function(x){{return L.indexOf(x)>=0}})||"{dl}";location.replace("/"+k+"/{target}");</script><noscript><meta http-equiv="refresh" content="0; url=/{dl}/{target}"></noscript><a href="/{dl}/{target}">VENDAVAL</a>\n')
+        lines.append(f'{SITE_URL}/{name}  (opens /<lang>/{target} in the reader\'s language, else {dl})')
     (ROOT/'LINKS.txt').write_text('\n'.join(lines) + '\n')
 
 # ---------- structured data (SEO)
