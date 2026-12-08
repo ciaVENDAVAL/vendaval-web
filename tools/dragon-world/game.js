@@ -1489,7 +1489,13 @@
     var sm = Math.min(1, dt * 12);                          // smoothed finger velocity (px/s)
     p.vx = (p.vx || 0) + (vx - (p.vx || 0)) * sm; p.vy = (p.vy || 0) + (vy - (p.vy || 0)) * sm; p.v = Math.hypot(p.vx, p.vy);
     p.x = e.clientX; p.y = e.clientY; p.t = now;
+    var et = e.timeStamp || now; (p.h = p.h || []).push({ x: p.x, y: p.y, t: et }); while (p.h.length > 2 && et - p.h[0].t > 130) p.h.shift();   // last ~0.1 s, for throws
   });
+  function relVel(p, now) {                                  // release speed from the last ~0.1 s of movement (works for mouse and touch)
+    var h = p.h || []; if (!h.length || now - h[h.length - 1].t > 250) return { vx: 0, vy: 0, v: 0 };
+    var a = h[0], dt = Math.max(0.016, (h[h.length - 1].t - a.t) / 1000), vx = (p.x - a.x) / dt, vy = (p.y - a.y) / dt;
+    return { vx: vx, vy: vy, v: Math.hypot(vx, vy) };
+  }
   function up(e) {
     var p = ptrs[e.pointerId]; if (!p) return;
     var now = performance.now();
@@ -1510,8 +1516,9 @@
       SKY.ptrs = SKY.ptrs.filter(function (id) { return id !== e.pointerId; });
       if (SKY.ptrs.length === 1 && ptrs[SKY.ptrs[0]]) { var q = ptrs[SKY.ptrs[0]]; SKY.gx = SKY.x - q.x; SKY.gy = SKY.y - q.y; }
       else if (!SKY.ptrs.length) {
-        if (now - p.t < 120 && (p.v || 0) > 1100) {          // thrown: off it goes
-          var f = Math.max(1, 1500 / p.v) * 1.2; SKY.vx = p.vx * f; SKY.vy = p.vy * f; SKY.mode = 'fling';
+        var rv = relVel(p, e.timeStamp || now), need = Math.max(550, 0.55 * Math.min(innerWidth, innerHeight));
+        if (rv.v > need) {                                   // thrown: off it goes (threshold scales with the screen)
+          var f = Math.max(1, 1500 / rv.v) * 1.2; SKY.vx = rv.vx * f; SKY.vy = rv.vy * f; SKY.mode = 'fling';
         } else SKY.mode = 'rest';
       }
     }
