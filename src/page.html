@@ -157,7 +157,7 @@
       <li class="show-row">
         <a class="sr-img" href="{{ H }}{{ s.slug }}/" tabindex="-1" aria-hidden="true"><img loading="lazy" src="{{ R }}img/{{ s.cover }}-800.webp" alt=""></a>
         <div class="sr-body">
-          <p class="sub-title">{% if st.status %}<span class="sr-status">{{ t.shows.status[st.status] }}</span> · {% endif %}{{ st.kicker }}</p>
+          <p class="sub-title">{% if st.status %}<span class="sr-status">{{ t.shows.status[st.status] }}</span>{% if st.kicker %} · {% endif %}{% endif %}{{ st.kicker }}</p>
           <h3><a href="{{ H }}{{ s.slug }}/">{{ st.name }}</a></h3>
           {% if st.line %}<p class="sr-line">{{ st.line }}</p>{% endif %}
           <p class="plain-link"><a href="{{ H }}{{ s.slug }}/">{{ t.shows.see }}<span class="sr-only">: {{ st.name }}</span></a></p>
@@ -210,7 +210,7 @@
         {% for sd in s.side %}<img loading="lazy" src="{{ R }}img/{{ sd }}-800.webp" alt="{{ st.name }}">{% endfor %}
       </div>
       <div class="show-text">
-        <p class="sub-title">{% if st.status %}<span class="sr-status">{{ t.shows.status[st.status] }}</span> · {% endif %}{{ st.kicker }}</p>
+        <p class="sub-title">{% if st.status %}<span class="sr-status">{{ t.shows.status[st.status] }}</span>{% if st.kicker %} · {% endif %}{% endif %}{{ st.kicker }}</p>
         <h1 class="show-title">{{ st.name }}</h1>
         {% set ez = t.easy.get('show', {}).get(s.id) %}{% if ez %}<div class="std">{% endif %}{% for p in st.text %}<p>{{ p }}</p>{% endfor %}{% if ez %}</div>
         <div class="easy">{% for p in ez %}<p>{{ p }}</p>{% endfor %}</div>{% endif %}
