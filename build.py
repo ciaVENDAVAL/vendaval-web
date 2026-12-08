@@ -182,6 +182,14 @@ def make_dlfile(lang):
         l = next(iter(fs)); return {'url': fs[l], 'lang': l}
     return dlfile
 
+# ---------- visitor language: first browser language we have; pt/gl/eu → es, oc → ca; else en
+LANG_FALLBACK = {'pt': 'es', 'gl': 'es', 'eu': 'es', 'oc': 'ca'}
+def pick_lang_js(has, first='"en"'):
+    """JS that sets k to the visitor's language. `has` = JS expression with c → true if language c exists."""
+    return ('var M=' + json.dumps(LANG_FALLBACK) + ',H=function(c){return ' + has + '},'
+            'n=(navigator.languages||[navigator.language||"en"]).map(function(x){var c=x.slice(0,2).toLowerCase();'
+            'return H(c)?c:(M[c]&&H(M[c])?M[c]:null)}),k=n.find(Boolean)||(H("en")?"en":' + first + ');')
+
 # ---------- short links for emails: /dossier/brass/de/ -> the PDF
 def redirect(target, rel):
     return f'<!doctype html><meta charset="utf-8"><meta name="robots" content="noindex"><meta http-equiv="refresh" content="0; url={rel}{target}"><link rel="canonical" href="https://{data["site"]["domain"]}/{target}"><a href="{rel}{target}">{target}</a>\n'
@@ -196,20 +204,20 @@ def build_links():
             (base/l).mkdir(parents=True, exist_ok=True); (base/l/'index.html').write_text(redirect(u, '../../../'))
             lines.append(f'{SITE_URL}/{kind}/{d["short"]}/{l}')
         js = json.dumps(fs)
-        (base/'index.html').write_text(f'<!doctype html><meta charset="utf-8"><meta name="robots" content="noindex"><script>var f={js},n=(navigator.languages||[navigator.language||"en"]).map(function(x){{return x.slice(0,2)}}),k=n.find(function(x){{return f[x]}})||(f.en?"en":Object.keys(f)[0]);location.replace("../../"+f[k]);</script>\n')
+        (base/'index.html').write_text(f'<!doctype html><meta charset="utf-8"><meta name="robots" content="noindex"><script>var f={js};{pick_lang_js("!!f[c]", "Object.keys(f)[0]")}location.replace("../../"+f[k]);</script>\n')
         lines.append(f'{SITE_URL}/{kind}/{d["short"]}  (opens in the reader\'s language)')
     # language-free page links: /brass/ -> /<visitor's language>/brass/ ; /music/ -> /<lang>/workshops/#ws-music
     pages = {s['slug']: s['slug'] + '/' for s in data['shows']}
     pages['workshops'] = 'workshops/'
     for g in data['workshop_groups']: pages[g['id']] = f"workshops/#ws-{g['id']}"
-    codes = json.dumps(langs); dl = data['site']['default_lang']
+    codes = json.dumps(langs); dl = 'en'
     for name, target in pages.items():
         d = OUT/name
         if d.exists() and not (d/'.golink').exists() and any(d.iterdir()):
             sys.exit(f'short link /{name}/ collides with an existing folder in docs/')
         d.mkdir(parents=True, exist_ok=True); (d/'.golink').write_text('')
-        (d/'index.html').write_text(f'<!doctype html><meta charset="utf-8"><meta name="robots" content="noindex"><link rel="canonical" href="{SITE_URL}/{dl}/{target.split('#')[0]}"><script>var L={codes},n=(navigator.languages||[navigator.language||"{dl}"]).map(function(x){{return x.slice(0,2).toLowerCase()}}),k=n.find(function(x){{return L.indexOf(x)>=0}})||"{dl}";location.replace("/"+k+"/{target}");</script><noscript><meta http-equiv="refresh" content="0; url=/{dl}/{target}"></noscript><a href="/{dl}/{target}">VENDAVAL</a>\n')
-        lines.append(f'{SITE_URL}/{name}  (opens /<lang>/{target} in the reader\'s language, else {dl})')
+        (d/'index.html').write_text(f'<!doctype html><meta charset="utf-8"><meta name="robots" content="noindex"><link rel="canonical" href="{SITE_URL}/{dl}/{target.split('#')[0]}"><script>var L={codes};{pick_lang_js("L.indexOf(c)>=0")}location.replace("/"+k+"/{target}");</script><noscript><meta http-equiv="refresh" content="0; url=/{dl}/{target}"></noscript><a href="/{dl}/{target}">VENDAVAL</a>\n')
+        lines.append(f'{SITE_URL}/{name}  (opens /<lang>/{target} in the reader\'s language; pt/gl/eu → es, oc → ca, else en)')
     (ROOT/'LINKS.txt').write_text('\n'.join(lines) + '\n')
 
 # ---------- structured data (SEO)
@@ -318,7 +326,7 @@ def render():
 <meta name="viewport" content="width=device-width, initial-scale=1"><link rel="icon" href="favicon.ico" sizes="any"><link rel="apple-touch-icon" href="img/apple-touch-icon.png"><link rel="me" href="https://social.anartist.org/@bicialta">
 <meta name="description" content="{i18n[data['site']['default_lang']]['meta']['description']}"><link rel="canonical" href="{SITE_URL}/">{''.join(f'<link rel="alternate" hreflang="{i18n[l]["html_lang"]}" href="{SITE_URL}/{l}/">' for l in langs)}<link rel="alternate" hreflang="x-default" href="{SITE_URL}/">
 <meta property="og:title" content="Cia. VENDAVAL"><meta property="og:image" content="{SITE_URL}/og/photo-{data['hero_slides'][0]['image']}.jpg">
-<script>var L={codes},n=(navigator.languages||[navigator.language||"ca"]).map(function(x){{return x.slice(0,2).toLowerCase()}}),k=n.find(function(x){{return L.indexOf(x)>=0}})||"{data['site']['default_lang']}";location.replace(k+"/");</script>
+<script>var L={codes};{pick_lang_js("L.indexOf(c)>=0")}location.replace(k+"/");</script>
 <p>{' · '.join(f'<a href="{l}/">{i18n[l]["lang_name"]}</a>' for l in langs)}</p></html>
 ''')
     (OUT/'404.html').write_text(f'''<!doctype html><html><meta charset="utf-8"><title>VENDAVAL</title><meta name="viewport" content="width=device-width, initial-scale=1">
