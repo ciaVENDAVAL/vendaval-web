@@ -182,14 +182,14 @@ def make_dlfile(lang):
         l = next(iter(fs)); return {'url': fs[l], 'lang': l}
     return dlfile
 
-# ---------- visitor language: their first language if we have it; else CA if anywhere in their list;
-#            else first language we have (pt/gl/eu → es, oc → ca); else en
+# ---------- visitor language: first language in their list that we offer;
+#            else pt/gl/eu → es, oc → ca; else en
 LANG_FALLBACK = {'pt': 'es', 'gl': 'es', 'eu': 'es', 'oc': 'ca'}
 def pick_lang_js(has, first='"en"'):
     """JS that sets k to the visitor's language. `has` = JS expression with c → true if language c exists."""
     return ('var M=' + json.dumps(LANG_FALLBACK) + ',H=function(c){return ' + has + '},'
             'P=(navigator.languages||[navigator.language||"en"]).map(function(x){return x.slice(0,2).toLowerCase()}),'
-            'k=H(P[0])?P[0]:(P.indexOf("ca")>=0&&H("ca")?"ca":P.map(function(c){return H(c)?c:(M[c]&&H(M[c])?M[c]:null)}).find(Boolean)||(H("en")?"en":' + first + '));')
+            'k=P.find(H)||P.map(function(c){return M[c]&&H(M[c])?M[c]:null}).find(Boolean)||(H("en")?"en":' + first + ');')
 
 # ---------- short links for emails: /dossier/brass/de/ -> the PDF
 def redirect(target, rel):
