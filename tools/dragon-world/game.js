@@ -1636,9 +1636,10 @@
     var fsExit = function () { var f = document.exitFullscreen || document.webkitExitFullscreen; if (fsEl() && f) try { f.call(document); } catch (er) {} };
     if (fsOn) {
       fb = document.createElement('button'); fb.type = 'button'; fb.className = 'dw-close dw-fs';
-      var fsIcon = function () {
-        var o = !!fsEl(); fb.setAttribute('aria-label', FL[o ? 1 : 0]); fb.title = FL[o ? 1 : 0];
-        fb.innerHTML = '<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="' + (o ? 'M9 4v5H4M15 4v5h5M9 20v-5H4M15 20v-5h5' : 'M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5') + '" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>';
+      var fsIcon = function () {                             // the corner icon; hidden while in full screen
+        var o = !!fsEl(); fb.style.display = o ? 'none' : '';
+        fb.setAttribute('aria-label', FL[0]); fb.title = FL[0];
+        fb.innerHTML = '<svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path d="M3.5 8.5V3.5h5M15.5 3.5h5v5M3.5 15.5v5h5M20.5 15.5v5h-5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="miter" fill="none"/></svg>';
       };
       fsIcon(); document.body.appendChild(fb);
       fb.addEventListener('click', function (e) { e.preventDefault(); e.stopPropagation(); if (fsEl()) fsExit(); else try { var r = fsOn.call(de); if (r && r.catch) r.catch(function () {}); } catch (er) {} });
