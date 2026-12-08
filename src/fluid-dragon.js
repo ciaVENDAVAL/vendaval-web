@@ -23,7 +23,8 @@
   var CFG = window.FLUID_DRAGON || {};
   var HOLD_MS = CFG.holdMs || 450, GAME_MS = CFG.gameMs || 3000, IDLE_MS = CFG.idleMs || 2000, SLOP = 12, FLICK = 0.45; // px/ms
   function off() {
-    var rm = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches, ed = false;
+    // the system's 'reduce motion' (often on by default in Windows) stops the dragon, except where the visitor starts it on purpose (Play page)
+    var rm = !CFG.ignoreSystemMotion && window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches, ed = false;
     try { ed = location.hash === '#edit' || !!sessionStorage.getItem('ls-edit'); } catch (e) {}
     return rm || ed || html.classList.contains('a11y-motion') || html.classList.contains('is-editing');
   }
