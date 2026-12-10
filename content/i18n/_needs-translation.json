@@ -1,0 +1,14 @@
+[
+ {
+  "file": "content/i18n/{lang}.json",
+  "key": "hero.title",
+  "langs": [
+   "de",
+   "fr",
+   "it",
+   "ja"
+  ],
+  "date": "2026-12-10",
+  "text": "A brass band TAKES DIRECTIONS FROM the audience"
+ }
+]
