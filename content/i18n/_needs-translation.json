@@ -1,1 +1,14 @@
-[]
+[
+ {
+  "file": "content/i18n/{lang}.json",
+  "key": "tyle.text.1",
+  "langs": [
+   "de",
+   "fr",
+   "it",
+   "ja"
+  ],
+  "date": "2026-12-12",
+  "text": "Seven years with antagon theaterAKTion (Frankfurt am Main): stilt shows with dance, fire and live music, 120+ performances in 10 countries. Later Freak Frac and XIU XIU (Cia. Filigranes), Circografía de una travesti (Cia. Victoria Sickness) and since 2024, Cia. VENDAVAL."
+ }
+]
