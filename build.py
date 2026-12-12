@@ -194,6 +194,17 @@ def pick_lang_js(has, first='"en"'):
 # ---------- short links for emails: /dossier/brass/de/ -> the PDF
 def redirect(target, rel):
     return f'<!doctype html><meta charset="utf-8"><meta name="robots" content="noindex"><meta http-equiv="refresh" content="0; url={rel}{target}"><link rel="canonical" href="https://{data["site"]["domain"]}/{target}"><a href="{rel}{target}">{target}</a>\n'
+# link previews (WhatsApp, Telegram… don't run the redirect script): copy the title and og/twitter tags of the EN page
+def add_link_previews():
+    for g in OUT.glob('*/.golink'):
+        f = g.parent/'index.html'; h = f.read_text()
+        m = re.search(r'href="/en/([^"#]*)', h)
+        src = OUT/'en'/(m.group(1) if m else '')/'index.html'
+        if not m or not src.exists() or 'og:title' in h: continue
+        page = src.read_text()
+        tags = re.findall(r'<title>.*?</title>|<meta (?:property="og:|name="twitter:|name="description")[^>]*>', page, re.S)
+        f.write_text(h.replace('<meta name="robots" content="noindex">', '<meta name="robots" content="noindex">' + ''.join(tags), 1))
+
 def build_links():
     lines = []
     for key, d in data['downloads'].items():
@@ -373,5 +384,5 @@ def check():
             if not (OUT/u).exists(): print(f'  ! missing PDF {u}')
 
 if __name__ == '__main__':
-    build_static(); build_press(); build_links(); render(); check()
+    build_static(); build_press(); build_links(); render(); add_link_previews(); check()
     print(f'built {len(langs)} languages → docs/')
