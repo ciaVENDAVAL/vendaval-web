@@ -161,7 +161,7 @@ def blocks(lines):
     flush()
     return '\n'.join(out)
 
-def after(code): return {0: row(['monica_danza_bosque_1', 'monica_danza_bosque_2'], 120), 1: row(['taller_hacer_visible_1', 'taller_hacer_visible_2'], 110), 3: row(['hacer_visible_danza', 'monica_escena_1'], 120)}
+def after(code): return {0: row(['monica_danza_bosque_1', 'monica_danza_bosque_2'], 135), 1: row(['taller_hacer_visible_1', 'taller_hacer_visible_2'], 166), 3: row(['hacer_visible_danza', 'monica_escena_1'], 166)}
 NEWPAGE = {1, 2, 3}
 
 def build(code):
