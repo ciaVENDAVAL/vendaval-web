@@ -387,33 +387,42 @@ async function publish() {
   if (!count()) { toast(T.none); return; }
   const b = ui.querySelector(".ls-publish"); b.disabled = true; b.textContent = T.publishing;
   try {
-    const parent = await headSha();
-    const baseTree = (await (await gh(`/git/commits/${parent}`)).json()).tree.sha;
-    const tree = [];
-    const byFile = {};
-    for (const e of textEdits.values()) (byFile[e.file] ||= []).push(e);
-    for (const [file, edits] of Object.entries(byFile)) {
-      // fresh copy of the file: keeps edits made meanwhile in the admin
-      let txt = rewrite(file, await readFile(file, parent), edits);
-      if (removals.size && file.endsWith(".json")) { const t2 = dropFromLists(txt, removals); if (JSON.stringify(JSON.parse(t2)) !== JSON.stringify(JSON.parse(txt))) txt = t2; }
-      tree.push({ path: file, content: txt });
+    let byFile, commit;
+    for (let attempt = 0; ; attempt++) {
+     try {
+        const parent = await headSha();
+        const baseTree = (await (await gh(`/git/commits/${parent}`)).json()).tree.sha;
+        const tree = [];
+        byFile = {};
+        for (const e of textEdits.values()) (byFile[e.file] ||= []).push(e);
+        for (const [file, edits] of Object.entries(byFile)) {
+          // fresh copy of the file: keeps edits made meanwhile in the admin
+          let txt = rewrite(file, await readFile(file, parent), edits);
+          if (removals.size && file.endsWith(".json")) { const t2 = dropFromLists(txt, removals); if (JSON.stringify(JSON.parse(t2)) !== JSON.stringify(JSON.parse(txt))) txt = t2; }
+          tree.push({ path: file, content: txt });
+        }
+        if (removals.size) for (const f of Object.keys(sources)) if (f.endsWith(".json") && !byFile[f]) {
+          const old = await readFile(f, parent), txt = dropFromLists(old, removals);
+          if (JSON.stringify(JSON.parse(txt)) !== JSON.stringify(JSON.parse(old))) { byFile[f] = []; tree.push({ path: f, content: txt }); }
+        }
+        for (const [path, { file }] of binEdits) {
+          const blob = await (await gh("/git/blobs", { method: "POST", body: JSON.stringify({ content: await b64file(file), encoding: "base64" }) })).json();
+          tree.push({ path: path.replace(/^\//, ""), sha: blob.sha });
+        }
+        for (const t of tree) if (t.content !== undefined) {
+          const blob = await (await gh("/git/blobs", { method: "POST", body: JSON.stringify({ content: b64text(t.content), encoding: "base64" }) })).json();
+          t.sha = blob.sha; delete t.content;
+        }
+        const newTree = await (await gh("/git/trees", { method: "POST", body: JSON.stringify({ base_tree: baseTree, tree: tree.map(t => ({ path: t.path, mode: "100644", type: "blob", sha: t.sha })) }) })).json();
+        const files = tree.map(t => t.path.split("/").pop()).join(", ");
+        commit = await (await gh("/git/commits", { method: "POST", body: JSON.stringify({ message: `Edit on page: ${files}${translateOn() ? "" : " [no-translate]"}`, tree: newTree.sha, parents: [parent] }) })).json();
+        await gh(`/git/refs/heads/${CFG.branch}`, { method: "PATCH", body: JSON.stringify({ sha: commit.sha }) });
+      break;
+     } catch (err) {   // the build bots moved main meanwhile: start again from the new head
+      if (attempt < 4 && /422/.test(err.message) && /fast.forward/i.test(err.message)) { await new Promise(r => setTimeout(r, 2000)); continue; }
+      throw err;
+     }
     }
-    if (removals.size) for (const f of Object.keys(sources)) if (f.endsWith(".json") && !byFile[f]) {
-      const old = await readFile(f, parent), txt = dropFromLists(old, removals);
-      if (JSON.stringify(JSON.parse(txt)) !== JSON.stringify(JSON.parse(old))) { byFile[f] = []; tree.push({ path: f, content: txt }); }
-    }
-    for (const [path, { file }] of binEdits) {
-      const blob = await (await gh("/git/blobs", { method: "POST", body: JSON.stringify({ content: await b64file(file), encoding: "base64" }) })).json();
-      tree.push({ path: path.replace(/^\//, ""), sha: blob.sha });
-    }
-    for (const t of tree) if (t.content !== undefined) {
-      const blob = await (await gh("/git/blobs", { method: "POST", body: JSON.stringify({ content: b64text(t.content), encoding: "base64" }) })).json();
-      t.sha = blob.sha; delete t.content;
-    }
-    const newTree = await (await gh("/git/trees", { method: "POST", body: JSON.stringify({ base_tree: baseTree, tree: tree.map(t => ({ path: t.path, mode: "100644", type: "blob", sha: t.sha })) }) })).json();
-    const files = tree.map(t => t.path.split("/").pop()).join(", ");
-    const commit = await (await gh("/git/commits", { method: "POST", body: JSON.stringify({ message: `Edit on page: ${files}${translateOn() ? "" : " [no-translate]"}`, tree: newTree.sha, parents: [parent] }) })).json();
-    await gh(`/git/refs/heads/${CFG.branch}`, { method: "PATCH", body: JSON.stringify({ sha: commit.sha }) });
     const hadTexts = [...textEdits.values()].some(e => e.file !== DL || e.path[0] !== (CFG.pdf.path || "").split(".")[0]);
     textEdits.clear(); binEdits.clear(); removals.clear(); spans.forEach(x => { x.changed = false; x.keys = []; }); await clearPending();
     document.querySelectorAll(".ls-changed").forEach(x => x.classList.remove("ls-changed"));
