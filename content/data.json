@@ -1173,7 +1173,6 @@
    "tyle-extra-5",
    "tyle-extra-6",
    "tyle-extra-7",
-   "tyle-extra-8",
    "tyle-extra-9",
    "tyle-apcc-1",
    "tyle-apcc-2",
@@ -1201,6 +1200,10 @@
      {
       "name": "Web",
       "url": "https://www.VENDAVAL.cat"
+     },
+     {
+      "name": "Stilts workshops",
+      "url": "../workshops/#ws-stilts"
      }
     ]
    },
@@ -1252,7 +1255,7 @@
     "project": "Tub d'assaig · xanques i circ",
     "links": [
      {
-      "name": "Web",
+      "name": "Stilts class",
       "url": "https://tubdassaig.com/escola-18/"
      }
     ]
