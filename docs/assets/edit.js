@@ -65,6 +65,18 @@ const textIndex = new Map(); // normalised text -> [{file, path}]
 const textEdits = new Map(); // "file\u0000json(path)" -> {file, path, value}
 const binEdits = new Map();  // repo path -> {file: File, url}
 let token = null;
+/* people who may only edit their own parts of the site (GitHub login → CSS selectors of the parts).
+   A convenience, not security: the GitHub token itself can still change the whole repo. */
+const LIMITED = {
+  // "her-github-login": ["#ws-movement", "li#monica", ".wrap.bio"],   // Mónica Romero — add her GitHub login here
+};
+function limitTo(sels) {
+  const ok = n => sels.some(s => n.closest(s));
+  document.querySelectorAll(".ls-t, img.ls-img, a.ls-pdf").forEach(n => {
+    if (ok(n)) return;
+    n.classList.remove("ls-t", "ls-img", "ls-pdf"); if (n.isContentEditable) n.contentEditable = "false";
+  });
+}
 
 const norm = s => String(s).replace(/\s+/g, " ").trim();
 const key = (file, path) => file + "\u0000" + JSON.stringify(path);
@@ -542,6 +554,7 @@ async function askToken() {
   try { if (!getToken()) localStorage.setItem("ls-edit-token", token); } catch (e) {}
   await load();
   markBlocks(); markTexts(); markMedia();   // blocks first: a text split by a link is edited as one
+  try { const me = await (await fetch("https://api.github.com/user", { headers: { Authorization: "Bearer " + token } })).json(); const sc = LIMITED[(me.login || "").toLowerCase()]; if (sc) limitTo(sc); } catch (e) { console.warn("edit: user", e); }
   await restorePending(); ready = true; window.__lsReady = true; update();
   if (!sessionStorage.getItem("ls-edit-help")) { toast(T.help, 7000); sessionStorage.setItem("ls-edit-help", "1"); }
 })();
