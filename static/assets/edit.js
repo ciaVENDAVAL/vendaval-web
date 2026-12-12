@@ -53,9 +53,9 @@ function rewrite(file, text, edits) {
 }
 
 const TT = {
-  ca: { bar: "Editant", changes: n => n === 1 ? "1 canvi" : `${n} canvis`, publish: "Publica", exit: "Surt", photos: "Fotos", help: "Toca un text per canviar-lo. Toca una foto o un enllaç PDF per substituir-lo. Després, «Publica».", tokenTitle: "Inicia sessió", tokenText: "Enganxa el teu token de GitHub (el mateix de l'admin).", save: "Desa", cancel: "Cancel·la", replacePhoto: "Tria una foto nova", replacePdf: "Tria un PDF nou", usedIn: "S'usa a", photoNote: "La foto nova substitueix aquesta a tot el web (es desa amb el nom de l'original). No es retalla mai; les mides web es fan soles.", pdfNote: "El PDF nou es desa amb el mateix nom i queda marcat «substituït a mà» (els scripts no el sobreescriuen):", places: "Aquest text és a diversos llocs. Canvia'l a:", publishing: "Publicant…", published: "Publicat! Es veurà al web en uns 3 minuts.", error: "No s'ha pogut publicar", leave: "Tens canvis sense publicar.", none: "Res a publicar.", close: "Tanca", noPhotos: "No hi ha fotos en aquesta pàgina.", translate: "Tradueix", translateHint: "Un text canviat en CA, ES o EN es tradueix sol als altres dos (traductor lliure de Softcatalà). Desmarca-ho per corregir només aquest idioma.", big: "Aquest PDF fa més de 3 MB (límit APCC).", privacy: "Web pública: mai tarifes ni dades privades.", translating: "CA/ES/EN es tradueixen sols. El web s'actualitza en uns 3 minuts." },
-  es: { bar: "Editando", changes: n => n === 1 ? "1 cambio" : `${n} cambios`, publish: "Publicar", exit: "Salir", photos: "Fotos", help: "Toca un texto para cambiarlo. Toca una foto o un enlace PDF para sustituirlo. Después, «Publicar».", tokenTitle: "Iniciar sesión", tokenText: "Pega tu token de GitHub (el mismo del admin).", save: "Guardar", cancel: "Cancelar", replacePhoto: "Elegir foto nueva", replacePdf: "Elegir PDF nuevo", usedIn: "Se usa en", photoNote: "La foto nueva sustituye a esta en toda la web (se guarda con el nombre del original). Nunca se recorta; los tamaños web se hacen solos.", pdfNote: "El PDF nuevo se guarda con el mismo nombre y queda marcado «sustituido a mano» (los scripts no lo sobrescriben):", places: "Este texto está en varios sitios. Cámbialo en:", publishing: "Publicando…", published: "¡Publicado! Se verá en la web en unos 3 minutos.", error: "No se ha podido publicar", leave: "Tienes cambios sin publicar.", none: "Nada que publicar.", close: "Cerrar", noPhotos: "No hay fotos en esta página.", translate: "Traducir", translateHint: "Un texto cambiado en CA, ES o EN se traduce solo a los otros dos (traductor libre de Softcatalà). Desmárcalo para corregir solo este idioma.", big: "Este PDF pesa más de 3 MB (límite APCC).", privacy: "Web pública: nunca tarifas ni datos privados.", translating: "CA/ES/EN se traducen solos. La web se actualiza en unos 3 minutos." },
-  en: { bar: "Editing", changes: n => n === 1 ? "1 change" : `${n} changes`, publish: "Publish", exit: "Exit", photos: "Photos", help: "Tap a text to change it. Tap a photo or a PDF link to replace it. Then “Publish”.", tokenTitle: "Sign in", tokenText: "Paste your GitHub token (the same one as in the admin).", save: "Save", cancel: "Cancel", replacePhoto: "Choose a new photo", replacePdf: "Choose a new PDF", usedIn: "Used in", photoNote: "The new photo replaces this one everywhere on the site (saved with the original's file name). It is never cropped; the web sizes are made automatically.", pdfNote: "The new PDF keeps the same name and is marked “replaced by hand” (the scripts won't overwrite it):", places: "This text is in several places. Change it in:", publishing: "Publishing…", published: "Published! It will show on the site in about 3 minutes.", error: "Could not publish", leave: "You have unpublished changes.", none: "Nothing to publish.", close: "Close", noPhotos: "No photos on this page.", translate: "Translate", translateHint: "A text changed in CA, ES or EN is translated into the other two (Softcatalà open translator). Untick to fix only this language.", big: "This PDF is over 3 MB (APCC limit).", privacy: "Public website: never fees or private data.", translating: "CA/ES/EN are translated automatically. The site updates in about 3 minutes." },
+  ca: { bar: "Editant", changes: n => n === 1 ? "1 canvi" : `${n} canvis`, publish: "Publica", exit: "Surt", photos: "Fotos", help: "Toca un text per canviar-lo. Toca una foto o un enllaç PDF per substituir-lo. Després, «Publica».", tokenTitle: "Inicia sessió", tokenText: "Enganxa el teu token de GitHub (el mateix de l'admin).", save: "Desa", removePhoto: "Treu la foto", removeNote: "La treu de les galeries de fotos del web (l'original es queda). No es pot fer amb una foto principal: substitueix-la.", removed: "Foto treta (publica per desar).", cancel: "Cancel·la", replacePhoto: "Tria una foto nova", replacePdf: "Tria un PDF nou", usedIn: "S'usa a", photoNote: "La foto nova substitueix aquesta a tot el web (es desa amb el nom de l'original). No es retalla mai; les mides web es fan soles.", pdfNote: "El PDF nou es desa amb el mateix nom i queda marcat «substituït a mà» (els scripts no el sobreescriuen):", places: "Aquest text és a diversos llocs. Canvia'l a:", publishing: "Publicant…", published: "Publicat! Es veurà al web en uns 3 minuts.", error: "No s'ha pogut publicar", leave: "Tens canvis sense publicar.", none: "Res a publicar.", close: "Tanca", noPhotos: "No hi ha fotos en aquesta pàgina.", translate: "Tradueix", translateHint: "Un text canviat en CA, ES o EN es tradueix sol als altres dos (traductor lliure de Softcatalà). Desmarca-ho per corregir només aquest idioma.", big: "Aquest PDF fa més de 3 MB (límit APCC).", privacy: "Web pública: mai tarifes ni dades privades.", translating: "CA/ES/EN es tradueixen sols. El web s'actualitza en uns 3 minuts." },
+  es: { bar: "Editando", changes: n => n === 1 ? "1 cambio" : `${n} cambios`, publish: "Publicar", exit: "Salir", photos: "Fotos", help: "Toca un texto para cambiarlo. Toca una foto o un enlace PDF para sustituirlo. Después, «Publicar».", tokenTitle: "Iniciar sesión", tokenText: "Pega tu token de GitHub (el mismo del admin).", save: "Guardar", removePhoto: "Quitar la foto", removeNote: "La quita de las galerías de fotos de la web (el original se queda). No se puede con una foto principal: sustitúyela.", removed: "Foto quitada (publica para guardar).", cancel: "Cancelar", replacePhoto: "Elegir foto nueva", replacePdf: "Elegir PDF nuevo", usedIn: "Se usa en", photoNote: "La foto nueva sustituye a esta en toda la web (se guarda con el nombre del original). Nunca se recorta; los tamaños web se hacen solos.", pdfNote: "El PDF nuevo se guarda con el mismo nombre y queda marcado «sustituido a mano» (los scripts no lo sobrescriben):", places: "Este texto está en varios sitios. Cámbialo en:", publishing: "Publicando…", published: "¡Publicado! Se verá en la web en unos 3 minutos.", error: "No se ha podido publicar", leave: "Tienes cambios sin publicar.", none: "Nada que publicar.", close: "Cerrar", noPhotos: "No hay fotos en esta página.", translate: "Traducir", translateHint: "Un texto cambiado en CA, ES o EN se traduce solo a los otros dos (traductor libre de Softcatalà). Desmárcalo para corregir solo este idioma.", big: "Este PDF pesa más de 3 MB (límite APCC).", privacy: "Web pública: nunca tarifas ni datos privados.", translating: "CA/ES/EN se traducen solos. La web se actualiza en unos 3 minutos." },
+  en: { bar: "Editing", changes: n => n === 1 ? "1 change" : `${n} changes`, publish: "Publish", exit: "Exit", photos: "Photos", help: "Tap a text to change it. Tap a photo or a PDF link to replace it. Then “Publish”.", tokenTitle: "Sign in", tokenText: "Paste your GitHub token (the same one as in the admin).", save: "Save", cancel: "Cancel", removePhoto: "Remove photo", removeNote: "Removes it from the photo galleries on the site (the original file stays). Not possible for a main photo: replace it instead.", removed: "Photo removed (publish to save).", replacePhoto: "Choose a new photo", replacePdf: "Choose a new PDF", usedIn: "Used in", photoNote: "The new photo replaces this one everywhere on the site (saved with the original's file name). It is never cropped; the web sizes are made automatically.", pdfNote: "The new PDF keeps the same name and is marked “replaced by hand” (the scripts won't overwrite it):", places: "This text is in several places. Change it in:", publishing: "Publishing…", published: "Published! It will show on the site in about 3 minutes.", error: "Could not publish", leave: "You have unpublished changes.", none: "Nothing to publish.", close: "Close", noPhotos: "No photos on this page.", translate: "Translate", translateHint: "A text changed in CA, ES or EN is translated into the other two (Softcatalà open translator). Untick to fix only this language.", big: "This PDF is over 3 MB (APCC limit).", privacy: "Public website: never fees or private data.", translating: "CA/ES/EN are translated automatically. The site updates in about 3 minutes." },
 };
 const T = TT[CFG.lang] || TT.en;   // DE, FR, IT, JA pages: English editor
 
@@ -73,7 +73,28 @@ const repoPath = url => {
   if (CFG.base && p.startsWith(CFG.base + "/")) p = p.slice(CFG.base.length);
   return decodeURIComponent(p);
 };
-const count = () => textEdits.size + binEdits.size;
+const removals = new Set(); // photo slugs to take out of gallery lists
+const count = () => textEdits.size + binEdits.size + removals.size;
+const REMOVED = "ls-edit-removed";
+const saveRemovals = () => { try { sessionStorage.setItem(REMOVED, JSON.stringify([...removals])); } catch (e) {} };
+function listHits(slug) {   // JSON files where the slug is an item of a list
+  const out = [];
+  for (const [f, src] of Object.entries(sources)) {
+    let j; try { j = JSON.parse(src.text); } catch (e) { continue; }
+    let hit = false;
+    (function w(v) { if (Array.isArray(v)) { if (v.includes(slug)) hit = true; v.forEach(x => typeof x === "object" && w(x)); } else if (v && typeof v === "object") Object.values(v).forEach(w); })(j);
+    if (hit) out.push(f);
+  }
+  return out;
+}
+function dropFromLists(text, slugs) {
+  const j = JSON.parse(text);
+  (function w(v) { if (Array.isArray(v)) { for (let i = v.length - 1; i >= 0; i--) if (slugs.has(v[i])) v.splice(i, 1); v.forEach(x => typeof x === "object" && w(x)); } else if (v && typeof v === "object") Object.values(v).forEach(w); })(j);
+  return JSON.stringify(j, null, 1) + "\n";
+}
+function hideRemoved() {
+  document.querySelectorAll("img.ls-img").forEach(i => { if (removals.has(imgSlug(i))) (i.closest("a.gal") || i).style.display = "none"; });
+}
 
 /* ---------- pending changes survive moving to another page or language (until Publish or Exit) ---------- */
 const PENDING = "ls-edit-pending";
@@ -83,9 +104,10 @@ function idb() {
 }
 async function idbDo(fn) { try { const db = await idb(); return await new Promise((res, rej) => { const tx = db.transaction("files", "readwrite"); const st = tx.objectStore("files"); const out = fn(st); tx.oncomplete = () => res(out && out.result); tx.onerror = () => rej(tx.error); }); } catch (e) { console.warn("edit: storage", e); } }
 const saveBin = (path, file) => idbDo(st => st.put(file, path));
-const clearPending = () => { try { sessionStorage.removeItem(PENDING); } catch (e) {} return idbDo(st => st.clear()); };
+const clearPending = () => { try { sessionStorage.removeItem(PENDING); sessionStorage.removeItem(REMOVED); } catch (e) {} return idbDo(st => st.clear()); };
 async function restorePending() {
   try { for (const e of JSON.parse(sessionStorage.getItem(PENDING) || "[]")) textEdits.set(key(e.file, e.path), e); } catch (e) {}
+  try { for (const x of JSON.parse(sessionStorage.getItem(REMOVED) || "[]")) removals.add(x); hideRemoved(); } catch (e) {}
   for (const s of spans) {
     const hit = s.candidates.map(c => textEdits.get(key(c.file, c.path))).find(Boolean);
     if (hit) { s.span.textContent = hit.value; s.value = hit.value; s.span.classList.add("ls-changed"); }
@@ -302,10 +324,14 @@ function photoDialog(img) {
   const pending = binEdits.get(path);
   const input = el("input", { type: "file", accept: "image/*", hidden: "" });
   const prev = el("img", { src: pending ? pending.url : img.currentSrc || img.src, alt: "" });
+  const canRemove = CFG.img.slugged && T.removePhoto && listHits(imgSlug(img)).length > 0;
   const d = dialog([
     el("h2", {}, path.split("/").pop()), prev,
     el("p", { class: "ls-small" }, `${T.usedIn}: ${usedIn(path).join(", ") || "—"}. ${T.photoNote}`),
-    el("div", { class: "ls-row" }, [btn(T.replacePhoto, () => input.click(), true), btn(T.close, () => d.close())]), input,
+    el("div", { class: "ls-row" }, [btn(T.replacePhoto, () => input.click(), true), ...(canRemove ? [btn(T.removePhoto, () => {
+      removals.add(imgSlug(img)); saveRemovals(); hideRemoved(); update(); toast(T.removed); d.close();
+    })] : []), btn(T.close, () => d.close())]), input,
+    ...(canRemove ? [el("p", { class: "ls-small" }, T.removeNote)] : []),
   ]);
   input.addEventListener("change", () => {
     const f = input.files[0]; if (!f) return;
@@ -368,7 +394,13 @@ async function publish() {
     for (const e of textEdits.values()) (byFile[e.file] ||= []).push(e);
     for (const [file, edits] of Object.entries(byFile)) {
       // fresh copy of the file: keeps edits made meanwhile in the admin
-      tree.push({ path: file, content: rewrite(file, await readFile(file, parent), edits) });
+      let txt = rewrite(file, await readFile(file, parent), edits);
+      if (removals.size && file.endsWith(".json")) { const t2 = dropFromLists(txt, removals); if (JSON.stringify(JSON.parse(t2)) !== JSON.stringify(JSON.parse(txt))) txt = t2; }
+      tree.push({ path: file, content: txt });
+    }
+    if (removals.size) for (const f of Object.keys(sources)) if (f.endsWith(".json") && !byFile[f]) {
+      const old = await readFile(f, parent), txt = dropFromLists(old, removals);
+      if (JSON.stringify(JSON.parse(txt)) !== JSON.stringify(JSON.parse(old))) { byFile[f] = []; tree.push({ path: f, content: txt }); }
     }
     for (const [path, { file }] of binEdits) {
       const blob = await (await gh("/git/blobs", { method: "POST", body: JSON.stringify({ content: await b64file(file), encoding: "base64" }) })).json();
@@ -383,7 +415,7 @@ async function publish() {
     const commit = await (await gh("/git/commits", { method: "POST", body: JSON.stringify({ message: `Edit on page: ${files}${translateOn() ? "" : " [no-translate]"}`, tree: newTree.sha, parents: [parent] }) })).json();
     await gh(`/git/refs/heads/${CFG.branch}`, { method: "PATCH", body: JSON.stringify({ sha: commit.sha }) });
     const hadTexts = [...textEdits.values()].some(e => e.file !== DL || e.path[0] !== (CFG.pdf.path || "").split(".")[0]);
-    textEdits.clear(); binEdits.clear(); spans.forEach(x => { x.changed = false; x.keys = []; }); await clearPending();
+    textEdits.clear(); binEdits.clear(); removals.clear(); spans.forEach(x => { x.changed = false; x.keys = []; }); await clearPending();
     document.querySelectorAll(".ls-changed").forEach(x => x.classList.remove("ls-changed"));
     for (const f of Object.keys(byFile)) { const text = await readFile(f, commit.sha); sources[f] = { text, data: parse(f, text) }; }
     toast(T.published + (hadTexts && translateOn() ? " " + T.translating : ""), 9000);
