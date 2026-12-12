@@ -307,6 +307,7 @@
       {% for ph in monica.costumes if 'mockup' not in ph %}<a href="{{ R }}img/{{ ph }}-1600.webp" class="gal"><img loading="lazy" src="{{ R }}img/{{ ph }}-800.webp" alt="{{ M.costumes.title }} – {{ loop.index }}"></a>{% endfor %}
     </div>
     {% for ph in monica.costumes if 'mockup' in ph %}<figure class="bio-mockup"><a href="{{ R }}img/{{ ph }}-1600.webp" class="gal"><img loading="lazy" src="{{ R }}img/{{ ph }}-1600.webp" alt="{{ M.costumes.mockup }}"></a><figcaption>{{ M.costumes.mockup }}</figcaption></figure>{% endfor %}
+    {% if monica.costume_result %}<figure class="bio-mockup"><a href="{{ R }}img/{{ monica.costume_result }}-1600.webp" class="gal"><img loading="lazy" src="{{ R }}img/{{ monica.costume_result }}-1600.webp" alt="{{ M.costumes.result }}"></a><figcaption>{{ M.costumes.result }}</figcaption></figure>{% endif %}
     <p class="bio-links"><a href="{{ monica.web }}" rel="noopener" target="_blank">{{ M.web }} {{ icon('open-in-new') }}</a> · <a href="{{ monica.instagram }}" rel="noopener" target="_blank">Instagram</a> · <a href="{{ monica.whatsapp }}" rel="noopener" target="_blank">WhatsApp</a> · <a href="mailto:{{ monica.email }}">{{ monica.email }}</a></p>
   </div>
 </section>
