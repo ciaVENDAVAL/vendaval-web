@@ -319,15 +319,15 @@
     <figure class="bio-photo"><img src="{{ R }}img/{{ D.photo }}-1600.webp" alt="tyle fernández" style="width:100%;max-width:560px;height:auto"></figure>
     {% for p in M.text %}<p>{{ p|festlinks }}</p>{% endfor %}
     <h2>{{ M.now }}</h2>
-    <ul>{% for x in D.now %}<li><a href="{{ x.url }}" rel="noopener" target="_blank">{{ x.name }} {{ icon('open-in-new') }}</a></li>{% endfor %}</ul>
+    <dl class="proj">{% for g in D.now %}<dt>{{ g.project }}</dt><dd>{% for x in g.links %}<a href="{{ x.url }}" rel="noopener" target="_blank">{{ x.name }} {{ icon('open-in-new') }}</a>{% if not loop.last %} · {% endif %}{% endfor %}</dd>{% endfor %}</dl>
     <h2>{{ M.photos }}</h2>
-    <div class="gallery" aria-label="{{ M.photos }}">
+    <div class="masonry" aria-label="{{ M.photos }}">
       {% for ph in D.photos %}<a href="{{ R }}img/{{ ph }}-1600.webp" class="gal"><img loading="lazy" src="{{ R }}img/{{ ph }}-800.webp" alt="tyle fernández – {{ loop.index }}"></a>{% endfor %}
     </div>
     <h2>{{ M.media }}</h2>
-    <ul>{% for x in D.media %}<li><a href="{{ x.url }}" rel="noopener" target="_blank">{{ x.name }} {{ icon('open-in-new') }}</a></li>{% endfor %}</ul>
+    <dl class="proj">{% for g in D.media %}<dt>{{ g.project }}</dt><dd>{% for x in g.links %}<a href="{{ x.url }}" rel="noopener" target="_blank">{{ x.name }} {{ icon('open-in-new') }}</a>{% if not loop.last %} · {% endif %}{% endfor %}</dd>{% endfor %}</dl>
     <h2>{{ M.archive }}</h2>
-    <ul>{% for x in D.archive %}<li><a href="{{ x.url }}" rel="noopener" target="_blank">{{ x.name }} {{ icon('open-in-new') }}</a></li>{% endfor %}</ul>
+    <dl class="proj">{% for g in D.archive %}<dt>{{ g.project }}</dt><dd>{% for x in g.links %}<a href="{{ x.url }}" rel="noopener" target="_blank">{{ x.name }} {{ icon('open-in-new') }}</a>{% if not loop.last %} · {% endif %}{% endfor %}</dd>{% endfor %}</dl>
     <h2>{{ M.support }}</h2>
     <p>{% for x in D.support %}<a href="{{ x.url }}" rel="noopener" target="_blank">{{ x.name }} {{ icon('open-in-new') }}</a>{% if not loop.last %} · {% endif %}{% endfor %}</p>
     <h2>{{ M.contact }}</h2>

@@ -771,3 +771,12 @@ html.a11y-motion .play-try{opacity:.6}
 .ws-dl{display:flex;flex-wrap:wrap;align-items:flex-start;gap:10px;margin:0 0 1em}
 .bio-mockup{margin:28px 0}.bio-mockup img{width:100%;height:auto;display:block}.bio-mockup figcaption{font-size:.9em;font-style:italic;margin-top:6px}
 .artist{scroll-margin-top:90px}
+
+/* tyle page */
+.masonry{columns:2 160px;column-gap:10px;margin:20px 0 8px}
+@media(min-width:700px){.masonry{columns:3 200px}}
+.masonry .gal{display:block;break-inside:avoid;margin:0 0 10px}
+.masonry .gal img{width:100%;height:auto;object-fit:contain;display:block}
+.proj{margin:12px 0 0}
+.proj dt{font-weight:700;margin-top:14px}
+.proj dd{margin:2px 0 0}
