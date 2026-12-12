@@ -439,6 +439,18 @@
    },
    "link_label": "ciafiligranes.net",
    "thumb": "taller-circo-20-1"
+  },
+  {
+   "id": "monica",
+   "title": "monica",
+   "items": [
+    "monica_dossier"
+   ],
+   "thumb": "hacer-visible-danza",
+   "link": {
+    "all": "https://imaginariodemonica.wordpress.com/"
+   },
+   "link_label": "imaginariodemonica.wordpress.com"
   }
  ],
  "press": {

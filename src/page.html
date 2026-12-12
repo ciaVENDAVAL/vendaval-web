@@ -433,7 +433,7 @@
   <div class="wrap">
     <h1>{{ t.downloads.title }}</h1>
     <p class="lead">{{ t.downloads.intro }}</p>
-    {% set ws_boxes = ['xanques', 'yiflauki', 'circ'] %}
+    {% set ws_boxes = ['xanques', 'yiflauki', 'circ', 'monica'] %}
     <h2 class="dl-group">{{ t.nav.shows }}</h2>
     <div class="downloads">{% for bx in download_boxes if bx.id not in ws_boxes %}{% include 'dlbox.html' %}{% endfor %}</div>
     <h2 class="dl-group">{{ t.nav.workshops }}</h2>
