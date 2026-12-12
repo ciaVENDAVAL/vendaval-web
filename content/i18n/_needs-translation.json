@@ -10,5 +10,17 @@
   ],
   "date": "2026-12-10",
   "text": "A brass band TAKES DIRECTIONS FROM the audience"
+ },
+ {
+  "file": "content/i18n/{lang}.json",
+  "key": "tyle.lead",
+  "langs": [
+   "de",
+   "fr",
+   "it",
+   "ja"
+  ],
+  "date": "2026-12-12",
+  "text": "Physical theatre: music, circus, sound and lighting. Artistic direction, production and distribution of Cia. VENDAVAL."
  }
 ]
