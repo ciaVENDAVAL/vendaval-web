@@ -215,6 +215,10 @@ def build_links():
     pages['monica'] = 'monica/'
     pages['artists'] = 'artists/'
     for a in data['artists']: pages['artists/' + a['id']] = f"artists/#{a['id']}"   # /artists/tyle -> /<lang>/artists/#tyle
+    for l in langs:   # /es/artists/tyle -> /es/artists/#tyle
+        for a in data['artists']:
+            d = OUT/l/'artists'/a['id']; d.mkdir(parents=True, exist_ok=True)
+            (d/'index.html').write_text(f'<!doctype html><meta charset="utf-8"><meta name="robots" content="noindex"><link rel="canonical" href="{SITE_URL}/{l}/artists/"><script>location.replace("../#{a["id"]}");</script><noscript><meta http-equiv="refresh" content="0; url=../#{a["id"]}"></noscript><a href="../#{a["id"]}">{a["name"]}</a>\n')
     codes = json.dumps(langs); dl = 'en'
     for name, target in pages.items():
         d = OUT/name
