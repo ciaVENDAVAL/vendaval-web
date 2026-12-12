@@ -10,7 +10,7 @@ Partim del cos per escoltar-nos, jugar sense judici i descobrir allò que normal
 
 ## Qui l'imparteix
 
-**Mónica Romero** (Madrid / Barcelona) és artista multidisciplinària: xanques, dansa, vestuari i arts manuals. Balla des dels 4 anys i s'ha format en dansa contemporània, contact improvisation, mim corporal i teatre físic, clown i teatre fòrum, a més de facilitació de processos grupals i comunicació no violenta.
+**Mónica Romero** (Madrid / Barcelona) és artista multidisciplinària: murals, retrat, vestuari, dansa i teatre físic, tallers de moviment i joc, i xanques. Balla des dels 4 anys i s'ha format en dansa contemporània, contact improvisation, mim corporal i teatre físic, clown i teatre fòrum, a més de facilitació de processos grupals i comunicació no violenta.
 
 Ha fet tallers al Festival Maxja (Sardenya), a Barcelona i a l'Espai Jove de La Floresta, i ha acompanyat processos comunitaris com un hort amb 60 famílies i murals a Barcelona i Lima. El 2025 va estrenar el seu primer solo, *Era una espiral*, dirigit per Ángela Palacios.
 

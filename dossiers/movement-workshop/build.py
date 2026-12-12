@@ -100,7 +100,7 @@ LANG = {
  'es': dict(out='MonicaRomero_Hacer-visible-lo-invisible_ES.pdf',
    kicker='TALLER · LABORATORIO', sub='Movimiento, juego y autoconocimiento a través del arte',
    keys=[('16+', 'Años'), ('2–4', 'Horas o más'), ('15', 'Participantes máx.'), ('0', 'Experiencia previa')],
-   foot=['CONTACTO', 'WHATSAPP', 'WEB'], who='Mónica Romero', title='Hacer visible lo invisible – Mónica Romero', t=('Hacer visible', 'lo invisible'), tags='CUERPO · MOVIMIENTO · JUEGO · ENCUENTRO', role='ARTISTA MULTIDISCIPLINAR'),
+   foot=['CONTACTO', 'WHATSAPP', 'WEB'], who='Mónica Romero', title='Hacer visible lo invisible – Mónica Romero', t=('Hacer visible', 'lo invisible'), tags='CUERPO · MOVIMIENTO · JUEGO · ENCUENTRO', role='ARTISTA MULTIDISCIPLINARIA'),
  'ca': dict(out='MonicaRomero_Fer-visible-linvisible_CA.pdf',
    kicker='TALLER · LABORATORI', sub="Moviment, joc i autoconeixement a través de l'art",
    keys=[('16+', 'Anys'), ('2–4', 'Hores o més'), ('15', 'Participants màx.'), ('0', 'Experiència prèvia')],

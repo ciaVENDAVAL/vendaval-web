@@ -10,7 +10,7 @@ We start from the body to listen to ourselves, play without judgement and discov
 
 ## Who leads it
 
-**Mónica Romero** (Madrid / Barcelona) is a multidisciplinary artist: stilts, dance, costume and crafts. She has danced since the age of 4 and trained in contemporary dance, contact improvisation, corporeal mime and physical theatre, clown and forum theatre, as well as group facilitation and nonviolent communication.
+**Mónica Romero** (Madrid / Barcelona) is a multidisciplinary artist: murals, portraits, costume, dance and physical theatre, movement and play workshops, and stilts. She has danced since the age of 4 and trained in contemporary dance, contact improvisation, corporeal mime and physical theatre, clown and forum theatre, as well as group facilitation and nonviolent communication.
 
 She has led workshops at the Maxja Festival (Sardinia), in Barcelona and at the Espai Jove in La Floresta, and has accompanied community projects such as a garden with 60 families and murals in Barcelona and Lima. In 2025 she premiered her first solo, *Era una espiral*, directed by Ángela Palacios.
 

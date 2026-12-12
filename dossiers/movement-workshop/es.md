@@ -10,7 +10,7 @@ Partimos del cuerpo para escucharnos, jugar sin juicio y descubrir lo que normal
 
 ## Quién lo imparte
 
-**Mónica Romero** (Madrid / Barcelona) es artista multidisciplinar: zancos, danza, vestuario y artes manuales. Baila desde los 4 años y se ha formado en danza contemporánea, contact improvisation, mimo corporal y teatro físico, clown y teatro foro, además de facilitación de procesos grupales y comunicación no violenta.
+**Mónica Romero** (Madrid / Barcelona) es artista multidisciplinaria: murales, retrato, vestuario, danza y teatro físico, talleres de movimiento y juego, y zancos. Baila desde los 4 años y se ha formado en danza contemporánea, contact improvisation, mimo corporal y teatro físico, clown y teatro foro, además de facilitación de procesos grupales y comunicación no violenta.
 
 Ha dado talleres en el Festival Maxja (Cerdeña), en Barcelona y en el Espai Jove de La Floresta, y ha acompañado procesos comunitarios como un huerto con 60 familias y murales en Barcelona y Lima. En 2025 estrenó su primer solo, *Era una espiral*, dirigido por Ángela Palacios.
 
