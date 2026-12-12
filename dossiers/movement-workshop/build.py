@@ -48,67 +48,93 @@ def mosaic(big, smalls, width=W, flip=False):
     colh = f'<div class="col" style="width:{w2:.2f}mm">{col}</div>'
     return f'<div class="row">{colh + bigh if flip else bigh + colh}</div>'
 
-COVER = 'hacer_visible_danza'
+COVER = 'monica_cover_danza'
 
+ARCS = TMP/'arcs.svg'
+ARCS.write_text('<svg xmlns="http://www.w3.org/2000/svg" width="210mm" height="297mm" viewBox="0 0 210 297"><g fill="none" stroke="#e3a08f" stroke-width="7"><path d="M-6 34 Q 4 10 36 -6"/><path d="M216 140 C 194 175, 194 255, 216 300"/></g></svg>')
 def css():
+    cw, ch = Image.open(prep(COVER)).size
+    cover_h = 210 * ch / cw
     return f"""
-@page {{ size: A4; margin: 16mm 18mm 24mm 18mm; background:#f7f0e6;
-  @bottom-center {{ content: element(foot); width: 210mm; }} }}
-@page :first {{ margin: 0; background:#160709; @bottom-center {{ content: none; }} }}
-:root {{ --wine:#7a1420; --gold:#d9a95b; --ink:#2a1215; --cream:#f7f0e6; }}
-body {{ font-family: "DM Sans"; font-size: 10pt; line-height: 1.5; color: var(--ink); margin:0; }}
-.foot {{ position: running(foot); background: var(--wine); color:var(--cream); font-size:7.5pt;
-  padding: 3.5mm 12mm; display:flex; font-size:7pt; justify-content: space-between; }}
-.foot b {{ color: var(--gold); font-weight:700; letter-spacing:.12em; display:block; font-size:6.5pt; }}
+@page {{ size: A4; margin: 22mm 22mm 24mm 22mm; background:#f6efe6 url('{ARCS.as_uri()}') no-repeat; background-size:210mm 297mm; background-position:-22mm -22mm;
+  @bottom-center {{ content: element(foot); width: 210mm; }}
+  @top-right {{ content: counter(page); font: 9pt "Crimson Text"; color:#c8705a; }} }}
+@page :first {{ margin: 0; background:#000; @bottom-center {{ content: none; }} @top-right {{ content: none; }} }}
+:root {{ --sal:#e3a08f; --ter:#c8705a; --ink:#2b2420; --cream:#f6efe6; --gold:#e1b06a; }}
+body {{ font-family: "DM Sans"; font-size: 9.5pt; line-height: 1.5; color: var(--ink); margin:0; }}
+.foot {{ position: running(foot); color:var(--ter); font-size:7pt; padding: 3mm 18mm; display:flex; justify-content: space-between; border-top:.3mm solid var(--sal); margin:0 18mm; padding:2.5mm 0; }}
+.foot b {{ color: var(--ink); font-weight:700; letter-spacing:.14em; display:block; font-size:6pt; }}
 .cover {{ height:297mm; position:relative; color:var(--cream); overflow:hidden; }}
-.cover img.photo {{ position:absolute; right:0; bottom:0; width:160mm; height:231.5mm; }}
-.blob {{ position:absolute; top:0; left:0; width:150mm; padding:16mm 14mm 14mm 16mm;
-  background: linear-gradient(180deg,#2a0a0e,#7a1420); border-bottom-right-radius:90mm; }}
-.kicker {{ font-size:8pt; font-weight:700; letter-spacing:.2em; margin-bottom:6mm; }}
-h1 {{ font-family:"Crimson Text"; font-weight:700; font-size:50pt; line-height:.95; margin:0; color:var(--cream); }}
+.cover img.photo {{ position:absolute; right:0; bottom:0; width:165mm; height:{165*ch/cw:.2f}mm; }}
+.cover .shade {{ display:none; }}
+.facts {{ margin-top:8mm; border-top:.3mm solid #6b4a40; padding-top:5mm; width:80mm; }}
+.facts b {{ display:block; color:var(--sal); font-size:7pt; letter-spacing:.24em; margin-top:4mm; }}
+.facts span {{ font-size:9pt; }}
+.coverbottom div {{ font-size:8.5pt; }}
+.arc {{ position:absolute; border:9mm solid var(--sal); border-radius:50%; opacity:.85; }}
+.blob {{ position:absolute; top:0; left:0; right:0; padding:18mm 18mm 0; }}
+.kicker {{ font-size:7.5pt; font-weight:700; letter-spacing:.24em; margin-bottom:7mm; }}
+h1 {{ font-family:"Crimson Text"; font-weight:700; font-size:58pt; line-height:.92; margin:0; color:var(--cream); }}
 h1 i {{ color:var(--gold); display:block; }}
-.sub {{ font-family:"Crimson Text"; font-style:italic; font-size:16pt; margin:4mm 0 3mm; }}
-.tags {{ color:var(--gold); font-size:7.5pt; font-weight:700; letter-spacing:.2em; }}
-.coverbottom {{ margin-top:7mm; }}
-.coverbottom .name {{ font-family:"Crimson Text"; font-size:15pt; font-style:italic; }}
-.coverbottom small {{ display:block; font-size:7pt; letter-spacing:.18em; font-weight:700; color:var(--gold); }}
-.keys {{ display:flex; gap:2mm; margin:0 0 6mm; }}
-.keys div {{ flex:1; text-align:center; padding:4mm 1mm; background:var(--wine); color:var(--cream); }}
-.keys div:nth-child(even) {{ background: var(--gold); color: var(--ink); }}
-.keys b {{ display:block; font-family:"Crimson Text"; font-weight:700; font-size:26pt; line-height:1.05; }}
-.keys span {{ font-size:7pt; font-weight:700; letter-spacing:.1em; text-transform:uppercase; }}
-.intro p {{ font-family:"Crimson Text"; font-size:14pt; line-height:1.35; }}
-h2 {{ font-family:"Crimson Text"; font-weight:700; font-size:24pt; line-height:1.1; color: var(--wine); margin: 7mm 0 2.5mm; }}
-h2.first {{ margin-top: 0; }}
-h3 {{ font-size:7.5pt; font-weight:700; letter-spacing:.2em; text-transform:uppercase; color: var(--wine);
-  border-bottom: .4mm solid var(--gold); display:inline-block; padding:0 0 .6mm; margin: 4mm 0 2mm; }}
+.sub {{ font-family:"Crimson Text"; font-style:italic; font-size:17pt; margin:5mm 0 3mm; }}
+.tags {{ color:var(--sal); font-size:7.5pt; font-weight:700; letter-spacing:.24em; }}
+.coverbottom {{ position:absolute; left:18mm; bottom:16mm; }}
+.coverbottom .name {{ font-family:"Crimson Text"; font-size:20pt; font-weight:700; }}
+.coverbottom small {{ display:block; font-size:7pt; letter-spacing:.2em; font-weight:700; color:var(--sal); }}
+.keys {{ display:flex; gap:0; margin:0 0 6mm; border-top:.3mm solid var(--sal); border-bottom:.3mm solid var(--sal); }}
+.keys div {{ flex:1; text-align:center; padding:3.5mm 1mm; }}
+.keys b {{ display:block; font-family:"Crimson Text"; font-weight:700; font-size:24pt; line-height:1.05; color:var(--ter); }}
+.keys span {{ font-size:6.5pt; font-weight:700; letter-spacing:.14em; text-transform:uppercase; }}
+.intro p {{ font-family:"Crimson Text"; font-style:italic; font-size:13.5pt; line-height:1.35; color:var(--ter); }}
+.intro p + p {{ font-style:normal; color:var(--ink); font-size:11.5pt; }}
+h2 {{ font-family:"Crimson Text"; font-weight:700; font-size:30pt; line-height:1.05; color: var(--ink); margin: 6mm 0 4mm; text-align:right; }}
+h3 {{ font-size:7pt; font-weight:700; letter-spacing:.24em; text-transform:uppercase; color: var(--ter); margin: 6mm 0 2mm; }}
 p {{ margin: 0 0 2.5mm; }}
-ul {{ margin: 0 0 2mm; padding-left: 5mm; }}
-li {{ margin-bottom: 1mm; }}
-li::marker {{ color: var(--gold); }}
+ul {{ margin: 0 0 2mm; padding-left: 0; list-style:none; }}
+li {{ margin-bottom: 1.6mm; }}
+li b {{ font-family:"Crimson Text"; font-size:11pt; }}
+.s0 ul {{ display:flex; flex-wrap:wrap; gap:3mm 6mm; }}
+.s0 ul li {{ width:80mm; font-family:"Crimson Text"; font-style:italic; font-size:11pt; color:var(--ink); }}
+.s0 ul li b {{ color:var(--ter); font-style:normal; font-size:14pt; margin-right:2mm; }}
+.s1 h3 + p {{ margin-bottom:1mm; }}
+.s1 ul li b {{ color:var(--ter); }}
+.s2 ul {{ columns:2; column-gap:6mm; font-size:8pt; width:110mm; }}
+.s2 ul li {{ break-inside:avoid; }}
+.s2 ul li b {{ font-size:10pt; display:block; }}
+.s3 ul li {{ padding:2mm 0; border-bottom:.3mm solid var(--sal); }}
+.s3 ul li b {{ color:var(--ter); }}
+blockquote {{ font-family:"Crimson Text"; font-style:italic; font-size:13pt; color:var(--ter); margin:5mm 0; padding:0; }}
+.s3 > p:last-child, .closing {{ font-family:"Crimson Text"; font-style:italic; font-size:14pt; margin-top:6mm; }}
 .row {{ display:flex; gap:{GAP}mm; margin: 4mm 0 0; }}
 .row img {{ display:block; }}
 .keep {{ break-inside: avoid; }}
 .newpage {{ break-before: page; }}
-.contact {{ background: linear-gradient(135deg,#2a0a0e,#7a1420); color:var(--cream); padding:7mm 8mm; margin-top:4mm; border-top-left-radius:20mm; }}
-.contact p:first-child {{ font-family:"Crimson Text"; font-style:italic; }}
 a {{ color: inherit; text-decoration: none; }}
-p a, li a {{ color: var(--wine); border-bottom: .3mm solid var(--gold); }}
+img.round {{ float:right; width:38mm; height:38mm; border-radius:50%; border:.6mm solid var(--ter); padding:0; margin:0 0 3mm 4mm; }}
+.era {{ float:right; width:52mm; margin:0 0 3mm 5mm; }}
+.era img {{ width:52mm; display:block; }}
+.era p {{ font-size:7pt; margin:1mm 0 0; }}
+.s3 ul {{ display:flex; flex-wrap:wrap; gap:0 6mm; }}
+.s3 ul li {{ width:52mm; border-bottom:none; border-top:.3mm solid var(--sal); padding:2.5mm 0; font-size:8.5pt; }}
+.s3 ul li b {{ display:block; font-family:'DM Sans'; font-size:6.5pt; letter-spacing:.22em; text-transform:uppercase; }}
+p a, li a {{ color: var(--ter); border-bottom: .3mm solid var(--sal); }}
+.contactbox {{ margin-top:8mm; padding-top:4mm; border-top:.3mm solid var(--sal); }}
+.contactbox .name {{ font-family:"Crimson Text"; font-weight:700; font-size:16pt; }}
 """
 
 LANG = {
  'es': dict(out='MonicaRomero_Hacer-visible-lo-invisible_ES.pdf',
-   kicker='TALLER · LABORATORIO', sub='Movimiento, juego y autoconocimiento a través del arte',
-   keys=[('16+', 'Años'), ('2–4', 'Horas o más'), ('15', 'Participantes máx.'), ('0', 'Experiencia previa')],
-   foot=['CONTACTO', 'WHATSAPP', 'WEB'], who='Mónica Romero', title='Hacer visible lo invisible – Mónica Romero', t=('Hacer visible', 'lo invisible'), tags='CUERPO · MOVIMIENTO · JUEGO · ENCUENTRO', role='ARTISTA MULTIDISCIPLINARIA'),
+   kicker='PROPUESTA DE TALLER · LA FLORESTA / SANT CUGAT DEL VALLÈS', sub='Un laboratorio de movimiento, juego y autoconocimiento a través del arte',
+   keys=[('16+', 'Años'), ('2 h', 'a ciclo de 4'), ('15', 'Participantes máx.'), ('0', 'Experiencia previa')],
+   foot=['CONTACTO', 'TEL.', 'WEB'], who='Mónica Romero', facts='<b>FORMATO</b><span>De 2 horas a un ciclo de 4 talleres</span><b>GRUPO</b><span>Plazas limitadas (hasta 15)<br>Sin experiencia previa</span><b>LENGUAJES</b><span>Danza · teatro físico<br>juego · dibujo · masaje</span>', title='Hacer visible lo invisible – Mónica Romero', t=('Hacer visible', 'lo invisible'), tags='CUERPO · MOVIMIENTO · JUEGO · ENCUENTRO', role='ARTISTA MULTIDISCIPLINARIA'),
  'ca': dict(out='MonicaRomero_Fer-visible-linvisible_CA.pdf',
-   kicker='TALLER · LABORATORI', sub="Moviment, joc i autoconeixement a través de l'art",
-   keys=[('16+', 'Anys'), ('2–4', 'Hores o més'), ('15', 'Participants màx.'), ('0', 'Experiència prèvia')],
-   foot=['CONTACTE', 'WHATSAPP', 'WEB'], who='Mónica Romero', title="Fer visible l'invisible – Mónica Romero", t=('Fer visible', "l'invisible"), tags='COS · MOVIMENT · JOC · TROBADA', role='ARTISTA MULTIDISCIPLINÀRIA'),
+   kicker='PROPOSTA DE TALLER · LA FLORESTA / SANT CUGAT DEL VALLÈS', sub="Un laboratori de moviment, joc i autoconeixement a través de l'art", facts='<b>FORMAT</b><span>De 2 hores a un cicle de 4 tallers</span><b>GRUP</b><span>Places limitades (fins a 15)<br>Sense experiència prèvia</span><b>LLENGUATGES</b><span>Dansa · teatre físic<br>joc · dibuix · massatge</span>',
+   keys=[('16+', 'Anys'), ('2 h', 'a cicle de 4'), ('15', 'Participants màx.'), ('0', 'Experiència prèvia')],
+   foot=['CONTACTE', 'TEL.', 'WEB'], who='Mónica Romero', title="Fer visible l'invisible – Mónica Romero", t=('Fer visible', "l'invisible"), tags='COS · MOVIMENT · JOC · TROBADA', role='ARTISTA MULTIDISCIPLINÀRIA'),
  'en': dict(out='MonicaRomero_Making-the-invisible-visible_EN.pdf',
-   kicker='WORKSHOP · LAB', sub='Movement, play and self-discovery through art',
-   keys=[('16+', 'Ages'), ('2–4', 'Hours or more'), ('15', 'Participants max.'), ('0', 'Experience needed')],
-   foot=['CONTACT', 'WHATSAPP', 'WEB'], who='Mónica Romero', title='Making the invisible visible – Mónica Romero', t=('Making the', 'invisible visible'), tags='BODY · MOVEMENT · PLAY · ENCOUNTER', role='MULTIDISCIPLINARY ARTIST'),
+   kicker='WORKSHOP PROPOSAL · LA FLORESTA / SANT CUGAT DEL VALLÈS', sub='A lab of movement, play and self-discovery through art', facts='<b>FORMAT</b><span>From 2 hours to a series of 4 workshops</span><b>GROUP</b><span>Limited places (up to 15)<br>No experience needed</span><b>LANGUAGES</b><span>Dance · physical theatre<br>play · drawing · massage</span>',
+   keys=[('16+', 'Ages'), ('2 h', 'to 4-session series'), ('15', 'Participants max.'), ('0', 'Experience needed')],
+   foot=['CONTACT', 'TEL.', 'WEB'], who='Mónica Romero', title='Making the invisible visible – Mónica Romero', t=('Making the', 'invisible visible'), tags='BODY · MOVEMENT · PLAY · ENCOUNTER', role='MULTIDISCIPLINARY ARTIST'),
 }
 
 def inline(t):
@@ -130,12 +156,13 @@ def blocks(lines):
         flush()
         if not l: continue
         if l.startswith('### '): out.append(f'<h3>{inline(l[4:])}</h3>')
+        elif l.startswith('> '): out.append(f'<blockquote>{inline(l[2:])}</blockquote>')
         else: out.append(f'<p>{inline(l)}</p>')
     flush()
     return '\n'.join(out)
 
-def after(code): return {3: row(['taller_hacer_visible_1'], 130)}
-NEWPAGE = set()
+def after(code): return {0: row(['monica_danza_bosque_1', 'monica_danza_bosque_2'], 135), 1: row(['taller_hacer_visible_1', 'taller_hacer_visible_2'], 166), 3: row(['hacer_visible_danza', 'monica_escena_1'])}
+NEWPAGE = {1, 2, 3}
 
 def build(code):
     L = LANG[code]
@@ -151,7 +178,7 @@ def build(code):
     title_html = f'{t1}<i>{t2}</i>'
     keys = ''.join(f'<div><b>{a}</b><span>{b}</span></div>' for a, b in L['keys'])
     f = L['foot']
-    foot = f"""<div class="foot"><div><b>{f[0]}</b>{L['who']}</div><div><b>{f[1]}</b><a href="https://wa.me/34695672908">+34 695 672 908</a></div><div><b>EMAIL</b><a href="mailto:imaginariodemonica@gmail.com">imaginariodemonica@gmail.com</a></div><div><b>{f[2]}</b><a href="https://imaginariodemonica.wordpress.com/">imaginariodemonica.wordpress.com</a></div><div><b>INSTAGRAM</b><a href="https://www.instagram.com/imaginariodemonica">@imaginariodemonica</a></div></div>"""
+    foot = f"""<div class="foot"><div><b>{f[0]}</b>{L['who']}</div><div><b>{f[1]}</b><a href="tel:+34695672908">+34 695 672 908</a></div><div><b>EMAIL</b><a href="mailto:imaginariodemonica@gmail.com">imaginariodemonica@gmail.com</a></div><div><b>{f[2]}</b><a href="https://imaginariodemonica.wordpress.com/">imaginariodemonica.wordpress.com</a></div><div><b>INSTAGRAM</b><a href="https://www.instagram.com/imaginariodemonica">@imaginariodemonica</a></div></div>"""
     last_photos = ''
     A = after(code)
     body = []
@@ -166,11 +193,19 @@ def build(code):
             continue
         cls = 'newpage' if i in NEWPAGE else ('keep' if i == 3 else '')
         h2c = ' class="first"' if i in NEWPAGE else ''
-        body.append(f'<div class="{cls}"><h2{h2c}>{inline(title)}</h2>\n{blocks(rest)}\n<div class="keep">{A.get(i, "")}</div></div>')
+        cls += f' s{i}'
+        pre = f'<img class="round" src="{prep("monica_retrato").as_uri()}">' if i == 2 else ''
+        bl = blocks(rest)
+        if i == 2:
+            era = f'<div class="era"><img src="{prep("era_una_espiral").as_uri()}"><p><i><b>Era una espiral</b></i> · 2025 · Ángela Palacios</p></div>'
+            bl = bl.replace('<h3>', '<div style="clear:both"></div>' + era + '<h3>', 1)
+        if i in (2, 3): bl = bl.replace('</b>: ', '</b> ')
+        body.append(f'<div class="{cls}">{pre}<h2{h2c}>{inline(title)}</h2>\n{bl}\n<div class="keep">{A.get(i, "")}</div></div>')
     html = f"""<!doctype html><html lang="{code}"><head><meta charset="utf-8"><title>{L['title']}</title><style>{css()}</style></head><body>
 {foot}
-<div class="cover"><img class="photo" src="{prep(COVER).as_uri()}">
-<div class="blob"><div class="kicker">{L['kicker']}</div><h1>{title_html}</h1><div class="sub">{L['sub']}</div><div class="tags">{L['tags']}</div><div class="coverbottom"><div class="name">Mónica Romero</div><small>{L['role']}</small></div></div></div>
+<div class="cover"><img class="photo" src="{prep(COVER).as_uri()}"><div class="shade"></div><div class="arc" style="width:150mm;height:150mm;right:-70mm;bottom:-60mm"></div>
+<div class="blob"><div class="kicker">{L['kicker']}</div><h1>{title_html}</h1><div class="sub">{L['sub']}</div><div class="tags">{L['tags']}</div><div class="facts">{L['facts']}</div></div>
+<div class="coverbottom"><div class="name">Mónica Romero</div><div><a href="tel:+34695672908">Tel. +34 695 672 908</a><br><a href="mailto:imaginariodemonica@gmail.com">imaginariodemonica@gmail.com</a><br><a href="https://imaginariodemonica.wordpress.com/">imaginariodemonica.wordpress.com</a></div></div></div>
 <div class="newpage"><div class="keys">{keys}</div><div class="intro">{''.join(f'<p>{inline(p)}</p>' for p in intro)}</div></div>
 {''.join(body)}
 </body></html>"""
