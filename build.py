@@ -212,6 +212,7 @@ def build_links():
     pages['workshops'] = 'workshops/'
     for alias in ('tallers', 'talleres'): pages[alias] = 'workshops/'  # same as /workshops/ (visitor's language)
     for g in data['workshop_groups']: pages[g['id']] = f"workshops/#ws-{g['id']}"
+    pages['monica'] = 'monica/'
     codes = json.dumps(langs); dl = 'en'
     for name, target in pages.items():
         d = OUT/name
@@ -291,6 +292,7 @@ def render():
         for s in shows:
             st = t['show'][s['id']]
             pages.append((s['slug'] + '/', 'show', {'s': s, 'page_title': st['name'], 'page_desc': short_desc(re.sub('<[^>]+>', '', st['text'][0])), 'og_image': 'og/photo-' + s['cover'] + '.jpg'}))
+        pages.append(('monica/', 'monica', {'page_title': 'Mónica Romero', 'page_desc': t['monica']['lead'], 'og_image': 'og/photo-' + data['monica']['photo'] + '.jpg'}))
         for k in ('workshops', 'agenda', 'artists', 'downloads', 'crew', 'play'):
             og = ('og/photo-' + data['workshop_groups'][0]['photo'] + '.jpg') if k == 'workshops' else f'og/{lang}-{"crew" if k == "play" else k}.jpg'
             pages.append((k + '/', k, {'page_title': t['nav'][k], 'page_desc': t['meta'].get('pages', {}).get(k), 'og_image': og}))

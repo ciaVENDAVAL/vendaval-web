@@ -289,6 +289,19 @@
     "text": [
      "Alián Rodrigues, músic de VENDAVAL, construeix i restaura instruments de vent, des de didgeridoos fins a flautes, molts amb materials reciclats. Al seu taller, qui hi participa toca aquests instruments, aprèn respiració circular i experimenta amb el so i el ritme a través de jocs musicals. Amb els senyals de mà de VENDAVAL, el grup també aprèn a dirigir una banda en directe, i qualsevol persona pot agafar la batuta."
     ]
+   },
+   "movement": {
+    "title": "Moviment i joc",
+    "items": [
+     "Fer visible l'invisible",
+     "Dansa",
+     "Teatre físic",
+     "Joc"
+    ],
+    "text": [
+     "Un laboratori de moviment, joc i autoconeixement a través de l'art, guiat per Mónica Romero. Amb moviment, dansa, dibuix, massatge, teatre físic i joc explorem l'escolta d'una mateixa, l'espontaneïtat sense judici, el mirar i ser mirada, i l'escolta en grup. El contacte físic és sempre opcional."
+    ],
+    "after": "Per a persones adultes, sense experiència prèvia, fins a 15 participants. De 2 hores a mig dia o un cicle de sessions, adaptat al temps i a l'espai de cada lloc."
    }
   },
   "ask": "Demana'ls aquí.",
@@ -340,6 +353,10 @@
    "facu": {
     "origin": "Argentina / Espanya",
     "roles": "Bateria, percussió, violí"
+   },
+   "monica": {
+    "origin": "Madrid / Barcelona",
+    "roles": "Xanques, dansa, vestuari, arts manuals"
    }
   },
   "link_by_gender": {
@@ -579,5 +596,32 @@
    }
   ],
   "more": "Dossiers, riders i fotos de premsa"
+ },
+ "monica": {
+  "title": "Mónica Romero",
+  "lead": "Artista multidisciplinària: xanques, dansa, vestuari i arts manuals.",
+  "text": [
+   "Balla des dels 4 anys i s'ha format en dansa contemporània, contact improvisation, mim corporal i teatre físic, clown i teatre fòrum, a més de facilitació de processos grupals i comunicació no violenta.",
+   "Ha fet tallers de massatge i moviment al Festival Maxja (Sardenya), de dansa i moviment conscient a Barcelona, i de teatre i joc a l'Espai Jove de La Floresta. Ha acompanyat processos comunitaris com un hort amb 60 famílies i murals a Barcelona i Lima.",
+   "El 2025 va estrenar el seu primer solo, «Era una espiral», dirigit per Ángela Palacios. Amb Imaginario de Mónica crea vestuari per a la cia. VENDAVAL."
+  ],
+  "ws": "El seu taller: Fer visible l'invisible",
+  "cal": "Properes i últimes dates",
+  "web": "La seva web",
+  "photo": "Foto: autoretrat",
+  "months": [
+   "gen",
+   "febr",
+   "març",
+   "abr",
+   "maig",
+   "juny",
+   "jul",
+   "ag",
+   "set",
+   "oct",
+   "nov",
+   "des"
+  ]
  }
 }

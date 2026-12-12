@@ -289,6 +289,19 @@
     "text": [
      "Alián Rodrigues, músico de VENDAVAL, construye y restaura instrumentos de viento, desde didgeridoos hasta flautas, muchos con materiales reciclados. En su taller, quienes participan tocan estos instrumentos, aprenden respiración circular y experimentan con el sonido y el ritmo a través de juegos musicales. Con las señas de mano de VENDAVAL, el grupo también aprende a dirigir una banda en directo, y cualquier persona puede tomar la batuta."
     ]
+   },
+   "movement": {
+    "title": "Movimiento y juego",
+    "items": [
+     "Hacer visible lo invisible",
+     "Danza",
+     "Teatro físico",
+     "Juego"
+    ],
+    "text": [
+     "Un laboratorio de movimiento, juego y autoconocimiento a través del arte, guiado por Mónica Romero. Con movimiento, danza, dibujo, masaje, teatro físico y juego exploramos la escucha de una misma, la espontaneidad sin juicio, el mirar y ser mirada, y la escucha en el grupo. El contacto físico es siempre opcional."
+    ],
+    "after": "Para personas adultas, sin experiencia previa, hasta 15 participantes. De 2 horas a medio día o un ciclo de sesiones, adaptado al tiempo y al espacio de cada lugar."
    }
   },
   "ask": "Pídelos aquí.",
@@ -340,6 +353,10 @@
    "facu": {
     "origin": "Argentina / España",
     "roles": "Batería, percusión, violín"
+   },
+   "monica": {
+    "origin": "Madrid / Barcelona",
+    "roles": "Zancos, danza, vestuario, artes manuales"
    }
   },
   "link_by_gender": {
@@ -579,5 +596,32 @@
    }
   ],
   "more": "Dossiers, riders y fotos de prensa"
+ },
+ "monica": {
+  "title": "Mónica Romero",
+  "lead": "Artista multidisciplinar: zancos, danza, vestuario y artes manuales.",
+  "text": [
+   "Baila desde los 4 años y se ha formado en danza contemporánea, contact improvisation, mimo corporal y teatro físico, clown y teatro foro, además de facilitación de procesos grupales y comunicación no violenta.",
+   "Ha dado talleres de masaje y movimiento en el Festival Maxja (Cerdeña), de danza y movimiento consciente en Barcelona, y de teatro y juego en el Espai Jove de La Floresta. Ha acompañado procesos comunitarios como un huerto con 60 familias y murales en Barcelona y Lima.",
+   "En 2025 estrenó su primer solo, «Era una espiral», dirigido por Ángela Palacios. Con Imaginario de Mónica crea vestuario para la cia. VENDAVAL."
+  ],
+  "ws": "Su taller: Hacer visible lo invisible",
+  "cal": "Próximas y últimas fechas",
+  "web": "Su web",
+  "photo": "Foto: autorretrato",
+  "months": [
+   "ene",
+   "feb",
+   "mar",
+   "abr",
+   "may",
+   "jun",
+   "jul",
+   "ago",
+   "sep",
+   "oct",
+   "nov",
+   "dic"
+  ]
  }
 }

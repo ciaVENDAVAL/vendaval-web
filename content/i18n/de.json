@@ -289,6 +289,19 @@
     "text": [
      "Alián Rodrigues, Musiker bei VENDAVAL, baut und restauriert Blasinstrumente, vom Didgeridoo bis zur Flöte, viele davon aus Recyclingmaterial. In seinem Workshop spielen die Teilnehmenden diese Instrumente, lernen Zirkularatmung und experimentieren in musikalischen Spielen mit Klang und Rhythmus. Mit den Handzeichen von VENDAVAL lernt die Gruppe außerdem, eine Band live zu dirigieren – und alle können die Leitung übernehmen."
     ]
+   },
+   "movement": {
+    "title": "Movement and play",
+    "items": [
+     "Making the invisible visible",
+     "Dance",
+     "Physical theatre",
+     "Play"
+    ],
+    "text": [
+     "A lab of movement, play and self-discovery through art, led by Mónica Romero. Through movement, dance, drawing, massage, physical theatre and play we explore listening to yourself, spontaneity without judgement, looking and being looked at, and listening as a group. Physical contact is always optional."
+    ],
+    "after": "For adults, no experience needed, up to 15 participants. From 2 hours to a half day or a series of sessions, adapted to each venue's time and space."
    }
   },
   "ask": "Hier anfragen.",
@@ -340,6 +353,10 @@
    "facu": {
     "origin": "Argentinien / Spanien",
     "roles": "Schlagzeug, Percussion, Geige"
+   },
+   "monica": {
+    "origin": "Madrid / Barcelona",
+    "roles": "Stelzen, Tanz, Kostüm, Handwerk"
    }
   },
   "link_by_gender": {
@@ -579,5 +596,32 @@
    }
   ],
   "more": "Dossiers, Rider und Pressefotos"
+ },
+ "monica": {
+  "title": "Mónica Romero",
+  "lead": "Multidisciplinary artist: stilts, dance, costume and crafts.",
+  "text": [
+   "She has danced since the age of 4 and trained in contemporary dance, contact improvisation, corporeal mime and physical theatre, clown and forum theatre, as well as group facilitation and nonviolent communication.",
+   "She has led massage and movement workshops at the Maxja Festival (Sardinia), dance and conscious movement in Barcelona, and theatre and play at the Espai Jove in La Floresta. She has accompanied community projects such as a garden with 60 families and murals in Barcelona and Lima.",
+   "In 2025 she premiered her first solo, 'Era una espiral', directed by Ángela Palacios. As Imaginario de Mónica she makes costumes for Cia. VENDAVAL."
+  ],
+  "ws": "Her workshop: Making the invisible visible",
+  "cal": "Upcoming and recent dates",
+  "web": "Her website",
+  "photo": "Photo: self-portrait",
+  "months": [
+   "Jan",
+   "Feb",
+   "Mar",
+   "Apr",
+   "May",
+   "Jun",
+   "Jul",
+   "Aug",
+   "Sep",
+   "Oct",
+   "Nov",
+   "Dec"
+  ]
  }
 }

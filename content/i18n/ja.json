@@ -289,6 +289,19 @@
     "text": [
      "VENDAVAL のミュージシャン Alián Rodrigues は、ディジュリドゥからフルートまで、管楽器を製作・修復しています。その多くはリサイクル素材から作られています。ワークショップでは、これらの楽器を演奏し、循環呼吸を学び、音楽ゲームを通して音とリズムを体験します。さらに VENDAVAL のハンドサインを使って、バンドをその場で指揮する方法も学びます。誰でも指揮者になれます。"
     ]
+   },
+   "movement": {
+    "title": "Movement and play",
+    "items": [
+     "Making the invisible visible",
+     "Dance",
+     "Physical theatre",
+     "Play"
+    ],
+    "text": [
+     "A lab of movement, play and self-discovery through art, led by Mónica Romero. Through movement, dance, drawing, massage, physical theatre and play we explore listening to yourself, spontaneity without judgement, looking and being looked at, and listening as a group. Physical contact is always optional."
+    ],
+    "after": "For adults, no experience needed, up to 15 participants. From 2 hours to a half day or a series of sessions, adapted to each venue's time and space."
    }
   },
   "ask": "こちらからご請求ください。",
@@ -340,6 +353,10 @@
    "facu": {
     "origin": "アルゼンチン / スペイン",
     "roles": "ドラム、パーカッション、バイオリン"
+   },
+   "monica": {
+    "origin": "Madrid / Barcelona",
+    "roles": "竹馬、ダンス、衣装、手仕事"
    }
   },
   "link_by_gender": {
@@ -579,5 +596,32 @@
    }
   ],
   "more": "資料・テクニカルライダー・報道用写真"
+ },
+ "monica": {
+  "title": "Mónica Romero",
+  "lead": "Multidisciplinary artist: stilts, dance, costume and crafts.",
+  "text": [
+   "She has danced since the age of 4 and trained in contemporary dance, contact improvisation, corporeal mime and physical theatre, clown and forum theatre, as well as group facilitation and nonviolent communication.",
+   "She has led massage and movement workshops at the Maxja Festival (Sardinia), dance and conscious movement in Barcelona, and theatre and play at the Espai Jove in La Floresta. She has accompanied community projects such as a garden with 60 families and murals in Barcelona and Lima.",
+   "In 2025 she premiered her first solo, 'Era una espiral', directed by Ángela Palacios. As Imaginario de Mónica she makes costumes for Cia. VENDAVAL."
+  ],
+  "ws": "Her workshop: Making the invisible visible",
+  "cal": "Upcoming and recent dates",
+  "web": "Her website",
+  "photo": "Photo: self-portrait",
+  "months": [
+   "Jan",
+   "Feb",
+   "Mar",
+   "Apr",
+   "May",
+   "Jun",
+   "Jul",
+   "Aug",
+   "Sep",
+   "Oct",
+   "Nov",
+   "Dec"
+  ]
  }
 }

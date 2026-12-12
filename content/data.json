@@ -360,6 +360,16 @@
     "it": "pdf/VENDAVAL_Stilts-Workshops_IT_easy-read_2026-10.pdf",
     "ja": "pdf/VENDAVAL_Stilts-Workshops_JA_easy-read_2026-10.pdf"
    }
+  },
+  "monica_dossier": {
+   "show": "monica",
+   "kind": "workshop",
+   "short": "hacer-visible",
+   "files": {
+    "es": "pdf/MonicaRomero_Hacer-visible-lo-invisible_ES.pdf",
+    "ca": "pdf/MonicaRomero_Fer-visible-linvisible_CA.pdf",
+    "en": "pdf/MonicaRomero_Making-the-invisible-visible_EN.pdf"
+   }
   }
  },
  "download_boxes": [
@@ -878,6 +888,12 @@
      "url": "https://lasenyal.com"
     }
    ]
+  },
+  {
+   "id": "monica",
+   "name": "Mónica Romero",
+   "photo": "portrait-9-monica",
+   "link": "../monica/"
   }
  ],
  "artist_gender": {
@@ -888,7 +904,8 @@
   "juan": "m",
   "stefano": "m",
   "lucas": "m",
-  "facu": "m"
+  "facu": "m",
+  "monica": "f"
  },
  "substitutes": [],
  "workshop_groups": [
@@ -943,6 +960,21 @@
    "gallery": [
     "talleres-9-musica",
     "talleres-3"
+   ]
+  },
+  {
+   "id": "movement",
+   "kind": "circus",
+   "photo": "hacer-visible-danza",
+   "by": "Mónica Romero",
+   "url": {
+    "all": "../monica/"
+   },
+   "dossier": "monica_dossier",
+   "gallery": [
+    "taller-hacer-visible-1",
+    "taller-hacer-visible-2",
+    "poster-hacer-visible-2026-11"
    ]
   }
  ],
@@ -1062,5 +1094,24 @@
   "Sommerwerft": "https://sommerwerft.de",
   "Fira del Vapor": "https://www.firadelvapor.cat/",
   "La Senyal": "https://lasenyal.com"
+ },
+ "monica": {
+  "photo": "portrait-9-monica",
+  "web": "https://imaginariodemonica.wordpress.com/",
+  "instagram": "https://www.instagram.com/imaginariodemonica",
+  "whatsapp": "https://wa.me/34695672908",
+  "email": "imaginariodemonica@gmail.com",
+  "dates": [
+   {
+    "date": "2026-11-15",
+    "time": "10:30–14:30",
+    "place": "Sala Curious Garden, La Floresta"
+   },
+   {
+    "date": "2026-12-13",
+    "time": "10:30–14:30",
+    "place": "Sala Curious Garden, La Floresta"
+   }
+  ]
  }
 }

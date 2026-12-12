@@ -256,13 +256,14 @@
   {% for g in workshop_groups %}{% set tg = t.workshops.groups[g.id] %}
   <article class="ws-block ws-{{ g.kind }}" id="ws-{{ g.id }}">
     <div class="wrap ws-block-head">
-      <p class="sub-title"><a href="{{ g.url_l }}" rel="noopener" target="_blank">{{ g.by }}</a></p>
+      <p class="sub-title"><a href="{{ g.url_l }}"{% if not g.url_l.startswith('../') %} rel="noopener" target="_blank"{% endif %}>{{ g.by }}</a></p>
       <h2>{{ tg.title }}</h2>
       <p class="ws-items">{{ tg['items']|join(' · ') }}</p>
       {% if tg.text or tg.points %}<div class="ws-text">
         {% for p in tg.text or [] %}<p>{{ p }}</p>{% endfor %}
         {% if tg.points %}{% if g.id == 'stilts' %}<ol>{% else %}<ul>{% endif %}{% for pt in tg.points %}<li><strong>{{ pt.label }}</strong> {{ pt.text }}</li>{% endfor %}{% if g.id == 'stilts' %}</ol>{% else %}</ul>{% endif %}{% endif %}
         {% if tg.after %}<p>{{ tg.after }}</p>{% endif %}
+        {% if g.id == 'movement' %}<h3>{{ t.monica.cal }}</h3>{% set M = t.monica %}<ul class="mini-cal">{% for e in monica.dates %}{% set dd = e.date.split('-') %}<li><strong>{{ dd[2]|int }} {{ M.months[dd[1]|int - 1] }} {{ dd[0] }}</strong> · {{ e.time }} · {{ e.place }}</li>{% endfor %}</ul><p><a href="../monica/">Mónica Romero →</a></p>{% endif %}
       </div>{% endif %}
       {% if g.dossier %}{% set f = dlfile(g.dossier) %}<p><a class="btn btn-small" href="{{ R }}{{ f.url }}" download>{{ icon('download') }} {{ t.downloads.kinds.workshop }} <small>{{ i18n[f.lang].lang_name }}</small></a></p>{% endif %}
     </div>
@@ -286,6 +287,19 @@
   </div>
 </section>
 
+{% elif page == 'monica' %}{% set M = t.monica %}
+<section class="sec cream">
+  <div class="wrap bio">
+    <h1>{{ M.title }}</h1>
+    <p class="lead">{{ M.lead }}</p>
+    <figure class="bio-photo"><img src="{{ R }}img/{{ monica.photo }}-1600.webp" alt="Mónica Romero" style="width:100%;max-width:560px;height:auto"><figcaption><small>{{ M.photo }}</small></figcaption></figure>
+    {% for p in M.text %}<p>{{ p }}</p>{% endfor %}
+    <p><a class="btn btn-small" href="{{ H }}workshops/#ws-movement">{{ M.ws }}</a></p>
+    <h2>{{ M.cal }}</h2>
+    {% set M = t.monica %}<ul class="mini-cal">{% for e in monica.dates %}{% set dd = e.date.split('-') %}<li><strong>{{ dd[2]|int }} {{ M.months[dd[1]|int - 1] }} {{ dd[0] }}</strong> · {{ e.time }} · {{ e.place }}</li>{% endfor %}</ul>
+    <p class="bio-links"><a href="{{ monica.web }}" rel="noopener" target="_blank">{{ M.web }} {{ icon('open-in-new') }}</a> · <a href="{{ monica.instagram }}" rel="noopener" target="_blank">Instagram</a> · <a href="{{ monica.whatsapp }}" rel="noopener" target="_blank">WhatsApp</a> · <a href="mailto:{{ monica.email }}">{{ monica.email }}</a></p>
+  </div>
+</section>
 {% elif page == 'artists' %}
 <section class="sec cream">
   <div class="wrap">
@@ -294,12 +308,12 @@
     <ul class="artists">
       {% for a in artists %}{% set p = t.artists.people[a.id] %}
       <li class="artist">
-        <img loading="lazy" src="{{ R }}img/{{ a.photo }}-800.webp" alt="{{ a.name }}" width="400" height="533">
+        <img loading="lazy" src="{{ R }}img/{{ a.photo }}-800.webp" alt="{{ a.name }}" width="400" height="533"{% if a.id == 'monica' %} style="object-fit:contain"{% endif %}>
         <h2>{{ a.name }}</h2>
         <p class="origin">{{ p.origin }}</p>
         <p>{{ p.roles }}</p>
         {% if a.bands %}<p class="artist-band">{{ t.artists.also }} {% for bd in a.bands %}<a href="{{ bd.url }}" rel="noopener" target="_blank">{{ bd.name }}</a>{% if not loop.last %}, {% endif %}{% endfor %}</p>{% endif %}
-        {% if a.link %}<a href="{{ a.link }}" rel="noopener" target="_blank">{{ t.artists.link_by_gender[artist_gender.get(a.id, 'x')] }} {{ icon('open-in-new') }}</a>{% endif %}
+        {% if a.link and a.link.startswith('../') %}<a href="{{ a.link }}">{{ t.artists.link_by_gender[artist_gender.get(a.id, 'x')] }} →</a>{% elif a.link %}<a href="{{ a.link }}" rel="noopener" target="_blank">{{ t.artists.link_by_gender[artist_gender.get(a.id, 'x')] }} {{ icon('open-in-new') }}</a>{% endif %}
       </li>
       {% endfor %}
     </ul>

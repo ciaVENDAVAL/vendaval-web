@@ -95,6 +95,10 @@ https://vendaval.cat/dossier/stilts-easy/fr
 https://vendaval.cat/dossier/stilts-easy/it
 https://vendaval.cat/dossier/stilts-easy/ja
 https://vendaval.cat/dossier/stilts-easy  (opens in the reader's language)
+https://vendaval.cat/dossier/hacer-visible/es
+https://vendaval.cat/dossier/hacer-visible/ca
+https://vendaval.cat/dossier/hacer-visible/en
+https://vendaval.cat/dossier/hacer-visible  (opens in the reader's language)
 https://vendaval.cat/brass  (opens /<lang>/brass/ in the reader's language; pt/gl/eu → es, oc → ca, else en)
 https://vendaval.cat/imaginary-friend  (opens /<lang>/imaginary-friend/ in the reader's language; pt/gl/eu → es, oc → ca, else en)
 https://vendaval.cat/el-joc-etern  (opens /<lang>/el-joc-etern/ in the reader's language; pt/gl/eu → es, oc → ca, else en)
@@ -105,3 +109,5 @@ https://vendaval.cat/talleres  (opens /<lang>/workshops/ in the reader's languag
 https://vendaval.cat/stilts  (opens /<lang>/workshops/#ws-stilts in the reader's language; pt/gl/eu → es, oc → ca, else en)
 https://vendaval.cat/circus  (opens /<lang>/workshops/#ws-circus in the reader's language; pt/gl/eu → es, oc → ca, else en)
 https://vendaval.cat/music  (opens /<lang>/workshops/#ws-music in the reader's language; pt/gl/eu → es, oc → ca, else en)
+https://vendaval.cat/movement  (opens /<lang>/workshops/#ws-movement in the reader's language; pt/gl/eu → es, oc → ca, else en)
+https://vendaval.cat/monica  (opens /<lang>/monica/ in the reader's language; pt/gl/eu → es, oc → ca, else en)
