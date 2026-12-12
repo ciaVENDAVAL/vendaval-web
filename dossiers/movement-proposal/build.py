@@ -161,7 +161,7 @@ def blocks(lines):
     flush()
     return '\n'.join(out)
 
-def after(code): return {0: row(['monica_danza_bosque_1', 'monica_danza_bosque_2'], 135), 1: row(['taller_hacer_visible_1', 'taller_hacer_visible_2'], 166), 3: row(['hacer_visible_danza', 'monica_escena_1'], 166)}
+def after(code): return {0: row(['monica_danza_bosque_1', 'monica_danza_bosque_2'], 135), 1: row(['taller_hacer_visible_1', 'taller_hacer_visible_2'], 166), 3: row(['hacer_visible_danza', 'monica_escena_1'], 210).replace('class="row"', 'class="row" style="margin-left:-22mm;margin-right:-22mm"', 1)}
 NEWPAGE = {1, 2, 3}
 
 def build(code):
@@ -208,7 +208,6 @@ def build(code):
 <div class="coverbottom"><div class="name">Mónica Romero</div><div><a href="tel:+34695672908">Tel. +34 695 672 908</a><br><a href="mailto:imaginariodemonica@gmail.com">imaginariodemonica@gmail.com</a><br><a href="https://imaginariodemonica.wordpress.com/">imaginariodemonica.wordpress.com</a></div></div></div>
 <div class="newpage"><div class="keys">{keys}</div><div class="intro">{''.join(f'<p>{inline(p)}</p>' for p in intro)}</div></div>
 {''.join(body)}
-<div class="contactbox"><div class="name">Mónica Romero</div><a href="tel:+34695672908">Tel. +34 695 672 908</a><br><a href="mailto:imaginariodemonica@gmail.com">imaginariodemonica@gmail.com</a><br><a href="https://imaginariodemonica.wordpress.com/">imaginariodemonica.wordpress.com</a> · <a href="https://www.instagram.com/imaginariodemonica">@imaginariodemonica</a><br><span style="font-size:8pt">Vecina de La Floresta · Sant Cugat del Vallès</span></div>
 </body></html>"""
     out = OUT/L['out']
     if manual.skip(out): return
