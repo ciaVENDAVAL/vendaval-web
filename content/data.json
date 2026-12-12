@@ -1105,7 +1105,10 @@
   "Unterwegs": "https://www.protagon.net/en/unterwegs-theatre-festival-2026",
   "Sommerwerft": "https://sommerwerft.de",
   "Fira del Vapor": "https://www.firadelvapor.cat/",
-  "La Senyal": "https://lasenyal.com"
+  "La Senyal": "https://lasenyal.com",
+  "Festival Maxja": "https://www.facebook.com/maxja.sardegna/",
+  "Maxja Festival": "https://www.facebook.com/maxja.sardegna/",
+  "Imaginario de Mónica": "https://imaginariodemonica.wordpress.com/"
  },
  "monica": {
   "photo": "portrait-9-monica",
@@ -1122,7 +1125,8 @@
    {
     "date": "2026-12-13",
     "time": "10:30–14:30",
-    "place": "Sala Curious Garden, La Floresta"
+    "place": "Sala Curious Garden, La Floresta",
+    "url": "https://visibleinvisible.netlify.app/"
    }
   ],
   "costumes": [

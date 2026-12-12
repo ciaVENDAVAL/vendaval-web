@@ -261,10 +261,10 @@
       <h2>{{ tg.title }}</h2>
       <p class="ws-items">{{ tg['items']|join(' · ') }}</p>
       {% if tg.text or tg.points %}<div class="ws-text">
-        {% for p in tg.text or [] %}<p>{{ p }}</p>{% endfor %}
+        {% for p in tg.text or [] %}<p>{{ p|festlinks }}</p>{% endfor %}
         {% if tg.points %}{% if g.id == 'stilts' %}<ol>{% else %}<ul>{% endif %}{% for pt in tg.points %}<li><strong>{{ pt.label }}</strong> {{ pt.text }}</li>{% endfor %}{% if g.id == 'stilts' %}</ol>{% else %}</ul>{% endif %}{% endif %}
         {% if tg.after %}<p>{{ tg.after }}</p>{% endif %}
-        {% if g.id == 'movement' %}<h3>{{ t.monica.cal }}</h3>{% set M = t.monica %}<ul class="mini-cal">{% for e in monica.dates %}{% set dd = e.date.split('-') %}<li><strong>{{ dd[2]|int }} {{ M.months[dd[1]|int - 1] }} {{ dd[0] }}</strong> · {{ e.time }} · {{ e.place }}</li>{% endfor %}</ul><p><a href="../monica/">Mónica Romero →</a></p>{% endif %}
+        {% if g.id == 'movement' %}<h3>{{ t.monica.cal }}</h3>{% set M = t.monica %}<ul class="mini-cal">{% for e in monica.dates %}{% set dd = e.date.split('-') %}<li>{% if e.url %}<a href="{{ e.url }}" rel="noopener" target="_blank">{% endif %}<strong>{{ dd[2]|int }} {{ M.months[dd[1]|int - 1] }} {{ dd[0] }}</strong> · {{ e.time }} · {{ e.place }}{% if e.url %} {{ icon('open-in-new') }}</a>{% endif %}</li>{% endfor %}</ul><p><a href="../monica/">Mónica Romero →</a></p>{% endif %}
       </div>{% endif %}
       {% if g.dossier %}{% set f = dlfile(g.dossier) %}<div class="ws-dl"><a class="btn btn-small" href="{{ R }}{{ f.url }}" download>{{ icon('download') }} {{ t.downloads.kinds.workshop }} <small>{{ i18n[f.lang].lang_name }}</small></a>
       {% set others = avail(g.dossier)|selectattr('0', 'ne', f.lang)|list %}{% if others %}<details class="dl-more"><summary>{{ t.downloads.other }} ({{ others|length }})</summary>
@@ -297,10 +297,10 @@
     <h1>{{ M.title }}</h1>
     <p class="lead">{{ M.lead }}</p>
     <figure class="bio-photo"><img src="{{ R }}img/{{ monica.photo }}-1600.webp" alt="Mónica Romero" style="width:100%;max-width:560px;height:auto"><figcaption><small>{{ M.photo }}</small></figcaption></figure>
-    {% for p in M.text %}<p>{{ p }}</p>{% endfor %}
+    {% for p in M.text %}<p>{{ p|festlinks }}</p>{% endfor %}
     <p><a class="btn btn-small" href="{{ H }}workshops/#ws-movement">{{ M.ws }}</a></p>
     <h2>{{ M.cal }}</h2>
-    {% set M = t.monica %}<ul class="mini-cal">{% for e in monica.dates %}{% set dd = e.date.split('-') %}<li><strong>{{ dd[2]|int }} {{ M.months[dd[1]|int - 1] }} {{ dd[0] }}</strong> · {{ e.time }} · {{ e.place }}</li>{% endfor %}</ul>
+    {% set M = t.monica %}<ul class="mini-cal">{% for e in monica.dates %}{% set dd = e.date.split('-') %}<li>{% if e.url %}<a href="{{ e.url }}" rel="noopener" target="_blank">{% endif %}<strong>{{ dd[2]|int }} {{ M.months[dd[1]|int - 1] }} {{ dd[0] }}</strong> · {{ e.time }} · {{ e.place }}{% if e.url %} {{ icon('open-in-new') }}</a>{% endif %}</li>{% endfor %}</ul>
     <h2>{{ M.costumes.title }}</h2>
     {% for p in M.costumes.text %}<p>{{ p }}</p>{% endfor %}
     <div class="gallery" aria-label="{{ M.costumes.title }}">
