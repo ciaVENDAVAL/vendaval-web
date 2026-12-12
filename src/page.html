@@ -252,6 +252,7 @@
   <div class="wrap">
     <h1>{{ t.workshops.title }}</h1>
     <p class="lead{% if t.easy.workshops %} std{% endif %}">{{ t.workshops.intro }}</p>{% if t.easy.workshops %}<div class="easy">{% for p in t.easy.workshops %}<p class="lead">{{ p }}</p>{% endfor %}</div>{% endif %}
+    <nav class="ws-toc" aria-label="{{ t.workshops.title }}"><ol>{% for g in workshop_groups %}<li><a href="#ws-{{ g.id }}">{{ t.workshops.groups[g.id].title }}</a> <small>· {{ g.by }}</small></li>{% endfor %}</ol></nav>
   </div>
   {% for g in workshop_groups %}{% set tg = t.workshops.groups[g.id] %}
   <article class="ws-block ws-{{ g.kind }}" id="ws-{{ g.id }}">
