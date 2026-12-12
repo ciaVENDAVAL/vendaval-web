@@ -771,3 +771,4 @@ html.a11y-motion .play-try{opacity:.6}
 .ws-toc li small{display:none}
 .ws-dl{display:flex;flex-wrap:wrap;align-items:flex-start;gap:10px;margin:0 0 1em}
 .bio-mockup{margin:28px 0}.bio-mockup img{width:100%;height:auto;display:block}.bio-mockup figcaption{font-size:.9em;font-style:italic;margin-top:6px}
+.artist{scroll-margin-top:90px}

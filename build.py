@@ -213,6 +213,8 @@ def build_links():
     for alias in ('tallers', 'talleres'): pages[alias] = 'workshops/'  # same as /workshops/ (visitor's language)
     for g in data['workshop_groups']: pages[g['id']] = f"workshops/#ws-{g['id']}"
     pages['monica'] = 'monica/'
+    pages['artists'] = 'artists/'
+    for a in data['artists']: pages['artists/' + a['id']] = f"artists/#{a['id']}"   # /artists/tyle -> /<lang>/artists/#tyle
     codes = json.dumps(langs); dl = 'en'
     for name, target in pages.items():
         d = OUT/name
