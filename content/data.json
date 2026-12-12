@@ -826,20 +826,39 @@
     {
      "name": "La Senyal",
      "url": "https://lasenyal.com"
+    },
+    {
+     "name": "Las Marikarmen",
+     "url": "https://lasmarikarmen.com"
     }
-   ]
+   ],
+   "apcc": {
+    "ca": "https://www.apcc.cat/ca/professionals/978/tyle-michael-fernandez",
+    "es": "https://www.apcc.cat/es/professionals/978/tyle-michael-fernandez",
+    "all": "https://www.apcc.cat/en/professionals/978/tyle-michael-fernandez"
+   }
   },
   {
    "id": "albert",
    "name": "Albert Pérez",
    "photo": "portrait-albert",
-   "link": "https://www.ciafiligranes.net/es/filipersonas/makutu"
+   "link": "https://www.ciafiligranes.net/es/filipersonas/makutu",
+   "apcc": {
+    "ca": "https://www.apcc.cat/ca/professionals/492/albert-perez",
+    "es": "https://www.apcc.cat/es/professionals/492/albert-perez",
+    "all": "https://www.apcc.cat/en/professionals/492/albert-perez"
+   }
   },
   {
    "id": "jordi",
    "name": "Jordi Torrens",
    "photo": "portrait-jordi",
-   "link": "https://www.ciafiligranes.net/es/filipersonas/trinxeta"
+   "link": "https://www.ciafiligranes.net/es/filipersonas/trinxeta",
+   "apcc": {
+    "ca": "https://www.apcc.cat/ca/professionals/493/jordi-torrens",
+    "es": "https://www.apcc.cat/es/professionals/493/jordi-torrens",
+    "all": "https://www.apcc.cat/en/professionals/493/jordi-torrens"
+   }
   },
   {
    "id": "alian",
