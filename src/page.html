@@ -39,7 +39,7 @@
   <button class="menu-btn" aria-expanded="false" aria-controls="nav">{{ icon('menu') }}<span>{{ t.nav.menu }}</span></button>
   <nav id="nav" aria-label="{{ t.nav.menu }}">
     <details class="langs">
-      <summary aria-label="{{ t.nav.language }}">{{ t.lang_name }} <span aria-hidden="true">▾</span></summary>
+      <summary aria-label="{{ t.nav.language }}"><span aria-hidden="true">🌐</span> {{ t.lang_name }} <span aria-hidden="true">▾</span></summary>
       <ul>
         {% for l in langs %}<li><a href="{{ R }}{{ l }}/{{ path }}" hreflang="{{ i18n[l].html_lang }}" lang="{{ i18n[l].html_lang }}"{% if l == lang %} aria-current="true"{% endif %}>{{ i18n[l].lang_name }}</a></li>{% endfor %}
       </ul>
