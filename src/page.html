@@ -326,8 +326,10 @@
     </div>
     <h2>{{ M.media }}</h2>
     <dl class="proj">{% for g in D.media %}<dt>{{ g.project }}</dt><dd>{% for x in g.links %}<a href="{{ x.url }}" rel="noopener" target="_blank">{{ x.name }} {{ icon('open-in-new') }}</a>{% if not loop.last %} · {% endif %}{% endfor %}</dd>{% endfor %}</dl>
+    <div class="archive-box">
     <h2>{{ M.archive }}</h2>
     <dl class="proj">{% for g in D.archive %}<dt>{{ g.project }}</dt><dd>{% for x in g.links %}<a href="{{ x.url }}" rel="noopener" target="_blank">{{ x.name }} {{ icon('open-in-new') }}</a>{% if not loop.last %} · {% endif %}{% endfor %}</dd>{% endfor %}</dl>
+    </div>
     <h2>{{ M.support }}</h2>
     <p>{% for x in D.support %}<a href="{{ x.url }}" rel="noopener" target="_blank">{{ x.name }} {{ icon('open-in-new') }}</a>{% if not loop.last %} · {% endif %}{% endfor %}</p>
     <h2>{{ M.contact }}</h2>
