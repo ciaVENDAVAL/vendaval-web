@@ -128,11 +128,11 @@ LANG = {
    keys=[('16+', 'Años'), ('2 h', 'a ciclo de 4'), ('15', 'Participantes máx.'), ('0', 'Experiencia previa')],
    foot=['CONTACTO', 'TEL.', 'WEB'], who='Mónica Romero', facts='<b>FORMATO</b><span>De 2 horas a un ciclo de 4 talleres</span><b>GRUPO</b><span>Plazas limitadas (hasta 15)<br>Sin experiencia previa</span><b>LENGUAJES</b><span>Danza · teatro físico<br>juego · dibujo · masaje</span>', title='Hacer visible lo invisible – Mónica Romero', t=('Hacer visible', 'lo invisible'), tags='CUERPO · MOVIMIENTO · JUEGO · ENCUENTRO', role='ARTISTA MULTIDISCIPLINARIA'),
  'ca': dict(out='MonicaRomero_Proposta-taller_CA.pdf',
-   kicker='TALLER · LABORATORI', sub="Moviment, joc i autoconeixement a través de l'art",
+   kicker='PROPOSTA DE TALLER · LA FLORESTA / SANT CUGAT DEL VALLÈS', sub="Un laboratori de moviment, joc i autoconeixement a través de l'art", facts='<b>FORMAT</b><span>De 2 hores a un cicle de 4 tallers</span><b>GRUP</b><span>Places limitades (fins a 15)<br>Sense experiència prèvia</span><b>LLENGUATGES</b><span>Dansa · teatre físic<br>joc · dibuix · massatge</span>',
    keys=[('16+', 'Anys'), ('2 h', 'a cicle de 4'), ('15', 'Participants màx.'), ('0', 'Experiència prèvia')],
    foot=['CONTACTE', 'TEL.', 'WEB'], who='Mónica Romero', title="Fer visible l'invisible – Mónica Romero", t=('Fer visible', "l'invisible"), tags='COS · MOVIMENT · JOC · TROBADA', role='ARTISTA MULTIDISCIPLINÀRIA'),
  'en': dict(out='MonicaRomero_Workshop-proposal_EN.pdf',
-   kicker='WORKSHOP · LAB', sub='Movement, play and self-discovery through art',
+   kicker='WORKSHOP PROPOSAL · LA FLORESTA / SANT CUGAT DEL VALLÈS', sub='A lab of movement, play and self-discovery through art', facts='<b>FORMAT</b><span>From 2 hours to a series of 4 workshops</span><b>GROUP</b><span>Limited places (up to 15)<br>No experience needed</span><b>LANGUAGES</b><span>Dance · physical theatre<br>play · drawing · massage</span>',
    keys=[('16+', 'Ages'), ('2 h', 'to 4-session series'), ('15', 'Participants max.'), ('0', 'Experience needed')],
    foot=['CONTACT', 'TEL.', 'WEB'], who='Mónica Romero', title='Making the invisible visible – Mónica Romero', t=('Making the', 'invisible visible'), tags='BODY · MOVEMENT · PLAY · ENCOUNTER', role='MULTIDISCIPLINARY ARTIST'),
 }
@@ -161,7 +161,7 @@ def blocks(lines):
     flush()
     return '\n'.join(out)
 
-def after(code): return {0: row(['monica_danza_bosque_1', 'monica_danza_bosque_2'], 135), 1: row(['taller_hacer_visible_1', 'taller_hacer_visible_2'], 166), 3: row(['hacer_visible_danza', 'monica_escena_1'], 210).replace('class="row"', 'class="row" style="margin-left:-22mm;margin-right:-22mm"', 1)}
+def after(code): return {0: row(['monica_danza_bosque_1', 'monica_danza_bosque_2'], 135), 1: row(['taller_hacer_visible_1', 'taller_hacer_visible_2'], 166), 3: row(['hacer_visible_danza', 'monica_escena_1'])}
 NEWPAGE = {1, 2, 3}
 
 def build(code):
