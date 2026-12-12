@@ -331,7 +331,7 @@
     <h2>{{ M.support }}</h2>
     <p>{% for x in D.support %}<a href="{{ x.url }}" rel="noopener" target="_blank">{{ x.name }} {{ icon('open-in-new') }}</a>{% if not loop.last %} · {% endif %}{% endfor %}</p>
     <h2>{{ M.contact }}</h2>
-    <p class="bio-links"><a href="mailto:{{ D.email }}">{{ D.email }}</a> · <a href="{{ D.linktree }}" rel="noopener" target="_blank">Linktree {{ icon('open-in-new') }}</a></p>
+    <p class="bio-links"><a href="mailto:{{ D.email }}">{{ D.email }}</a> · <a href="{{ D.whatsapp }}" rel="noopener" target="_blank">WhatsApp</a> · <a href="{{ D.linktree }}" rel="noopener" target="_blank">Linktree {{ icon('open-in-new') }}</a></p>
   </div>
 </section>
 {% elif page == 'artists' %}
