@@ -297,6 +297,12 @@
     <p><a class="btn btn-small" href="{{ H }}workshops/#ws-movement">{{ M.ws }}</a></p>
     <h2>{{ M.cal }}</h2>
     {% set M = t.monica %}<ul class="mini-cal">{% for e in monica.dates %}{% set dd = e.date.split('-') %}<li><strong>{{ dd[2]|int }} {{ M.months[dd[1]|int - 1] }} {{ dd[0] }}</strong> · {{ e.time }} · {{ e.place }}</li>{% endfor %}</ul>
+    <h2>{{ M.costumes.title }}</h2>
+    {% for p in M.costumes.text %}<p>{{ p }}</p>{% endfor %}
+    <div class="gallery" aria-label="{{ M.costumes.title }}">
+      {% for ph in monica.costumes %}<a href="{{ R }}img/{{ ph }}-1600.webp" class="gal"><img loading="lazy" src="{{ R }}img/{{ ph }}-800.webp" alt="{{ M.costumes.title }}{% if 'mockup' in ph %}: {{ M.costumes.mockup }}{% endif %} – {{ loop.index }}"></a>{% endfor %}
+    </div>
+    <p><small>{{ M.costumes.mockup }}</small></p>
     <p class="bio-links"><a href="{{ monica.web }}" rel="noopener" target="_blank">{{ M.web }} {{ icon('open-in-new') }}</a> · <a href="{{ monica.instagram }}" rel="noopener" target="_blank">Instagram</a> · <a href="{{ monica.whatsapp }}" rel="noopener" target="_blank">WhatsApp</a> · <a href="mailto:{{ monica.email }}">{{ monica.email }}</a></p>
   </div>
 </section>
