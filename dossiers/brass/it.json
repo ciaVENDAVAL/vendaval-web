@@ -127,7 +127,7 @@
  "crew_kicker": "CHI SIAMO",
  "crew_title": "La ciurma",
  "roles": {
-  "tyle": "trampoli, sax baritono, tromba e giochi · direzione",
+  "tyle": "trampoli, sax baritono, tromba e giochi · direzione, distribuzione e produzione",
   "alian": "sousafono, eufonio",
   "facu": "percussioni",
   "lucas": "tromba",
@@ -140,6 +140,10 @@
  "credits": [
   {
    "a": "Direzione artistica",
+   "b": "tyle fernández"
+  },
+  {
+   "a": "Distribuzione e produzione",
    "b": "tyle fernández"
   },
   {

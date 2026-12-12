@@ -127,7 +127,7 @@
  "crew_kicker": "QUIÉNES SOMOS",
  "crew_title": "La tripulación",
  "roles": {
-  "tyle": "zancos, saxo barítono, trompeta y juegos · dirección",
+  "tyle": "zancos, saxo barítono, trompeta y juegos · dirección, distribución y producción",
   "alian": "sousáfono, bombardino",
   "facu": "percusión",
   "lucas": "trompeta",
@@ -140,6 +140,10 @@
  "credits": [
   {
    "a": "Dirección artística",
+   "b": "tyle fernández"
+  },
+  {
+   "a": "Distribución y producción",
    "b": "tyle fernández"
   },
   {

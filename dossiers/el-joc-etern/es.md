@@ -51,7 +51,7 @@ No adaptamos los juegos después: buscamos que el juego accesible sea el juego. 
 
 ## Equipo y créditos
 
-**tyle fernández**: dirección artística, zancos, trompeta, acordeón · **Albert Pérez**: zancos, clown, malabares · **Jordi Torrens**: Windy, monociclo, malabares · **Alián Rodrigues** y **Stefano Ferraro**: música
+**tyle fernández**: dirección artística, distribución y producción, zancos, trompeta, acordeón · **Albert Pérez**: zancos, clown, malabares · **Jordi Torrens**: Windy, monociclo, malabares · **Alián Rodrigues** y **Stefano Ferraro**: música
 
 **Escenario móvil**: Uli Weigel · **Vehículo eléctrico**: [Pepe Ruiz Gelices](https://www.instagram.com/pepe_ruiz_gelices/) · **Vestuario**: [Imaginario de Mónica](https://imaginariodemonica.wordpress.com) · **Diseño gráfico**: [bicialta](https://linktr.ee/bicialta) · **Fotografía**: [David Ugalde / ROAR](https://www.instagram.com/roar_audiovisual), [Jordi Largo](https://jordilargo.com)
 

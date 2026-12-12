@@ -51,7 +51,7 @@ No adaptem els jocs després: busquem que el joc accessible sigui el joc. Provar
 
 ## Equip i crèdits
 
-**tyle fernández**: direcció artística, xanques, trompeta, acordió · **Albert Pérez**: xanques, clown, malabars · **Jordi Torrens**: Windy, monocicle, malabars · **Alián Rodrigues** i **Stefano Ferraro**: música
+**tyle fernández**: direcció artística, distribució i producció, xanques, trompeta, acordió · **Albert Pérez**: xanques, clown, malabars · **Jordi Torrens**: Windy, monocicle, malabars · **Alián Rodrigues** i **Stefano Ferraro**: música
 
 **Escenari mòbil**: Uli Weigel · **Vehicle elèctric**: [Pepe Ruiz Gelices](https://www.instagram.com/pepe_ruiz_gelices/) · **Vestuari**: [Imaginario de Mónica](https://imaginariodemonica.wordpress.com) · **Disseny gràfic**: [bicialta](https://linktr.ee/bicialta) · **Fotografia**: [David Ugalde / ROAR](https://www.instagram.com/roar_audiovisual), [Jordi Largo](https://jordilargo.com)
 

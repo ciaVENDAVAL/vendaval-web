@@ -127,7 +127,7 @@
  "crew_kicker": "WER WIR SIND",
  "crew_title": "Die Crew",
  "roles": {
-  "tyle": "Stelzen, Baritonsaxophon, Trompete und Spiele · Leitung",
+  "tyle": "Stelzen, Baritonsaxophon, Trompete und Spiele · Leitung, Distribution und Produktion",
   "alian": "Sousaphon, Euphonium",
   "facu": "Perkussion",
   "lucas": "Trompete",
@@ -140,6 +140,10 @@
  "credits": [
   {
    "a": "Künstlerische Leitung",
+   "b": "tyle fernández"
+  },
+  {
+   "a": "Distribution und Produktion",
    "b": "tyle fernández"
   },
   {

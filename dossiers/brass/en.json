@@ -127,7 +127,7 @@
  "crew_kicker": "WHO WE ARE",
  "crew_title": "The crew",
  "roles": {
-  "tyle": "stilts, baritone sax, trumpet and games · direction",
+  "tyle": "stilts, baritone sax, trumpet and games · direction, distribution and production",
   "alian": "sousaphone, euphonium",
   "facu": "percussion",
   "lucas": "trumpet",
@@ -140,6 +140,10 @@
  "credits": [
   {
    "a": "Artistic direction",
+   "b": "tyle fernández"
+  },
+  {
+   "a": "Distribution and production",
    "b": "tyle fernández"
   },
   {

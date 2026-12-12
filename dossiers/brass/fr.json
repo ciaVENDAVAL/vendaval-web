@@ -127,7 +127,7 @@
  "crew_kicker": "QUI SOMMES-NOUS",
  "crew_title": "L'équipage",
  "roles": {
-  "tyle": "échasses, saxophone baryton, trompette et jeux · direction",
+  "tyle": "échasses, saxophone baryton, trompette et jeux · direction, diffusion et production",
   "alian": "soubassophone, euphonium",
   "facu": "percussions",
   "lucas": "trompette",
@@ -140,6 +140,10 @@
  "credits": [
   {
    "a": "Direction artistique",
+   "b": "tyle fernández"
+  },
+  {
+   "a": "Diffusion et production",
    "b": "tyle fernández"
   },
   {

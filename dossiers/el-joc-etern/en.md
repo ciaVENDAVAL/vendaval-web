@@ -51,7 +51,7 @@ We don't adapt the games afterwards: we want the accessible game to be the game.
 
 ## Team and credits
 
-**tyle fernández**: artistic direction, stilts, trumpet, accordion · **Albert Pérez**: stilts, clown, juggling · **Jordi Torrens**: Windy, unicycle, juggling · **Alián Rodrigues** and **Stefano Ferraro**: music
+**tyle fernández**: artistic direction, distribution and production, stilts, trumpet, accordion · **Albert Pérez**: stilts, clown, juggling · **Jordi Torrens**: Windy, unicycle, juggling · **Alián Rodrigues** and **Stefano Ferraro**: music
 
 **Mobile stage**: Uli Weigel · **Electric vehicle**: [Pepe Ruiz Gelices](https://www.instagram.com/pepe_ruiz_gelices/) · **Clothing**: [Imaginario de Mónica](https://imaginariodemonica.wordpress.com) · **Graphic design**: [bicialta](https://linktr.ee/bicialta) · **Photography**: [David Ugalde / ROAR](https://www.instagram.com/roar_audiovisual), [Jordi Largo](https://jordilargo.com)
 

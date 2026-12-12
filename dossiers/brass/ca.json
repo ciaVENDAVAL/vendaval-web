@@ -127,7 +127,7 @@
  "crew_kicker": "QUI SOM",
  "crew_title": "La tripulació",
  "roles": {
-  "tyle": "xanques, saxo baríton, trompeta i jocs · direcció",
+  "tyle": "xanques, saxo baríton, trompeta i jocs · direcció, distribució i producció",
   "alian": "sousàfon, bombardí",
   "facu": "percussió",
   "lucas": "trompeta",
@@ -140,6 +140,10 @@
  "credits": [
   {
    "a": "Direcció artística",
+   "b": "tyle fernández"
+  },
+  {
+   "a": "Distribució i producció",
    "b": "tyle fernández"
   },
   {
