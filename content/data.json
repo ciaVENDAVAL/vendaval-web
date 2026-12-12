@@ -1158,7 +1158,12 @@
    "vestuario-corales-3",
    "vestuario-mockup-tyle"
   ],
-  "costume_result": "vestuario-resultado-vendaval"
+  "costume_result": "vestuario-resultado-vendaval",
+  "murals": [
+   "monica-mural-1",
+   "portrait-9-monica",
+   "monica-pintura-manos"
+  ]
  },
  "tyle": {
   "photo": "tyle-apcc-portrait",

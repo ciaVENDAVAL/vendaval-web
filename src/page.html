@@ -301,6 +301,11 @@
     <p><a class="btn btn-small" href="{{ H }}workshops/#ws-movement">{{ M.ws }}</a></p>
     <h2>{{ M.cal }}</h2>
     {% set M = t.monica %}<ul class="mini-cal">{% for e in monica.dates %}{% set dd = e.date.split('-') %}<li>{% if e.url %}<a href="{{ e.url }}" rel="noopener" target="_blank">{% endif %}<strong>{{ dd[2]|int }} {{ M.months[dd[1]|int - 1] }} {{ dd[0] }}</strong> · {{ e.time }} · {{ e.place }}{% if e.url %} {{ icon('open-in-new') }}</a>{% endif %}</li>{% endfor %}</ul>
+    <h2>{{ M.murals.title }}</h2>
+    <p>{{ M.murals.text }}</p>
+    <div class="gallery" aria-label="{{ M.murals.title }}">
+      {% for ph in monica.murals %}<a href="{{ R }}img/{{ ph }}-1600.webp" class="gal"><img loading="lazy" src="{{ R }}img/{{ ph }}-800.webp" alt="{{ M.murals.title }} – {{ loop.index }}"></a>{% endfor %}
+    </div>
     <h2>{{ M.costumes.title }}</h2>
     {% for p in M.costumes.text %}<p>{{ p }}</p>{% endfor %}
     <div class="gallery" aria-label="{{ M.costumes.title }}">
