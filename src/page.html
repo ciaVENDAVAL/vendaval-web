@@ -266,7 +266,10 @@
         {% if tg.after %}<p>{{ tg.after }}</p>{% endif %}
         {% if g.id == 'movement' %}<h3>{{ t.monica.cal }}</h3>{% set M = t.monica %}<ul class="mini-cal">{% for e in monica.dates %}{% set dd = e.date.split('-') %}<li><strong>{{ dd[2]|int }} {{ M.months[dd[1]|int - 1] }} {{ dd[0] }}</strong> · {{ e.time }} · {{ e.place }}</li>{% endfor %}</ul><p><a href="../monica/">Mónica Romero →</a></p>{% endif %}
       </div>{% endif %}
-      {% if g.dossier %}{% set f = dlfile(g.dossier) %}<p><a class="btn btn-small" href="{{ R }}{{ f.url }}" download>{{ icon('download') }} {{ t.downloads.kinds.workshop }} <small>{{ i18n[f.lang].lang_name }}</small></a></p>{% endif %}
+      {% if g.dossier %}{% set f = dlfile(g.dossier) %}<div class="ws-dl"><a class="btn btn-small" href="{{ R }}{{ f.url }}" download>{{ icon('download') }} {{ t.downloads.kinds.workshop }} <small>{{ i18n[f.lang].lang_name }}</small></a>
+      {% set others = avail(g.dossier)|selectattr('0', 'ne', f.lang)|list %}{% if others %}<details class="dl-more"><summary>{{ t.downloads.other }} ({{ others|length }})</summary>
+        <ul>{% for l, u in others %}<li><a href="{{ R }}{{ u }}" target="_blank" rel="noopener" hreflang="{{ i18n[l].html_lang }}" lang="{{ i18n[l].html_lang }}">{{ i18n[l].lang_name }}</a><a class="dl-save" href="{{ R }}{{ u }}" download aria-label="{{ t.downloads.dl }} – {{ i18n[l].lang_name }}" title="{{ t.downloads.dl }}">{{ icon('download') }}</a></li>{% endfor %}</ul>
+      </details>{% endif %}</div>{% endif %}
     </div>
     <div class="gallery" aria-label="{{ t.shows.photos }} – {{ t.workshops.title }}: {{ tg.title }}">
       {% for ph in [g.photo] + g.gallery %}<a href="{{ R }}img/{{ ph }}-1600.webp" class="gal"><img loading="lazy" src="{{ R }}img/{{ ph }}-800.webp" alt="{{ t.workshops.title }}: {{ tg.title }} – {{ t.shows.photos|lower }} {{ loop.index }}"></a>{% endfor %}
