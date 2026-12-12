@@ -764,9 +764,8 @@ html.a11y-motion .play-try{opacity:.6}
 .play-a11y svg{width:26px;height:26px;fill:#fff}.play-a11y:hover{background:var(--red)}
 .play-demo{margin:0;border-radius:var(--radius);overflow:hidden;border:3px solid #fff;box-shadow:6px 6px 0 #f27f1b;background:#00203a}
 .play-demo video{display:block;width:100%;height:auto}
-.ws-toc ol{list-style:none;padding:0;margin:14px 0 0}
-.ws-toc li{display:inline}
-.ws-toc li+li::before{content:" · "}
+.ws-toc ol{list-style:disc;padding-left:1.3em;margin:14px 0 0}
+.ws-toc li{display:list-item;margin:.2em 0}
 .ws-toc a{font-weight:700}
 .ws-toc li small{display:none}
 .ws-dl{display:flex;flex-wrap:wrap;align-items:flex-start;gap:10px;margin:0 0 1em}
