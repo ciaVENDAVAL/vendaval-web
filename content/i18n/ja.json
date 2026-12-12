@@ -633,5 +633,20 @@
    "mockup": "Photo montage by tyle to visualise the style before buying fabric.",
    "result": "The result: VENDAVAL on the street in Mónica's costumes."
   }
+ },
+ "tyle": {
+  "title": "tyle fernández",
+  "lead": "フィジカルシアター：音楽・サーカス・演劇。Cia. VENDAVAL 芸術監督。",
+  "text": [
+   "2003年から竹馬（スティルト）に乗り、2010年から20か国以上でサーカスを教える。竹馬、クラウン、トランペット、バリトンサックス、トロンボーン、アコーディオン、ゲーム。",
+   "antagon theaterAKTion（フランクフルト・アム・マイン）で7年間、ダンス・火・生演奏を伴う竹馬公演に出演し、10か国で120回以上上演。その後 Freak Frac（cia. Filigranes）、Circografía de una travesti（cia. Victoria Sickness）、2024年から Cia. VENDAVAL。",
+   "2009年から2014年まで Cycling Circus として自転車でドイツから中国へ、日本からセルビアへ、ポーランドからパレスチナへ旅し、難民施設や孤児院の若者、ろう者や自閉症の若者とソーシャルサーカスのワークショップを行う。現在は Tub d'assaig の竹馬専門講師、L'Estruch と Escola la Trama でも指導。"
+  ],
+  "photos": "写真",
+  "now": "現在の作品",
+  "media": "動画・写真・SNS",
+  "archive": "アーカイブ",
+  "support": "ソーシャルワークを支援する",
+  "contact": "連絡先"
  }
 }

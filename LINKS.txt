@@ -111,6 +111,7 @@ https://vendaval.cat/circus  (opens /<lang>/workshops/#ws-circus in the reader's
 https://vendaval.cat/music  (opens /<lang>/workshops/#ws-music in the reader's language; pt/gl/eu → es, oc → ca, else en)
 https://vendaval.cat/movement  (opens /<lang>/workshops/#ws-movement in the reader's language; pt/gl/eu → es, oc → ca, else en)
 https://vendaval.cat/monica  (opens /<lang>/monica/ in the reader's language; pt/gl/eu → es, oc → ca, else en)
+https://vendaval.cat/tyle  (opens /<lang>/tyle/ in the reader's language; pt/gl/eu → es, oc → ca, else en)
 https://vendaval.cat/artists  (opens /<lang>/artists/ in the reader's language; pt/gl/eu → es, oc → ca, else en)
 https://vendaval.cat/artists/tyle  (opens /<lang>/artists/#tyle in the reader's language; pt/gl/eu → es, oc → ca, else en)
 https://vendaval.cat/artists/albert  (opens /<lang>/artists/#albert in the reader's language; pt/gl/eu → es, oc → ca, else en)

@@ -213,6 +213,7 @@ def build_links():
     for alias in ('tallers', 'talleres'): pages[alias] = 'workshops/'  # same as /workshops/ (visitor's language)
     for g in data['workshop_groups']: pages[g['id']] = f"workshops/#ws-{g['id']}"
     pages['monica'] = 'monica/'
+    pages['tyle'] = 'tyle/'
     pages['artists'] = 'artists/'
     for a in data['artists']: pages['artists/' + a['id']] = f"artists/#{a['id']}"   # /artists/tyle -> /<lang>/artists/#tyle
     for l in langs:   # /es/artists/tyle -> /es/artists/#tyle
@@ -299,6 +300,7 @@ def render():
             st = t['show'][s['id']]
             pages.append((s['slug'] + '/', 'show', {'s': s, 'page_title': st['name'], 'page_desc': short_desc(re.sub('<[^>]+>', '', st['text'][0])), 'og_image': 'og/photo-' + s['cover'] + '.jpg'}))
         pages.append(('monica/', 'monica', {'page_title': 'Mónica Romero', 'page_desc': t['monica']['lead'], 'og_image': 'og/photo-' + data['monica']['photo'] + '.jpg'}))
+        pages.append(('tyle/', 'tyle', {'page_title': 'tyle fernández', 'page_desc': t['tyle']['lead'], 'og_image': 'og/photo-' + data['tyle']['photo'] + '.jpg'}))
         for k in ('workshops', 'agenda', 'artists', 'downloads', 'crew', 'play'):
             og = ('og/photo-' + data['workshop_groups'][0]['photo'] + '.jpg') if k == 'workshops' else f'og/{lang}-{"crew" if k == "play" else k}.jpg'
             pages.append((k + '/', k, {'page_title': t['nav'][k], 'page_desc': t['meta'].get('pages', {}).get(k), 'og_image': og}))

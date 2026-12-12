@@ -311,6 +311,29 @@
     <p class="bio-links"><a href="{{ monica.web }}" rel="noopener" target="_blank">{{ M.web }} {{ icon('open-in-new') }}</a> · <a href="{{ monica.instagram }}" rel="noopener" target="_blank">Instagram</a> · <a href="{{ monica.whatsapp }}" rel="noopener" target="_blank">WhatsApp</a> · <a href="mailto:{{ monica.email }}">{{ monica.email }}</a></p>
   </div>
 </section>
+{% elif page == 'tyle' %}{% set M = t.tyle %}{% set D = tyle %}
+<section class="sec cream">
+  <div class="wrap bio">
+    <h1>{{ M.title }}</h1>
+    <p class="lead">{{ M.lead }}</p>
+    <figure class="bio-photo"><img src="{{ R }}img/{{ D.photo }}-1600.webp" alt="tyle fernández" style="width:100%;max-width:560px;height:auto"></figure>
+    {% for p in M.text %}<p>{{ p|festlinks }}</p>{% endfor %}
+    <h2>{{ M.now }}</h2>
+    <ul>{% for x in D.now %}<li><a href="{{ x.url }}" rel="noopener" target="_blank">{{ x.name }} {{ icon('open-in-new') }}</a></li>{% endfor %}</ul>
+    <h2>{{ M.photos }}</h2>
+    <div class="gallery" aria-label="{{ M.photos }}">
+      {% for ph in D.photos %}<a href="{{ R }}img/{{ ph }}-1600.webp" class="gal"><img loading="lazy" src="{{ R }}img/{{ ph }}-800.webp" alt="tyle fernández – {{ loop.index }}"></a>{% endfor %}
+    </div>
+    <h2>{{ M.media }}</h2>
+    <ul>{% for x in D.media %}<li><a href="{{ x.url }}" rel="noopener" target="_blank">{{ x.name }} {{ icon('open-in-new') }}</a></li>{% endfor %}</ul>
+    <h2>{{ M.archive }}</h2>
+    <ul>{% for x in D.archive %}<li><a href="{{ x.url }}" rel="noopener" target="_blank">{{ x.name }} {{ icon('open-in-new') }}</a></li>{% endfor %}</ul>
+    <h2>{{ M.support }}</h2>
+    <p>{% for x in D.support %}<a href="{{ x.url }}" rel="noopener" target="_blank">{{ x.name }} {{ icon('open-in-new') }}</a>{% if not loop.last %} · {% endif %}{% endfor %}</p>
+    <h2>{{ M.contact }}</h2>
+    <p class="bio-links"><a href="mailto:{{ D.email }}">{{ D.email }}</a> · <a href="{{ D.linktree }}" rel="noopener" target="_blank">Linktree {{ icon('open-in-new') }}</a></p>
+  </div>
+</section>
 {% elif page == 'artists' %}
 <section class="sec cream">
   <div class="wrap">

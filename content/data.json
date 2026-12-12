@@ -821,7 +821,7 @@
    "id": "tyle",
    "name": "tyle fernández",
    "photo": "portrait-tyle",
-   "link": "https://linktr.ee/bicialta",
+   "link": "../tyle/",
    "bands": [
     {
      "name": "La Senyal",
@@ -1159,5 +1159,130 @@
    "vestuario-mockup-tyle"
   ],
   "costume_result": "vestuario-resultado-vendaval"
+ },
+ "tyle": {
+  "photo": "tyle-apcc-portrait",
+  "photos": [
+   "tyle-apcc-1",
+   "tyle-apcc-2",
+   "tyle-apcc-3",
+   "tyle-apcc-4",
+   "tyle-stilts-portfolio-1",
+   "tyle-stilts-portfolio-2",
+   "tyle-stilts-portfolio-3",
+   "tyle-stilts-portfolio-4",
+   "tyle-stilts-portfolio-5",
+   "tyle-stilts-portfolio-6",
+   "tyle-stilts-portfolio-8",
+   "tyle-stilts-portfolio-101",
+   "tyle-stilts-circografia-01",
+   "tyle-performance-1",
+   "tyle-performance-2",
+   "tyle-performance-3",
+   "tyle-performance-4",
+   "tyle-performance-5"
+  ],
+  "now": [
+   {
+    "name": "Cia. VENDAVAL – music & circus",
+    "url": "https://www.VENDAVAL.cat"
+   },
+   {
+    "name": "Las Marikarmen – queer cyberpunk band",
+    "url": "https://www.lasmarikarmen.com"
+   },
+   {
+    "name": "La Senyal – impro band",
+    "url": "https://www.lasenyal.com"
+   },
+   {
+    "name": "Freak Frac – cia. Filigranes",
+    "url": "http://www.ciafiligranes.net/en/shows/freakfrac/"
+   },
+   {
+    "name": "Cia. Victoria Sickness – circo travesti",
+    "url": "http://victoriasickness.com/"
+   },
+   {
+    "name": "Tub d'assaig – xanques i tallers de circ",
+    "url": "https://tubdassaig.com/escola-18/"
+   },
+   {
+    "name": "Jonglirium e.V. – circus youth camps",
+    "url": "http://jonglirium.com"
+   }
+  ],
+  "media": [
+   {
+    "name": "YouTube – productions",
+    "url": "https://www.youtube.com/playlist?list=PLTqnZANa0FL17FiulK_zItIQJKzXpIGKc"
+   },
+   {
+    "name": "Flickr – productions",
+    "url": "https://flickr.com/photos/bicialta01/albums"
+   },
+   {
+    "name": "YouTube – music videos & documentaries",
+    "url": "https://www.youtube.com/playlist?list=PLTqnZANa0FL2bbWiG9Dh6fpbuGIY_EWWB"
+   },
+   {
+    "name": "Mastodon · @bicialta@social.anartist.org",
+    "url": "https://social.anartist.org/@bicialta"
+   }
+  ],
+  "archive": [
+   {
+    "name": "Cycling Circus 2009–2010 · Germany–China",
+    "url": "https://www.flickr.com/photos/2wheels4change/albums/"
+   },
+   {
+    "name": "Cycling Circus 2010–2011 · Japan–Serbia",
+    "url": "https://www.flickr.com/photos/2wheels4change_02/albums/"
+   },
+   {
+    "name": "Cycling Circus 2012–2014 · Poland–Palestine",
+    "url": "https://www.flickr.com/photos/203065727@N06/albums"
+   },
+   {
+    "name": "Jonglirium – project photos",
+    "url": "https://www.flickr.com/photos/65125190@N04/albums/"
+   },
+   {
+    "name": "Tallbikes",
+    "url": "https://www.flickr.com/photos/65125190@N04/albums/72157678441443078"
+   },
+   {
+    "name": "Rebel clowning",
+    "url": "https://www.flickr.com/photos/203065727@N06/albums/72177720327081302"
+   },
+   {
+    "name": "1000 NO WAR",
+    "url": "https://www.flickr.com/photos/bicialta/albums/72177720312775230"
+   },
+   {
+    "name": "Street music 2010–2015",
+    "url": "https://www.soundclick.com/artist/default.cfm?bandid=1216138"
+   },
+   {
+    "name": "antagon theaterAKTion",
+    "url": "http://www.antagon.de"
+   },
+   {
+    "name": "Sommerwerft Theater Festival",
+    "url": "http://www.sommerwerft.de"
+   }
+  ],
+  "support": [
+   {
+    "name": "PayPal",
+    "url": "https://paypal.me/contaminaperpetua"
+   },
+   {
+    "name": "Wallapop",
+    "url": "https://es.wallapop.com/user/tylef-150319211"
+   }
+  ],
+  "email": "VENDAVAL@anartist.org",
+  "linktree": "https://linktr.ee/bicialta"
  }
 }
