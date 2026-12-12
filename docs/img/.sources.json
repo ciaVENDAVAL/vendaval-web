@@ -171,6 +171,10 @@
 "hash": "2a5b1e94514038ed8f8c3712097a0557e8f7e6be",
 "slug": "el-joc-etern-title-y-dibujo-1"
 },
+"era_una_espiral.jpg": {
+"hash": "ee5313f202ee8d1a03b41998d1415fcb04d203f0",
+"slug": "era-una-espiral"
+},
 "footer_images_12.jpg": {
 "hash": "b5ac4f300a3a7027f0b2df5cf4a9f4267683d392",
 "slug": "amigui-footer-12"
@@ -279,6 +283,18 @@
 "hash": "2ac67b828102728a96ef80563caf59b9caf4bfbb",
 "slug": "logo-filigranes"
 },
+"monica_cover_danza.jpg": {
+"hash": "db630f0e798dbaee0d2413f8f52255a75fb96c8b",
+"slug": "monica-cover-danza"
+},
+"monica_danza_bosque_1.jpg": {
+"hash": "21d3176b734c874c352a1e63765a8aa69f858cea",
+"slug": "monica-danza-bosque-1"
+},
+"monica_danza_bosque_2.jpg": {
+"hash": "ac00af935969e8cdd9ae7115ba1e5b1374e2d740",
+"slug": "monica-danza-bosque-2"
+},
 "monica_escena_1.jpg": {
 "hash": "0dc3a6b6622c7d9e748d8c28dd8726b4c01dd0c6",
 "slug": "monica-escena-1"
@@ -290,6 +306,10 @@
 "monica_pintura_manos.jpg": {
 "hash": "f68dc80e9fd287c5a131c183018ee502e3f51da5",
 "slug": "monica-pintura-manos"
+},
+"monica_retrato.jpg": {
+"hash": "3ba24cd40b7ad0db66e660c2cd6e0f971887a46a",
+"slug": "monica-retrato"
 },
 "octopus_plush.jpg": {
 "hash": "08ae7b7b2a2d84e79ccd24ab9d6bd59325c32610",
