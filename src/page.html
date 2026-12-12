@@ -296,7 +296,7 @@
   <div class="wrap bio">
     <h1>{{ M.title }}</h1>
     <p class="lead">{{ M.lead }}</p>
-    <figure class="bio-photo"><img src="{{ R }}img/{{ monica.photo }}-1600.webp" alt="Mónica Romero" style="width:100%;max-width:560px;height:auto"><figcaption><small>{{ M.photo }}</small></figcaption></figure>
+    <figure class="bio-photo"><img src="{{ R }}img/{{ monica.photo }}-1600.webp" alt="Mónica Romero" style="width:100%;max-width:560px;height:auto"></figure>
     {% for p in M.text %}<p>{{ p|festlinks }}</p>{% endfor %}
     <p><a class="btn btn-small" href="{{ H }}workshops/#ws-movement">{{ M.ws }}</a></p>
     <h2>{{ M.cal }}</h2>
