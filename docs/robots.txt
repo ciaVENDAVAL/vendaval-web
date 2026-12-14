@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
+Disallow: /assets/edit.js
 Sitemap: https://vendaval.cat/sitemap.xml

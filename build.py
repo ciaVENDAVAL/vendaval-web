@@ -241,6 +241,28 @@ def build_links():
         lines.append(f'{SITE_URL}/{name}  (opens /<lang>/{target} in the reader\'s language; pt/gl/eu → es, oc → ca, else en)')
     (ROOT/'LINKS.txt').write_text('\n'.join(lines) + '\n')
 
+
+# ---------- old URLs found in search-engine reports (Dec 2026): old WordPress pages, Portuguese (removed 6 Nov 2026) -> current pages
+LEGACY_PAGES = {**{f'pt/{p}/': f'es/{p}/' for p in ('brass', 'el-joc-etern', 'freak-frac', 'imaginary-friend', 'artists', 'agenda', 'crew', 'workshops', 'downloads')},
+    'ca/salpar/': 'ca/', 'es/zarpar/': 'es/', 'en/set-sail/': 'en/', 'de/segel-setzen/': 'de/',
+    'ca/ca1/': 'ca/', 'es/es1/': 'es/', 'en/english/': 'en/', 'eu/': 'es/'}
+LEGACY_PDFS = {   # old PDF name -> current PDF (404.html sends the visitor on)
+    'VENDAVAL_El-Joc-Etern_EN_dossier.pdf': 'VENDAVAL_El-Joc-Etern_EN_dossier_2026-10.pdf',
+    'VENDAVAL_Amigui-Imaginari_PT_dossier_2026-10.pdf': 'VENDAVAL_Amigui-Imaginari_ES_dossier_2026-10.pdf',
+    'VENDAVAL_Stilts-Workshops_PT_easy-read_2026-10.pdf': 'VENDAVAL_Talleres-Zancos_ES_easy-read_2026-10.pdf',
+    'VENDAVAL-Brass_PT_rider_2026-10.pdf': 'VENDAVAL-Brass_ES_rider_2026-10.pdf',
+    'VENDAVAL-Brass_PT_easy-read_2026-10.pdf': 'VENDAVAL-Brass_ES_easy-read_2026-10.pdf',
+    'VENDAVAL-Brass_PT_dossier_2026-10.pdf': 'VENDAVAL-Brass_ES_dossier_2026-10.pdf',
+    'VENDAVAL-Brass_PT_access-rider_2026-11.pdf': 'VENDAVAL-Brass_ES_access-rider_2026-11.pdf',
+    'VENDAVAL-Brass-Concert-Placa_PT_rider_2026-10.pdf': 'VENDAVAL-Brass-Concert-Placa_ES_rider_2026-10.pdf'}
+def build_legacy():
+    for old, new in LEGACY_PAGES.items():
+        d = OUT/old
+        if (d/'index.html').exists() and 'http-equiv="refresh"' not in (d/'index.html').read_text(): sys.exit(f'legacy redirect /{old} collides with a real page')
+        d.mkdir(parents=True, exist_ok=True)
+        (d/'index.html').write_text(f'<!doctype html><meta charset="utf-8"><meta name="robots" content="noindex"><meta http-equiv="refresh" content="0; url=/{new}"><link rel="canonical" href="{SITE_URL}/{new}"><a href="/{new}">VENDAVAL</a>\n')
+    (OUT/'pt'/'index.html').write_text('<!doctype html><meta charset="utf-8"><meta name="robots" content="noindex"><meta http-equiv="refresh" content="0; url=/es/"><a href="/es/">VENDAVAL</a>\n')
+
 # ---------- structured data (SEO)
 def short_desc(x, n=158):
     # search snippets show ~155 characters: cut at a word (or, in Japanese, at a full stop), never mid-word
@@ -347,14 +369,15 @@ def render():
     codes = json.dumps(langs)
     (OUT/'index.html').write_text(f'''<!doctype html><html lang="ca"><meta charset="utf-8"><title>Cia. VENDAVAL</title>
 <meta name="viewport" content="width=device-width, initial-scale=1"><link rel="icon" href="favicon.ico" sizes="any"><link rel="apple-touch-icon" href="img/apple-touch-icon.png"><link rel="me" href="https://social.anartist.org/@bicialta">
-<meta name="description" content="{i18n[data['site']['default_lang']]['meta']['description']}"><link rel="canonical" href="{SITE_URL}/">{''.join(f'<link rel="alternate" hreflang="{i18n[l]["html_lang"]}" href="{SITE_URL}/{l}/">' for l in langs)}<link rel="alternate" hreflang="x-default" href="{SITE_URL}/">
+<meta name="description" content="{i18n[data['site']['default_lang']]['meta']['description']}">{''.join(f'<link rel="alternate" hreflang="{i18n[l]["html_lang"]}" href="{SITE_URL}/{l}/">' for l in langs)}<link rel="alternate" hreflang="x-default" href="{SITE_URL}/">
 <meta property="og:title" content="Cia. VENDAVAL"><meta property="og:image" content="{SITE_URL}/og/photo-{data['hero_slides'][0]['image']}.jpg">
 <script>var L={codes};{pick_lang_js("L.indexOf(c)>=0")}location.replace(k+"/");</script>
 <p>{' · '.join(f'<a href="{l}/">{i18n[l]["lang_name"]}</a>' for l in langs)}</p></html>
 ''')
     (OUT/'404.html').write_text(f'''<!doctype html><html><meta charset="utf-8"><title>VENDAVAL</title><meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="stylesheet" href="/assets/style.css"><body><main class="sec"><div class="wrap"><h1>404</h1><p><a href="/">VENDAVAL.cat</a></p>
-<p>{' · '.join(f'<a href="/{l}/">{i18n[l]["lang_name"]}</a>' for l in langs)}</p></div></main></body></html>
+<p>{' · '.join(f'<a href="/{l}/">{i18n[l]["lang_name"]}</a>' for l in langs)}</p></div></main>
+<script>var R={json.dumps(LEGACY_PDFS)},f=location.pathname.split("/").pop();if(location.pathname.indexOf("/pdf/")===0&&R[f])location.replace("/pdf/"+R[f]);</script></body></html>
 ''')
     import tools.og as og
     og.make(OUT, force='--og' in sys.argv)
@@ -362,7 +385,7 @@ def render():
     if data['site'].get('domain_live'): (OUT/'CNAME').write_text(data['site']['domain'] + '\n')
     elif (OUT/'CNAME').exists(): (OUT/'CNAME').unlink()
     (OUT/'.nojekyll').write_text('')
-    (OUT/'robots.txt').write_text(f'User-agent: *\nAllow: /\nSitemap: https://{data["site"]["domain"]}/sitemap.xml\n')
+    (OUT/'robots.txt').write_text(f'User-agent: *\nAllow: /\nDisallow: /assets/edit.js\nSitemap: https://{data["site"]["domain"]}/sitemap.xml\n')
     # sitemap: every page with its 7 language versions (hreflang), plus the Chimera Opera toy
     paths = list(dict.fromkeys(u.split('/', 4)[4] if u.count('/') >= 4 else '' for u in urls))
     def alts(p): return ''.join(f'<xhtml:link rel="alternate" hreflang="{i18n[l]["html_lang"]}" href="{SITE_URL}/{l}/{p}"/>' for l in langs) + f'<xhtml:link rel="alternate" hreflang="x-default" href="{SITE_URL}/"/>'
@@ -384,5 +407,5 @@ def check():
             if not (OUT/u).exists(): print(f'  ! missing PDF {u}')
 
 if __name__ == '__main__':
-    build_static(); build_press(); build_links(); render(); add_link_previews(); check()
+    build_static(); build_press(); build_links(); render(); build_legacy(); add_link_previews(); check()
     print(f'built {len(langs)} languages → docs/')
