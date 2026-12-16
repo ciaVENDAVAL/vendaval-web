@@ -323,6 +323,7 @@
     <p class="lead">{{ M.lead }}</p>
     <figure class="bio-photo"><img src="{{ R }}img/{{ D.photo }}-1600.webp" alt="tyle fernández" style="width:100%;max-width:560px;height:auto"></figure>
     {% for p in M.text %}<p>{{ p|festlinks }}</p>{% endfor %}
+    <p class="plain-link"><a href="{{ H }}workshops/#ws-stilts">{{ M.stilts_ws }}</a></p>
     <h2>{{ M.now }}</h2>
     <dl class="proj">{% for g in D.now %}<dt>{{ g.project }}</dt><dd>{% for x in g.links %}<a href="{{ x.url }}" rel="noopener" target="_blank">{{ x.name }} {{ icon('open-in-new') }}</a>{% if not loop.last %} · {% endif %}{% endfor %}</dd>{% endfor %}</dl>
     <h2>{{ M.photos }}</h2>
