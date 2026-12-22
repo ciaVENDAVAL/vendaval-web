@@ -596,7 +596,8 @@
   }
   function onFish(x, y) {
     for (var i = 0; i < schools.length; i++) {
-      var sc = schools[i], R = 24 * scale() * (sc.zf || 1); if (sc.ptr != null) continue;
+      var sc = schools[i], R = 48 * scale() * (sc.zf || 1); if (sc.ptr != null) continue;   // big target: fish are small and quick
+      if (Math.hypot(sc.x - x, sc.y - y) < 110 * scale() * (sc.zf || 1)) return sc;
       for (var j = 0; j < sc.fish.length; j++) { var f = sc.fish[j]; if (Math.abs(f.x - x) < R && Math.abs(f.y - y) < R) return sc; }
     }
     return null;
