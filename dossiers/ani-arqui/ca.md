@@ -30,7 +30,7 @@ Un robot aquàtic a l'estil de Neptú, amb estètica anime i mecha:
 
 Una rèplica del carnyx que es pot tocar: uns 2 m de llargada, que es porta vertical perquè el pavelló amb cap de senglar s'aixequi per sobre del públic. El seu so arriba a carrers sencers.
 
-tyle fernández toca instruments de vent metall, així que el gegant no només porta l'instrument: toca amb la banda, respon als músics i crida el públic al joc. La rèplica la farà un artesà especialitzat en instruments de vent històrics.
+tyle fernández toca instruments de vent, així que el gegant no només porta l'instrument: toca amb la banda, respon als músics i crida el públic al joc. La rèplica la farà un artesà especialitzat en instruments de vent històrics.
 
 ## Formats
 

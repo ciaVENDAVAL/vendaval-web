@@ -7,7 +7,7 @@
   "description": "Una banda de vents itinerant amb personatges en xanques i monocicle. El públic aprèn els nostres senyals de mans i dirigeix la banda. Espectacles de carrer per a totes les edats, des de Barcelona i Terrassa.",
   "pages": {
    "agenda": "Pròximes i anteriors actuacions de la Cia. VENDAVAL a festivals i pobles de Catalunya i de tot Europa.",
-   "artists": "Coneix l'equip de música i circ de la Cia. VENDAVAL: metalls, saxos, bateria, xanques, monocicle i malabars, des de Barcelona i Terrassa.",
+   "artists": "Coneix l'equip de música i circ de la Cia. VENDAVAL: brass, saxos, bateria, xanques, monocicle i malabars, des de Barcelona i Terrassa.",
    "workshops": "Tallers de xanques, circ, bombolles de sabó i música per a infants i persones adultes, juntament amb els nostres espectacles. Viatgem al vostre espai des de Barcelona.",
    "downloads": "Dossiers, riders tècnics, fotos de premsa i logotips de la Cia. VENDAVAL en 7 idiomes, per a la programació i la premsa.",
    "crew": "Uneix-te a la tripulació de VENDAVAL: troba el teu nom de criatura marina i juga amb la banda.",
@@ -32,7 +32,7 @@
  },
  "hero": {
   "kicker": "Banda de carrer i circ · Barcelona · Terrassa",
-  "title": "Una banda de metall pren les indicacions del públic",
+  "title": "Una banda de vents pren les indicacions del públic",
   "sub": "Sis músics, una persona en xanques i una en monocicle. Dirigim la banda amb senyals de mans, els ensenyem a la gent que ens envolta i deixem que prenguin el comandament.",
   "cta_book": "Demana una data",
   "cta_video": "Mira el tràiler",

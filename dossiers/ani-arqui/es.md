@@ -30,7 +30,7 @@ Un robot acuático al estilo de Neptuno, con estética anime y mecha:
 
 Una réplica del carnyx que se puede tocar: unos 2 m de largo, que se lleva en vertical para que el pabellón con cabeza de jabalí se alce por encima del público. Su sonido llega a calles enteras.
 
-tyle fernández toca instrumentos de viento metal, así que el gigante no solo lleva el instrumento: toca con la banda, responde a los músicos y llama al público al juego. La réplica la hará un artesano especializado en instrumentos de viento históricos.
+tyle fernández toca instrumentos de viento, así que el gigante no solo lleva el instrumento: toca con la banda, responde a los músicos y llama al público al juego. La réplica la hará un artesano especializado en instrumentos de viento históricos.
 
 ## Formatos
 
