@@ -50,6 +50,11 @@ def fix_photos():
     for x in data['workshop_groups']:
         x['photo'] = photo_ref(x['photo'])
         x['gallery'] = [photo_ref(y) for y in x.get('gallery', [])]
+    for p, one, many in (('monica', ('photo', 'costume_result'), ('costumes', 'murals')), ('tyle', ('photo',), ('photos',))):
+        x = data.get(p) or {}
+        for k in one:
+            if x.get(k): x[k] = photo_ref(x[k])
+        for k in many: x[k] = [photo_ref(y) for y in x.get(k, [])]
     data['workshops_gallery'] = [photo_ref(y) for y in data['workshops_gallery']]
 fix_photos()
 

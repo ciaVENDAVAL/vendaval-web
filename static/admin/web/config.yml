@@ -764,6 +764,32 @@ collections:
             required: false
             i18n: true
           i18n: true
+        - name: movement
+          label: Movement
+          widget: object
+          collapsed: true
+          fields:
+          - name: title
+            label: Title
+            widget: string
+            required: false
+            i18n: true
+          - name: items
+            label: Items
+            widget: list
+            required: false
+            i18n: true
+          - name: text
+            label: Text
+            widget: list
+            required: false
+            i18n: true
+          - name: after
+            label: After
+            widget: text
+            required: false
+            i18n: true
+          i18n: true
         i18n: true
       - name: ask
         label: Ask
@@ -976,6 +1002,22 @@ collections:
             required: false
             i18n: true
           i18n: true
+        - name: monica
+          label: Monica
+          widget: object
+          collapsed: true
+          fields:
+          - name: origin
+            label: Origin
+            widget: string
+            required: false
+            i18n: true
+          - name: roles
+            label: Roles
+            widget: text
+            required: false
+            i18n: true
+          i18n: true
         i18n: true
       - name: link_by_gender
         label: Link by gender
@@ -1000,6 +1042,11 @@ collections:
         i18n: true
       - name: also
         label: Also
+        widget: string
+        required: false
+        i18n: true
+      - name: apcc
+        label: Apcc
         widget: string
         required: false
         i18n: true
@@ -1102,6 +1149,11 @@ collections:
           i18n: true
         - name: circ
           label: Circ
+          widget: string
+          required: false
+          i18n: true
+        - name: monica
+          label: Monica
           widget: string
           required: false
           i18n: true
@@ -1720,6 +1772,150 @@ collections:
         i18n: true
       - name: more
         label: More
+        widget: string
+        required: false
+        i18n: true
+      i18n: true
+    - name: monica
+      label: Monica
+      widget: object
+      collapsed: true
+      fields:
+      - name: title
+        label: Title
+        widget: string
+        required: false
+        i18n: true
+      - name: lead
+        label: Lead
+        widget: text
+        required: false
+        i18n: true
+      - name: text
+        label: Text
+        widget: list
+        required: false
+        i18n: true
+      - name: ws
+        label: Ws
+        widget: string
+        required: false
+        i18n: true
+      - name: cal
+        label: Cal
+        widget: string
+        required: false
+        i18n: true
+      - name: web
+        label: Web
+        widget: string
+        required: false
+        i18n: true
+      - name: photo
+        label: Photo
+        widget: string
+        required: false
+        i18n: true
+      - name: months
+        label: Months
+        widget: list
+        required: false
+        i18n: true
+      - name: costumes
+        label: Costumes
+        widget: object
+        collapsed: true
+        fields:
+        - name: title
+          label: Title
+          widget: string
+          required: false
+          i18n: true
+        - name: text
+          label: Text
+          widget: list
+          required: false
+          i18n: true
+        - name: mockup
+          label: Mockup
+          widget: string
+          required: false
+          i18n: true
+        - name: result
+          label: Result
+          widget: string
+          required: false
+          i18n: true
+        i18n: true
+      - name: murals
+        label: Murals
+        widget: object
+        collapsed: true
+        fields:
+        - name: title
+          label: Title
+          widget: string
+          required: false
+          i18n: true
+        - name: text
+          label: Text
+          widget: string
+          required: false
+          i18n: true
+        i18n: true
+      i18n: true
+    - name: tyle
+      label: Tyle
+      widget: object
+      collapsed: true
+      fields:
+      - name: title
+        label: Title
+        widget: string
+        required: false
+        i18n: true
+      - name: lead
+        label: Lead
+        widget: text
+        required: false
+        i18n: true
+      - name: text
+        label: Text
+        widget: list
+        required: false
+        i18n: true
+      - name: photos
+        label: Photos
+        widget: string
+        required: false
+        i18n: true
+      - name: stilts_ws
+        label: Stilts ws
+        widget: string
+        required: false
+        i18n: true
+      - name: now
+        label: Now
+        widget: string
+        required: false
+        i18n: true
+      - name: media
+        label: Media
+        widget: string
+        required: false
+        i18n: true
+      - name: archive
+        label: Archive
+        widget: string
+        required: false
+        i18n: true
+      - name: support
+        label: Support
+        widget: string
+        required: false
+        i18n: true
+      - name: contact
+        label: Contact
         widget: string
         required: false
         i18n: true
@@ -3308,6 +3504,97 @@ collections:
             label: 日本語
             widget: string
             required: false
+      - name: monica_dossier
+        label: monica dossier
+        widget: object
+        collapsed: true
+        required: false
+        fields:
+        - name: show
+          label: Show
+          widget: string
+          readonly: true
+          required: false
+        - name: kind
+          label: Kind
+          widget: string
+          readonly: true
+          required: false
+        - name: short
+          label: Short link name
+          widget: string
+          readonly: true
+          required: false
+          hint: www.VENDAVAL.cat/dossier/hacer-visible/<lang>/ always gives the PDF below.
+        - name: files
+          label: PDF per language
+          widget: object
+          required: false
+          hint: 'Path of each PDF (pdf/… = static/pdf/… in the repo). To replace a PDF keep the same file name: Assets → PDFs → upload with the same name → Replace.'
+          fields:
+          - name: ca
+            label: Català
+            widget: string
+            required: false
+          - name: es
+            label: Castellano
+            widget: string
+            required: false
+          - name: en
+            label: English
+            widget: string
+            required: false
+          - name: de
+            label: Deutsch
+            widget: string
+            required: false
+          - name: fr
+            label: Français
+            widget: string
+            required: false
+          - name: it
+            label: Italiano
+            widget: string
+            required: false
+          - name: ja
+            label: 日本語
+            widget: string
+            required: false
+        - name: manual
+          label: Replaced by hand on (per language)
+          widget: object
+          required: false
+          collapsed: true
+          hint: 'Fill in the date (yyyy-mm-dd) for a language whose PDF you replaced with a file made elsewhere: the build scripts then keep it. Empty = built from the text in “Dossiers & riders”.'
+          fields:
+          - name: ca
+            label: Català
+            widget: string
+            required: false
+          - name: es
+            label: Castellano
+            widget: string
+            required: false
+          - name: en
+            label: English
+            widget: string
+            required: false
+          - name: de
+            label: Deutsch
+            widget: string
+            required: false
+          - name: fr
+            label: Français
+            widget: string
+            required: false
+          - name: it
+            label: Italiano
+            widget: string
+            required: false
+          - name: ja
+            label: 日本語
+            widget: string
+            required: false
       required: false
     - name: download_boxes
       label: Downloads · boxes
@@ -3353,6 +3640,8 @@ collections:
           value: friend_easy
         - label: xanques_easy
           value: xanques_easy
+        - label: monica_dossier
+          value: monica_dossier
         required: false
       - name: press
         label: Press photos (ZIP)
@@ -3723,6 +4012,7 @@ collections:
         stefano: m
         lucas: m
         facu: m
+        monica: f
     - name: substitutes
       label: Substitutes
       widget: hidden
@@ -3833,6 +4123,8 @@ collections:
           value: friend_easy
         - label: xanques_easy
           value: xanques_easy
+        - label: monica_dossier
+          value: monica_dossier
       required: false
     - name: workshops_gallery
       label: Workshops · photo gallery
@@ -3932,6 +4224,230 @@ collections:
       required: false
       key_label: Name as written in the text
       value_label: Link
+    - name: monica
+      label: Page · Mónica
+      widget: object
+      collapsed: true
+      fields:
+      - name: photo
+        label: Main photo
+        widget: image
+        required: false
+        choose_url: false
+        media_folder: /source-images
+        public_folder: /source-images
+        hint: 'Choose or upload a photo (original, never cropped). The website makes the web sizes itself. Existing entries show a short name (e.g. amigui-1): that is the photo, keep it or choose another.'
+      - name: web
+        label: Website
+        widget: string
+        required: false
+      - name: instagram
+        label: Instagram link
+        widget: string
+        required: false
+      - name: whatsapp
+        label: WhatsApp link
+        widget: string
+        required: false
+      - name: email
+        label: Email
+        widget: string
+        required: false
+      - name: dates
+        label: Workshop dates
+        widget: list
+        collapsed: true
+        label_singular: date
+        summary: '{{fields.date}} · {{fields.place}}'
+        fields:
+        - name: date
+          label: Date
+          widget: string
+          required: false
+          hint: YYYY-MM-DD, e.g. 2027-01-17
+        - name: time
+          label: Time
+          widget: string
+          required: false
+        - name: place
+          label: Place
+          widget: string
+          required: false
+        - name: url
+          label: Link (optional)
+          widget: string
+          required: false
+        required: false
+      - name: costumes
+        label: Costume photos
+        widget: list
+        required: false
+        collapsed: true
+        hint: 'In order; drag to reorder. Each one: a photo from “Photos (originals)”.'
+        field:
+          name: photo
+          label: Photo
+          widget: image
+          required: false
+          choose_url: false
+          media_folder: /source-images
+          public_folder: /source-images
+          hint: 'Choose or upload a photo (original, never cropped). The website makes the web sizes itself. Existing entries show a short name (e.g. amigui-1): that is the photo, keep it or choose another.'
+      - name: costume_result
+        label: Costume · result photo
+        widget: image
+        required: false
+        choose_url: false
+        media_folder: /source-images
+        public_folder: /source-images
+        hint: 'Choose or upload a photo (original, never cropped). The website makes the web sizes itself. Existing entries show a short name (e.g. amigui-1): that is the photo, keep it or choose another.'
+      - name: murals
+        label: Mural photos
+        widget: list
+        required: false
+        collapsed: true
+        hint: 'In order; drag to reorder. Each one: a photo from “Photos (originals)”.'
+        field:
+          name: photo
+          label: Photo
+          widget: image
+          required: false
+          choose_url: false
+          media_folder: /source-images
+          public_folder: /source-images
+          hint: 'Choose or upload a photo (original, never cropped). The website makes the web sizes itself. Existing entries show a short name (e.g. amigui-1): that is the photo, keep it or choose another.'
+      required: false
+    - name: tyle
+      label: Page · tyle
+      widget: object
+      collapsed: true
+      fields:
+      - name: photo
+        label: Main photo
+        widget: image
+        required: false
+        choose_url: false
+        media_folder: /source-images
+        public_folder: /source-images
+        hint: 'Choose or upload a photo (original, never cropped). The website makes the web sizes itself. Existing entries show a short name (e.g. amigui-1): that is the photo, keep it or choose another.'
+      - name: photos
+        label: Photo gallery
+        widget: list
+        required: false
+        collapsed: true
+        hint: 'In order; drag to reorder. Each one: a photo from “Photos (originals)”.'
+        field:
+          name: photo
+          label: Photo
+          widget: image
+          required: false
+          choose_url: false
+          media_folder: /source-images
+          public_folder: /source-images
+          hint: 'Choose or upload a photo (original, never cropped). The website makes the web sizes itself. Existing entries show a short name (e.g. amigui-1): that is the photo, keep it or choose another.'
+      - name: now
+        label: Projects now
+        widget: list
+        collapsed: true
+        summary: '{{fields.project}}'
+        fields:
+        - name: project
+          label: Project
+          widget: string
+          required: false
+        - name: links
+          label: Links
+          widget: list
+          summary: '{{fields.name}}'
+          fields:
+          - name: name
+            label: Name
+            widget: string
+            required: false
+          - name: url
+            label: Link
+            widget: string
+            required: false
+          required: false
+        required: false
+      - name: media
+        label: Videos and media
+        widget: list
+        collapsed: true
+        summary: '{{fields.project}}'
+        fields:
+        - name: project
+          label: Project
+          widget: string
+          required: false
+        - name: links
+          label: Links
+          widget: list
+          summary: '{{fields.name}}'
+          fields:
+          - name: name
+            label: Name
+            widget: string
+            required: false
+          - name: url
+            label: Link
+            widget: string
+            required: false
+          required: false
+        required: false
+      - name: archive
+        label: Earlier projects
+        widget: list
+        collapsed: true
+        summary: '{{fields.project}}'
+        fields:
+        - name: project
+          label: Project
+          widget: string
+          required: false
+        - name: links
+          label: Links
+          widget: list
+          summary: '{{fields.name}}'
+          fields:
+          - name: name
+            label: Name
+            widget: string
+            required: false
+          - name: url
+            label: Link
+            widget: string
+            required: false
+          required: false
+        required: false
+      - name: support
+        label: Support links
+        widget: list
+        collapsed: true
+        summary: '{{fields.name}}'
+        fields:
+        - name: name
+          label: Name
+          widget: string
+          required: false
+        - name: url
+          label: Link
+          widget: string
+          required: false
+        required: false
+      - name: email
+        label: Email
+        widget: string
+        required: false
+      - name: linktree
+        label: Linktree link
+        widget: string
+        required: false
+      - name: whatsapp
+        label: WhatsApp link
+        widget: string
+        required: false
+      required: false
 - name: dossiers
   label: Dossiers & riders (PDF texts)
   icon: picture_as_pdf
@@ -4200,7 +4716,7 @@ collections:
       fields:
       - name: tyle
         label: Tyle
-        widget: string
+        widget: text
         required: false
         i18n: true
       - name: alian

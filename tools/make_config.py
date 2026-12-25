@@ -98,6 +98,11 @@ def photos(name, label, hint=None):
     return {'name': name, 'label': label, 'widget': 'list', 'required': False, 'collapsed': True,
             'hint': (hint or 'In order; drag to reorder.') + ' Each one: a photo from “Photos (originals)”.',
             'field': photo('photo', 'Photo')}
+def text(name, label): return {'name': name, 'label': label, 'widget': 'string', 'required': False}
+def project_links(name, label):
+    return {'name': name, 'label': label, 'widget': 'list', 'collapsed': True, 'summary': '{{fields.project}}',
+            'fields': [text('project', 'Project'), {'name': 'links', 'label': 'Links', 'widget': 'list', 'summary': '{{fields.name}}',
+                                                    'fields': [text('name', 'Name'), text('url', 'Link')]}]}
 def hidden(k, v):
     return {'name': k, 'label': human(k), 'widget': 'hidden', 'default': v}
 
@@ -198,6 +203,17 @@ data_fields = [
                  'fields': [{'name': 'name', 'label': 'Name', 'widget': 'string'}, {'name': 'url', 'label': 'Link', 'widget': 'string', 'required': False}]}]},
     {'name': 'festival_links', 'label': 'Festival links (names linked in “The company”)', 'widget': 'keyvalue', 'required': False,
      'key_label': 'Name as written in the text', 'value_label': 'Link'},
+    {'name': 'monica', 'label': 'Page · Mónica', 'widget': 'object', 'collapsed': True, 'fields': [
+        photo('photo', 'Main photo'), text('web', 'Website'), text('instagram', 'Instagram link'), text('whatsapp', 'WhatsApp link'), text('email', 'Email'),
+        {'name': 'dates', 'label': 'Workshop dates', 'widget': 'list', 'collapsed': True, 'label_singular': 'date', 'summary': '{{fields.date}} · {{fields.place}}',
+         'fields': [dict(text('date', 'Date'), hint='YYYY-MM-DD, e.g. 2027-01-17'), text('time', 'Time'), text('place', 'Place'), text('url', 'Link (optional)')]},
+        photos('costumes', 'Costume photos'), photo('costume_result', 'Costume · result photo'), photos('murals', 'Mural photos')]},
+    {'name': 'tyle', 'label': 'Page · tyle', 'widget': 'object', 'collapsed': True, 'fields': [
+        photo('photo', 'Main photo'), photos('photos', 'Photo gallery'),
+        project_links('now', 'Projects now'), project_links('media', 'Videos and media'), project_links('archive', 'Earlier projects'),
+        {'name': 'support', 'label': 'Support links', 'widget': 'list', 'collapsed': True, 'summary': '{{fields.name}}',
+         'fields': [text('name', 'Name'), text('url', 'Link')]},
+        text('email', 'Email'), text('linktree', 'Linktree link'), text('whatsapp', 'WhatsApp link')]},
 ]
 def optional(fs):   # site data: entries differ (not every box has PDFs…), so nothing is required except the agenda dates
     for f in fs:
