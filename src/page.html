@@ -214,6 +214,14 @@
         <h1 class="show-title">{{ st.name }}</h1>
         {% set ez = t.easy.get('show', {}).get(s.id) %}{% if ez %}<div class="std">{% endif %}{% for p in st.text %}<p>{{ p }}</p>{% endfor %}{% if ez %}</div>
         <div class="easy">{% for p in ez %}<p>{{ p }}</p>{% endfor %}</div>{% endif %}
+        {% if s.video %}<figure class="video show-video">
+          <div class="lite" data-src="https://www.youtube-nocookie.com/embed/{{ video.id }}?autoplay=1&amp;rel=0&amp;playsinline=1">
+            <img loading="lazy" src="{{ R }}img/{{ video.poster }}-800.webp" alt="">
+            <button type="button" class="play" aria-label="{{ t.video.play }}: {{ t.video['items'][video.key] }}">{{ icon('play') }}</button>
+            <p class="consent">{{ t.video.consent }}</p>
+          </div>
+          <figcaption><a href="https://youtu.be/{{ video.id }}" rel="noopener" target="_blank">{{ t.video['items'][video.key] }}</a></figcaption>
+        </figure>{% endif %}
         {% if st.sheet %}<table class="sheet"><caption>{{ t.shows.sheet }}</caption>{% for r in st.sheet %}<tr><th scope="row">{{ r.a }}</th><td>{{ r.b }}</td></tr>{% endfor %}</table>{% endif %}
       </div>
     </div>

@@ -1928,6 +1928,10 @@ collections:
         widget: string
         readonly: true
         required: false
+      - name: video
+        label: Show the promo video above the show sheet
+        widget: boolean
+        required: false
       - name: cover
         label: Cover photo
         widget: image

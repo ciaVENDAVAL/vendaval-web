@@ -155,6 +155,7 @@ data_fields = [
      'allow_add': False, 'allow_remove': False, 'hint': 'Texts of each show: “Web texts → Shows · each show page”. Order = selling order.',
      'fields': [{'name': 'id', 'label': 'Show id', 'widget': 'string', 'readonly': True},
                 {'name': 'slug', 'label': 'Web address', 'widget': 'string', 'readonly': True},
+                {'name': 'video', 'label': 'Show the promo video above the show sheet', 'widget': 'boolean', 'required': False},
                 photo('cover', 'Cover photo'), photos('side', 'Photos next to the text'), photos('gallery', 'Gallery'),
                 {'name': 'link', 'label': 'Extra link (optional)', 'widget': 'string', 'required': False}]},
     {'name': 'video', 'label': 'Video (home)', 'widget': 'object', 'collapsed': True, 'fields': [

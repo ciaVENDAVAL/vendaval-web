@@ -182,6 +182,11 @@ html.a11y-dark .facts{border-color:#f5ebdd;color:var(--ink)}
 .dl-draft{background:none;color:var(--rust);font:500 var(--fs-label)/1 var(--label);text-transform:none;letter-spacing:0;padding:0;border-radius:0;margin-left:6px}
 .dlcard h3{font-family:var(--head);text-transform:uppercase}
 
+/* promo video on a show page, above the show sheet */
+.show-video{margin:1.4em 0 0}
+.show-video .lite img{object-fit:contain}
+.show-video .lite .consent{color:#fff}
+.show-video figcaption{color:inherit;font-size:var(--fs-small)}
 /* show sheet: two columns */
 .sheet{border-collapse:collapse;width:100%;margin:1.4em 0 .4em;font-size:var(--fs-body)}
 .sheet caption{text-align:left;font:500 var(--fs-sub) var(--label);color:var(--rust);padding-bottom:.4em}
