@@ -226,12 +226,16 @@ def build_links():
     # language-free page links: /brass/ -> /<visitor's language>/brass/ ; /music/ -> /<lang>/workshops/#ws-music
     pages = {s['slug']: s['slug'] + '/' for s in data['shows']}
     pages['workshops'] = 'workshops/'
-    for alias in ('tallers', 'talleres'): pages[alias] = 'workshops/'  # same as /workshops/ (visitor's language)
+    for alias in ('tallers', 'talleres', 'ateliers', 'laboratori'): pages[alias] = 'workshops/'  # same as /workshops/ (visitor's language)
     # show names in the other languages (visitor's language, like the slug itself)
     for alias, slug in {'amigui-imaginari': 'imaginary-friend', 'vendaval-brass': 'brass',
                         'el-juego-eterno': 'el-joc-etern', 'the-eternal-game': 'el-joc-etern', 'das-ewige-spiel': 'el-joc-etern',
                         'le-jeu-eternel': 'el-joc-etern', 'il-gioco-eterno': 'el-joc-etern'}.items(): pages[alias] = slug + '/'
     for g in data['workshop_groups']: pages[g['id']] = f"workshops/#ws-{g['id']}"
+    # workshop names in the other languages (visitor's language)
+    for gid, names in {'stilts': 'xanques zancos stelzen echasses trampoli', 'circus': 'circ circo zirkus cirque',
+                       'music': 'musica musik musique', 'movement': 'moviment movimiento bewegung mouvement movimento'}.items():
+        for alias in names.split(): pages[alias] = f'workshops/#ws-{gid}'
     pages['monica'] = 'monica/'
     pages['tyle'] = 'tyle/'
     pages['artists'] = 'artists/'
