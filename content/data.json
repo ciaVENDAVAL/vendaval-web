@@ -115,34 +115,51 @@
     "windy-vespa-grinding"
    ],
    "gallery": [
-    "windy-fur-scales-back",
-    "windy-fur-scales-side",
-    "octopus-plush",
-    "windy-ship-wheel",
-    "tyle-glue-gun-fur",
     "img-0780",
-    "creating-windy-1",
-    "creating-windy-5",
-    "creating-windy-2",
-    "creating-windy-4",
-    "creating-windy-3",
-    "creating-el-joc-etern-8",
-    "creating-el-joc-etern-24",
-    "creating-el-joc-etern-6",
-    "creating-el-joc-etern-7",
-    "windy-cad-frame",
-    "windy-trailer-deck",
-    "windy-vespa-grinding",
-    "windy-vespa-motor",
-    "windy-welding-frame",
-    "windy-welding",
-    "windy-steering-part",
-    "windy-vespa-rear",
-    "windy-vespa-frame",
-    "boat-chicken-rudder",
-    "masks-boat-drummer",
-    "mask-rat-drummer",
-    "mask-owlcat-sail"
+    "octopus-plush"
+   ],
+   "gallery_groups": [
+    {
+     "id": "vespa",
+     "gallery": [
+      "windy-vespa-frame",
+      "windy-vespa-rear",
+      "windy-vespa-motor",
+      "windy-vespa-grinding",
+      "creating-windy-3",
+      "windy-welding",
+      "windy-steering-part",
+      "creating-windy-1",
+      "windy-ship-wheel",
+      "tyle-glue-gun-fur",
+      "windy-fur-scales-side",
+      "windy-fur-scales-back"
+     ]
+    },
+    {
+     "id": "trailer",
+     "gallery": [
+      "windy-cad-frame",
+      "windy-welding-frame",
+      "creating-el-joc-etern-24",
+      "windy-trailer-deck",
+      "creating-el-joc-etern-7",
+      "creating-el-joc-etern-6",
+      "creating-windy-4",
+      "creating-windy-2",
+      "boat-chicken-rudder",
+      "creating-windy-5"
+     ]
+    },
+    {
+     "id": "masks",
+     "gallery": [
+      "creating-el-joc-etern-8",
+      "mask-owlcat-sail",
+      "mask-rat-drummer",
+      "masks-boat-drummer"
+     ]
+    }
    ],
    "link": null
   },

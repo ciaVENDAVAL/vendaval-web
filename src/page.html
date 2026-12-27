@@ -230,6 +230,13 @@
       {% for g in s.gallery %}<a href="{{ R }}img/{{ g }}-1600.webp" class="gal"><img loading="lazy" src="{{ R }}img/{{ g }}-800.webp" alt="{{ st.name }} – {{ t.shows.photos|lower }} {{ loop.index }}"></a>{% endfor %}
     </div>
     {% endif %}
+    {% for gg in s.gallery_groups or [] %}{% set gt = st.gallery_titles[gg.id] %}
+    <section class="gal-group" id="photos-{{ gg.id }}">
+      <div class="wrap"><h2>{{ gt }}</h2></div>
+      <div class="gallery" aria-label="{{ t.shows.photos }} – {{ gt }}">
+        {% for g in gg.gallery %}<a href="{{ R }}img/{{ g }}-1600.webp" class="gal"><img loading="lazy" src="{{ R }}img/{{ g }}-800.webp" alt="{{ st.name }} – {{ gt }} {{ loop.index }}"></a>{% endfor %}
+      </div>
+    </section>{% endfor %}
     <div class="wrap show-facts">
       {% if not st.sheet %}<div class="facts">
         <h2>{{ t.shows.facts }}</h2>

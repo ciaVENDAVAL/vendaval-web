@@ -143,7 +143,12 @@
      "a": "対象",
      "b": "サーカス・演劇・音楽フェスティバル、地域のお祭り、学校"
     }
-   ]
+   ],
+   "gallery_titles": {
+    "vespa": "電動ベスパの製作",
+    "trailer": "トレーラーの製作",
+    "masks": "キメラの仮面"
+   }
   },
   "freakfrac": {
    "status": "coproduction",

@@ -143,7 +143,12 @@
      "a": "Für",
      "b": "Zirkus-, Theater- und Musikfestivals, Stadtfeste und Schulen"
     }
-   ]
+   ],
+   "gallery_titles": {
+    "vespa": "Bau der Elektro-Vespa",
+    "trailer": "Bau des Anhängers",
+    "masks": "Chimärenmasken"
+   }
   },
   "freakfrac": {
    "status": "coproduction",

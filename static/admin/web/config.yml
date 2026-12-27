@@ -463,6 +463,27 @@ collections:
           summary: '{{fields.a}} · {{fields.b}}'
           required: false
           i18n: true
+        - name: gallery_titles
+          label: Gallery titles
+          widget: object
+          collapsed: true
+          fields:
+          - name: vespa
+            label: Vespa
+            widget: string
+            required: false
+            i18n: true
+          - name: trailer
+            label: Trailer
+            widget: string
+            required: false
+            i18n: true
+          - name: masks
+            label: Masks
+            widget: string
+            required: false
+            i18n: true
+          i18n: true
         i18n: true
       - name: freakfrac
         label: Freakfrac
@@ -1231,7 +1252,7 @@ collections:
         i18n: true
       - name: intro
         label: Intro
-        widget: string
+        widget: text
         required: false
         i18n: true
       - name: invoice
@@ -2166,6 +2187,35 @@ collections:
           media_folder: /source-images
           public_folder: /source-images
           hint: 'Choose or upload a photo (original, never cropped). The website makes the web sizes itself. Existing entries show a short name (e.g. amigui-1): that is the photo, keep it or choose another.'
+      - name: gallery_groups
+        label: Gallery sections (with a title)
+        widget: list
+        required: false
+        collapsed: true
+        summary: '{{fields.id}}'
+        hint: 'Titles: “Web texts → Shows · each show page → Gallery titles”.'
+        allow_add: false
+        fields:
+        - name: id
+          label: Section id
+          widget: string
+          readonly: true
+          required: false
+        - name: gallery
+          label: Photos
+          widget: list
+          required: false
+          collapsed: true
+          hint: 'In order; drag to reorder. Each one: a photo from “Photos (originals)”.'
+          field:
+            name: photo
+            label: Photo
+            widget: image
+            required: false
+            choose_url: false
+            media_folder: /source-images
+            public_folder: /source-images
+            hint: 'Choose or upload a photo (original, never cropped). The website makes the web sizes itself. Existing entries show a short name (e.g. amigui-1): that is the photo, keep it or choose another.'
       - name: link
         label: Extra link (optional)
         widget: string

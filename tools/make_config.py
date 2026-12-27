@@ -162,6 +162,9 @@ data_fields = [
                 {'name': 'slug', 'label': 'Web address', 'widget': 'string', 'readonly': True},
                 {'name': 'video', 'label': 'Show the promo video above the show sheet', 'widget': 'boolean', 'required': False},
                 photo('cover', 'Cover photo'), photos('side', 'Photos next to the text'), photos('gallery', 'Gallery'),
+                {'name': 'gallery_groups', 'label': 'Gallery sections (with a title)', 'widget': 'list', 'required': False, 'collapsed': True, 'summary': '{{fields.id}}',
+                 'hint': 'Titles: “Web texts → Shows · each show page → Gallery titles”.', 'allow_add': False,
+                 'fields': [{'name': 'id', 'label': 'Section id', 'widget': 'string', 'readonly': True}, photos('gallery', 'Photos')]},
                 {'name': 'link', 'label': 'Extra link (optional)', 'widget': 'string', 'required': False}]},
     {'name': 'video', 'label': 'Video (home)', 'widget': 'object', 'collapsed': True, 'fields': [
         {'name': 'id', 'label': 'YouTube video id', 'widget': 'string', 'hint': 'The part after watch?v= in the YouTube link.'},

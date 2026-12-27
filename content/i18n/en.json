@@ -143,7 +143,12 @@
      "a": "For",
      "b": "Circus, theatre and music festivals, local festivals and schools"
     }
-   ]
+   ],
+   "gallery_titles": {
+    "vespa": "Building the electric Vespa",
+    "trailer": "Building the trailer",
+    "masks": "Chimera masks"
+   }
   },
   "freakfrac": {
    "status": "coproduction",

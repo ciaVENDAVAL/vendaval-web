@@ -43,6 +43,7 @@ def fix_photos():
     for x in data['shows']:
         x['cover'] = photo_ref(x['cover'])
         for k in ('side', 'gallery'): x[k] = [photo_ref(y) for y in x.get(k, [])]
+        for g in x.get('gallery_groups', []): g['gallery'] = [photo_ref(y) for y in g.get('gallery', [])]
     if data.get('video', {}).get('poster'): data['video']['poster'] = photo_ref(data['video']['poster'])
     for k, v in data['press'].items(): data['press'][k] = [photo_ref(y) for y in v]
     for x in data['artists'] + data.get('substitutes', []):

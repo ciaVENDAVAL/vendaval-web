@@ -143,7 +143,12 @@
      "a": "Para",
      "b": "Festivales de circo, teatro y música, fiestas mayores y escuelas"
     }
-   ]
+   ],
+   "gallery_titles": {
+    "vespa": "Construcción de la Vespa eléctrica",
+    "trailer": "Construcción del remolque",
+    "masks": "Máscaras quimera"
+   }
   },
   "freakfrac": {
    "status": "coproduction",
