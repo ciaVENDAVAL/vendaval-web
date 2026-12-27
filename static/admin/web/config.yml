@@ -468,6 +468,11 @@ collections:
           widget: object
           collapsed: true
           fields:
+          - name: games
+            label: Games
+            widget: string
+            required: false
+            i18n: true
           - name: vespa
             label: Vespa
             widget: string
