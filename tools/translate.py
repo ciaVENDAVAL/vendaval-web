@@ -279,6 +279,7 @@ def do_md(tpl, old_rev, dry):
     if not changed: return
     for l in changed: unflag(tpl, "(whole file)", [l])
     src, targets = decide(changed, None)
+    targets = [t for t in targets if t in paths]   # a dossier may not exist in every language (ani-arqui has no EN)
     easy = "/easy-" in tpl
     if src:
         ob, nb = blocks(old[src]), blocks(new[src])
