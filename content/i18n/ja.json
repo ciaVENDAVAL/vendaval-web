@@ -299,15 +299,15 @@
    "movement": {
     "title": "動きと遊び",
     "items": [
-     "Making the invisible visible",
-     "Dance",
-     "Physical theatre",
-     "Play"
+     "見えないものを見えるように",
+     "ダンス",
+     "フィジカルシアター",
+     "遊び"
     ],
     "text": [
-     "A lab of movement, play and self-discovery through art, led by Mónica Romero. Through movement, dance, drawing, massage, physical theatre and play we explore listening to yourself, spontaneity without judgement, looking and being looked at, and listening as a group. Physical contact is always optional."
+     "モニカ・ロメロが導く、アートを通した動きと遊び、自己発見のラボ。体の動き、ダンス、ドローイング、マッサージ、フィジカルシアター、遊びを使い、自分の声を聴くこと、評価を気にせず自由に動くこと、見ることと見られること、グループで聴き合うことを探ります。身体の接触はいつでも任意です。"
     ],
-    "after": "For adults, no experience needed, up to 15 participants. From 2 hours to a half day or a series of sessions, adapted to each venue's time and space."
+    "after": "大人向け、経験不問、定員15名。2時間から半日、または連続講座まで、会場の時間と空間に合わせて行います。"
    }
   },
   "ask": "こちらからご請求ください。",
@@ -607,41 +607,41 @@
  },
  "monica": {
   "title": "Mónica Romero",
-  "lead": "Multidisciplinary artist 🎨 Murals · portraits · costume · dance and physical theatre · movement and play workshops · stilts.",
+  "lead": "マルチディシプリナリー・アーティスト 🎨 壁画 · 肖像画 · 衣装 · ダンスとフィジカルシアター · 動きと遊びのワークショップ · スティルト（西洋竹馬）",
   "text": [
-   "She has danced since the age of 4 and trained in contemporary dance, contact improvisation, corporeal mime and physical theatre, clown and forum theatre, as well as group facilitation and nonviolent communication.",
-   "She has led massage and movement workshops at the Maxja Festival (Sardinia), dance and conscious movement in Barcelona, and theatre and play at the Espai Jove in La Floresta. She has accompanied community projects such as a garden with 60 families and murals in Barcelona and Lima.",
-   "In 2025 she premiered her first solo, 'Era una espiral', directed by Ángela Palacios. As Imaginario de Mónica she makes costumes for Cia. VENDAVAL."
+   "4歳からダンスを始め、コンテンポラリーダンス、コンタクト・インプロビゼーション、コーポリアル・マイム、フィジカルシアター、クラウン、フォーラムシアターを学ぶ。グループ・ファシリテーションと非暴力コミュニケーションも修める。",
+   "マクシャ・フェスティバル（Maxja、サルデーニャ）でマッサージと動き、バルセロナでダンスと意識的な動き、ラ・フロレスタのEspai Joveで演劇と遊びのワークショップを担当。60家族が参加する菜園や、バルセロナとリマでの壁画など、地域のプロジェクトにも携わる。",
+   "2025年、アンヘラ・パラシオス演出による初のソロ作品『Era una espiral』を初演。「Imaginario de Mónica」の名で、Cia. VENDAVALの衣装を制作している。"
   ],
-  "ws": "Her workshop: Making the invisible visible",
-  "cal": "Upcoming and recent dates",
-  "web": "Her website",
-  "photo": "Photo: self-portrait",
+  "ws": "ワークショップ：見えないものを見えるように",
+  "cal": "今後と最近の日程",
+  "web": "ウェブサイト",
+  "photo": "写真：セルフポートレート",
   "months": [
-   "Jan",
-   "Feb",
-   "Mar",
-   "Apr",
-   "May",
-   "Jun",
-   "Jul",
-   "Aug",
-   "Sep",
-   "Oct",
-   "Nov",
-   "Dec"
+   "1月",
+   "2月",
+   "3月",
+   "4月",
+   "5月",
+   "6月",
+   "7月",
+   "8月",
+   "9月",
+   "10月",
+   "11月",
+   "12月"
   ],
   "costumes": {
-   "title": "Costume design",
+   "title": "衣装デザイン",
    "text": [
-    "Mónica designs and makes VENDAVAL's costumes: patchwork shirts from offcuts and reclaimed fabric, and EVA-foam corals with plants that snap onto the arm. Each piece is unique and made to move, play music and survive the street."
+    "モニカはVENDAVALの衣装をデザインし、制作しています。端切れや再利用の布で作るパッチワークシャツ、そしてスナップボタンで腕に留める植物付きのEVAフォーム製サンゴ。どれも一点もので、動きやすく、演奏しやすく、路上でも長持ちするように作られています。"
    ],
-   "mockup": "Photo montage by tyle to visualise the style before buying fabric.",
-   "result": "The result: VENDAVAL on the street in Mónica's costumes."
+   "mockup": "布を買う前にスタイルを確かめるため、tyleが作ったフォトモンタージュ。",
+   "result": "完成：モニカの衣装で路上に立つVENDAVAL。"
   },
   "murals": {
-   "title": "Murals and painting",
-   "text": "She paints murals, including community murals, in Barcelona and Lima."
+   "title": "壁画と絵画",
+   "text": "バルセロナとリマで、地域の人々と作るものも含め、壁画を描いています。"
   }
  },
  "tyle": {
@@ -649,7 +649,7 @@
   "lead": "フィジカルシアター：音楽・サーカス・音響・照明。Cia. VENDAVAL の芸術監督・制作・配給。",
   "text": [
    "2003年から竹馬（スティルト）に乗り、2010年から20か国以上でサーカスを教える。竹馬、クラウン、トランペット、バリトンサックス、トロンボーン、アコーディオン、ゲーム。",
-   "antagon theaterAKTion（フランクフルト・アム・マイン）で7年間、ダンス・火・生演奏を伴う竹馬公演に出演し、10か国で120回以上上演。その後 Freak Frac（cia. Filigranes）、Circografía de una travesti（cia. Victoria Sickness）、2024年から Cia. VENDAVAL。",
+   "antagon theaterAKTion（フランクフルト・アム・マイン）で7年間、ダンス・火・生演奏を伴う竹馬公演に出演し、10か国で120回以上上演。その後 Freak Frac、XIU XIU（Cia. Filigranes）、Circografía de una travesti（Cia. Victoria Sickness）、2024年から Cia. VENDAVAL。",
    "2009年から2014年まで Cycling Circus として自転車でドイツから中国へ、日本からセルビアへ、ポーランドからパレスチナへ旅し、難民施設や孤児院の若者、ろう者や自閉症の若者とソーシャルサーカスのワークショップを行う。現在は Tub d'assaig の竹馬専門講師、L'Estruch と Escola la Trama でも指導。"
   ],
   "photos": "写真",

@@ -299,15 +299,15 @@
    "movement": {
     "title": "Mouvement et jeu",
     "items": [
-     "Making the invisible visible",
-     "Dance",
-     "Physical theatre",
-     "Play"
+     "Rendre visible l'invisible",
+     "Danse",
+     "Théâtre physique",
+     "Jeu"
     ],
     "text": [
-     "A lab of movement, play and self-discovery through art, led by Mónica Romero. Through movement, dance, drawing, massage, physical theatre and play we explore listening to yourself, spontaneity without judgement, looking and being looked at, and listening as a group. Physical contact is always optional."
+     "Un laboratoire de mouvement, de jeu et de connaissance de soi par l'art, mené par Mónica Romero. À travers le mouvement, la danse, le dessin, le massage, le théâtre physique et le jeu, on explore l'écoute de soi, la spontanéité sans jugement, le fait de regarder et d'être regardé·e, et l'écoute du groupe. Le contact physique est toujours facultatif."
     ],
-    "after": "For adults, no experience needed, up to 15 participants. From 2 hours to a half day or a series of sessions, adapted to each venue's time and space."
+    "after": "Pour adultes, sans expérience préalable, jusqu'à 15 participant·es. De 2 heures à une demi-journée, ou un cycle de séances, selon le temps et l'espace de chaque lieu."
    }
   },
   "ask": "Demandez-les ici.",
@@ -607,41 +607,41 @@
  },
  "monica": {
   "title": "Mónica Romero",
-  "lead": "Multidisciplinary artist 🎨 Murals · portraits · costume · dance and physical theatre · movement and play workshops · stilts.",
+  "lead": "Artiste multidisciplinaire 🎨 Fresques · portraits · costumes · danse et théâtre physique · ateliers de mouvement et de jeu · échasses.",
   "text": [
-   "She has danced since the age of 4 and trained in contemporary dance, contact improvisation, corporeal mime and physical theatre, clown and forum theatre, as well as group facilitation and nonviolent communication.",
-   "She has led massage and movement workshops at the Maxja Festival (Sardinia), dance and conscious movement in Barcelona, and theatre and play at the Espai Jove in La Floresta. She has accompanied community projects such as a garden with 60 families and murals in Barcelona and Lima.",
-   "In 2025 she premiered her first solo, 'Era una espiral', directed by Ángela Palacios. As Imaginario de Mónica she makes costumes for Cia. VENDAVAL."
+   "Elle danse depuis l'âge de 4 ans et s'est formée à la danse contemporaine, au contact improvisation, au mime corporel et au théâtre physique, au clown et au théâtre forum, ainsi qu'à la facilitation de groupe et à la communication non violente.",
+   "Elle a animé des ateliers de massage et de mouvement au Festival Maxja (Sardaigne), de danse et de mouvement conscient à Barcelone, et de théâtre et de jeu à l'Espai Jove de La Floresta. Elle a accompagné des projets collectifs, comme un potager avec 60 familles et des fresques à Barcelone et à Lima.",
+   "En 2025, elle a créé son premier solo, « Era una espiral », mis en scène par Ángela Palacios. Sous le nom d'Imaginario de Mónica, elle réalise des costumes pour la Cia. VENDAVAL."
   ],
-  "ws": "Her workshop: Making the invisible visible",
-  "cal": "Upcoming and recent dates",
-  "web": "Her website",
-  "photo": "Photo: self-portrait",
+  "ws": "Son atelier : Rendre visible l'invisible",
+  "cal": "Dates à venir et récentes",
+  "web": "Son site web",
+  "photo": "Photo : autoportrait",
   "months": [
-   "Jan",
-   "Feb",
-   "Mar",
-   "Apr",
-   "May",
-   "Jun",
-   "Jul",
-   "Aug",
-   "Sep",
-   "Oct",
-   "Nov",
-   "Dec"
+   "janv.",
+   "févr.",
+   "mars",
+   "avr.",
+   "mai",
+   "juin",
+   "juil.",
+   "août",
+   "sept.",
+   "oct.",
+   "nov.",
+   "déc."
   ],
   "costumes": {
-   "title": "Costume design",
+   "title": "Création de costumes",
    "text": [
-    "Mónica designs and makes VENDAVAL's costumes: patchwork shirts from offcuts and reclaimed fabric, and EVA-foam corals with plants that snap onto the arm. Each piece is unique and made to move, play music and survive the street."
+    "Mónica conçoit et confectionne les costumes de VENDAVAL : des chemises en patchwork faites de chutes et de tissus récupérés, et des coraux en mousse EVA avec des plantes qui se fixent au bras par des boutons-pression. Chaque pièce est unique, pensée pour bouger, jouer de la musique et résister à la rue."
    ],
-   "mockup": "Photo montage by tyle to visualise the style before buying fabric.",
-   "result": "The result: VENDAVAL on the street in Mónica's costumes."
+   "mockup": "Photomontage de tyle pour visualiser le style avant d'acheter le tissu.",
+   "result": "Le résultat : VENDAVAL dans la rue avec les costumes de Mónica."
   },
   "murals": {
-   "title": "Murals and painting",
-   "text": "She paints murals, including community murals, in Barcelona and Lima."
+   "title": "Fresques et peinture",
+   "text": "Elle peint des fresques, y compris participatives, à Barcelone et à Lima."
   }
  },
  "tyle": {
@@ -649,7 +649,7 @@
   "lead": "Théâtre physique : musique, cirque, son et lumière. Direction artistique, production et diffusion de la Cia. VENDAVAL.",
   "text": [
    "Sur échasses depuis 2003 et enseignant le cirque depuis 2010 dans plus de 20 pays. Échasses, clown, trompette, saxophone baryton, trombone, accordéon et jeux.",
-   "Sept ans avec antagon theaterAKTion (Francfort-sur-le-Main) : spectacles d'échasses avec danse, feu et musique live, plus de 120 représentations dans 10 pays. Puis Freak Frac (cia. Filigranes), Circografía de una travesti (cia. Victoria Sickness) et, depuis 2024, la Cia. VENDAVAL.",
+   "Sept ans avec antagon theaterAKTion (Francfort-sur-le-Main) : spectacles d'échasses avec danse, feu et musique live, plus de 120 représentations dans 10 pays. Puis Freak Frac et XIU XIU (Cia. Filigranes), Circografía de una travesti (Cia. Victoria Sickness) et, depuis 2024, la Cia. VENDAVAL.",
    "De 2009 à 2014, le Cycling Circus a voyagé à vélo de l'Allemagne à la Chine, du Japon à la Serbie et de la Pologne à la Palestine, avec des ateliers de cirque social pour des jeunes en centres de réfugiés et orphelinats, et avec des jeunes sourds et autistes. Aujourd'hui : spécialiste des échasses à Tub d'assaig, cours à L'Estruch et à l'Escola la Trama."
   ],
   "photos": "Photos",

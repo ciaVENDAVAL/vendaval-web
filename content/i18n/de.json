@@ -299,15 +299,15 @@
    "movement": {
     "title": "Bewegung und Spiel",
     "items": [
-     "Making the invisible visible",
-     "Dance",
-     "Physical theatre",
-     "Play"
+     "Unsichtbares sichtbar machen",
+     "Tanz",
+     "Körpertheater",
+     "Spiel"
     ],
     "text": [
-     "A lab of movement, play and self-discovery through art, led by Mónica Romero. Through movement, dance, drawing, massage, physical theatre and play we explore listening to yourself, spontaneity without judgement, looking and being looked at, and listening as a group. Physical contact is always optional."
+     "Ein Labor für Bewegung, Spiel und Selbsterfahrung durch Kunst, geleitet von Mónica Romero. Mit Bewegung, Tanz, Zeichnen, Massage, Körpertheater und Spiel geht es darum, in sich hineinzuhören, spontan zu sein, ohne zu urteilen, zu schauen und angeschaut zu werden und einander in der Gruppe zuzuhören. Körperkontakt ist immer freiwillig."
     ],
-    "after": "For adults, no experience needed, up to 15 participants. From 2 hours to a half day or a series of sessions, adapted to each venue's time and space."
+    "after": "Für Erwachsene, ohne Vorkenntnisse, bis zu 15 Teilnehmende. Von 2 Stunden bis zu einem halben Tag oder als Reihe, angepasst an Zeit und Raum vor Ort."
    }
   },
   "ask": "Hier anfragen.",
@@ -607,41 +607,41 @@
  },
  "monica": {
   "title": "Mónica Romero",
-  "lead": "Multidisciplinary artist 🎨 Murals · portraits · costume · dance and physical theatre · movement and play workshops · stilts.",
+  "lead": "Multidisziplinäre Künstlerin 🎨 Wandbilder · Porträts · Kleidung · Tanz und Körpertheater · Workshops für Bewegung und Spiel · Stelzen.",
   "text": [
-   "She has danced since the age of 4 and trained in contemporary dance, contact improvisation, corporeal mime and physical theatre, clown and forum theatre, as well as group facilitation and nonviolent communication.",
-   "She has led massage and movement workshops at the Maxja Festival (Sardinia), dance and conscious movement in Barcelona, and theatre and play at the Espai Jove in La Floresta. She has accompanied community projects such as a garden with 60 families and murals in Barcelona and Lima.",
-   "In 2025 she premiered her first solo, 'Era una espiral', directed by Ángela Palacios. As Imaginario de Mónica she makes costumes for Cia. VENDAVAL."
+   "Sie tanzt, seit sie 4 Jahre alt ist, und hat sich in zeitgenössischem Tanz, Contact Improvisation, Corporeal Mime und Körpertheater, Clown und Forumtheater weitergebildet, außerdem in Gruppenmoderation und gewaltfreier Kommunikation.",
+   "Sie leitete Workshops für Massage und Bewegung beim Festival Maxja (Sardinien), für Tanz und bewusste Bewegung in Barcelona sowie für Theater und Spiel im Espai Jove in La Floresta. Sie begleitete Gemeinschaftsprojekte wie einen Garten mit 60 Familien und Wandbilder in Barcelona und Lima.",
+   "2025 hatte ihr erstes Solo „Era una espiral“ unter der Regie von Ángela Palacios Premiere. Als Imaginario de Mónica fertigt sie Kleidung für die Cia. VENDAVAL."
   ],
-  "ws": "Her workshop: Making the invisible visible",
-  "cal": "Upcoming and recent dates",
-  "web": "Her website",
-  "photo": "Photo: self-portrait",
+  "ws": "Ihr Workshop: Unsichtbares sichtbar machen",
+  "cal": "Kommende und letzte Termine",
+  "web": "Ihre Website",
+  "photo": "Foto: Selbstporträt",
   "months": [
    "Jan",
    "Feb",
-   "Mar",
+   "Mär",
    "Apr",
-   "May",
+   "Mai",
    "Jun",
    "Jul",
    "Aug",
    "Sep",
-   "Oct",
+   "Okt",
    "Nov",
-   "Dec"
+   "Dez"
   ],
   "costumes": {
-   "title": "Costume design",
+   "title": "Kleidung: Entwurf und Anfertigung",
    "text": [
-    "Mónica designs and makes VENDAVAL's costumes: patchwork shirts from offcuts and reclaimed fabric, and EVA-foam corals with plants that snap onto the arm. Each piece is unique and made to move, play music and survive the street."
+    "Mónica entwirft und näht die Kleidung von VENDAVAL: Patchwork-Hemden aus Stoffresten und wiederverwendeten Stoffen sowie Korallen aus Moosgummi mit Pflanzen, die mit Druckknöpfen am Arm befestigt werden. Jedes Stück ist ein Unikat, gemacht zum Bewegen und Musizieren und robust genug für die Straße."
    ],
-   "mockup": "Photo montage by tyle to visualise the style before buying fabric.",
-   "result": "The result: VENDAVAL on the street in Mónica's costumes."
+   "mockup": "Fotomontage von tyle, um den Stil vor dem Stoffkauf sichtbar zu machen.",
+   "result": "Das Ergebnis: VENDAVAL auf der Straße in Mónicas Kleidung."
   },
   "murals": {
-   "title": "Murals and painting",
-   "text": "She paints murals, including community murals, in Barcelona and Lima."
+   "title": "Wandbilder und Malerei",
+   "text": "Sie malt Wandbilder in Barcelona und Lima, auch gemeinsam mit der Nachbarschaft."
   }
  },
  "tyle": {
@@ -649,7 +649,7 @@
   "lead": "Physisches Theater: Musik, Zirkus, Ton und Licht. Künstlerische Leitung, Produktion und Distribution der Cia. VENDAVAL.",
   "text": [
    "Seit 2003 auf Stelzen, seit 2010 Zirkuspädagogik in mehr als 20 Ländern. Stelzen, Clown, Trompete, Baritonsaxofon, Posaune, Akkordeon und Spiele.",
-   "Sieben Jahre bei antagon theaterAKTion (Frankfurt am Main): Stelzenshows mit Tanz, Feuer und Livemusik, über 120 Auftritte in 10 Ländern. Danach Freak Frac (cia. Filigranes), Circografía de una travesti (cia. Victoria Sickness) und seit 2024 Cia. VENDAVAL.",
+   "Sieben Jahre bei antagon theaterAKTion (Frankfurt am Main): Stelzenshows mit Tanz, Feuer und Livemusik, über 120 Auftritte in 10 Ländern. Danach Freak Frac und XIU XIU (Cia. Filigranes), Circografía de una travesti (Cia. Victoria Sickness) und seit 2024 Cia. VENDAVAL.",
    "Von 2009 bis 2014 reiste der Cycling Circus mit dem Fahrrad von Deutschland nach China, von Japan nach Serbien und von Polen nach Palästina, mit Sozialzirkus-Workshops für Jugendliche in Geflüchtetenunterkünften und Waisenhäusern sowie mit gehörlosen und autistischen Jugendlichen. Heute: Stelzen-Spezialist*in bei Tub d'assaig, Unterricht bei L'Estruch und an der Escola la Trama."
   ],
   "photos": "Fotos",
