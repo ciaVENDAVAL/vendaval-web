@@ -31,7 +31,7 @@ jobs:
         with:
           python-version: "3.12"
       - run: |
-          sudo apt-get update -q && sudo apt-get install -yq libpango-1.0-0 libpangoft2-1.0-0
+          sudo apt-get update -q && sudo apt-get install -yq libpango-1.0-0 libpangoft2-1.0-0 fontconfig fonts-noto-cjk
           pip install jinja2 pillow pymupdf playwright markdown weasyprint ctranslate2 sentencepiece
       - uses: actions/cache@v4
         with:
@@ -42,6 +42,12 @@ jobs:
           path: ~/.cache/ms-playwright
           key: playwright-${{ runner.os }}-v1
       - run: python -m playwright install --with-deps chromium
+      - name: Fonts (Inter and Poppins from the repo; Noto Sans CJK from apt)
+        run: |
+          mkdir -p ~/.local/share/fonts && cp dossiers/assets/fonts/system/*.[ot]tf ~/.local/share/fonts/ && fc-cache -f
+          for f in Inter Poppins "Noto Sans CJK JP"; do
+            fc-match "$f" family | grep -qF "$f" || { echo "Font missing: $f"; exit 1; }
+          done
       - name: Where to start
         env:
           BEFORE: ${{ github.event.before }}

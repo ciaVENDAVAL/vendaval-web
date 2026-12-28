@@ -8,7 +8,8 @@
 2. Runs the folder's build script for those languages. PDFs replaced by hand ("manual" in content/data.json) are
    kept unless --force (dossiers/manual.py).
 3. Layout check on each new PDF against the old one: the page count must stay the same, and page 1 must not get more
-   text over a photo strip at the bottom of the page. A PDF that fails is put back to the old version.
+   text over a photo strip at the bottom of the page, and no replacement font may appear (a font missing on the
+   machine). A PDF that fails is put back to the old version.
 4. Warns about PDFs over 3 MB (APCC limit).
 Writes a Markdown summary to $GITHUB_STEP_SUMMARY (or stdout). Exit 1 if a layout check failed."""
 import os, re, subprocess, sys, pathlib, json
@@ -50,6 +51,11 @@ def layout(path, old_bytes):
     if not old_bytes: return None
     old = pymupdf.open(stream=old_bytes, filetype='pdf')
     if len(new) != len(old): return f'page count changed {len(old)} → {len(new)}'
+    def fallback(doc):
+        names = {f[3].split('+')[-1] for pg in doc for f in pg.get_fonts()}
+        return {n for n in names if n.startswith(('Liberation', 'DejaVu', 'Arimo', 'Arial'))}
+    extra = fallback(new) - fallback(old)
+    if extra: return f'font missing on this machine, replaced by {", ".join(sorted(extra))}'
     def over(doc):
         pg = doc[0]; H = pg.rect.height; n = 0
         strips = [pymupdf.Rect(i['bbox']) for i in pg.get_image_info() if i['bbox'][3] >= H - 4 and (i['bbox'][3] - i['bbox'][1]) < H * 0.6]
