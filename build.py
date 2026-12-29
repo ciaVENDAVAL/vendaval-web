@@ -222,7 +222,7 @@ def build_links():
             (base/l).mkdir(parents=True, exist_ok=True); (base/l/'index.html').write_text(redirect(u, '../../../'))
             lines.append(f'{SITE_URL}/{kind}/{d["short"]}/{l}')
         js = json.dumps(fs)
-        (base/'index.html').write_text(f'<!doctype html><meta charset="utf-8"><meta name="robots" content="noindex"><script>var f={js};{pick_lang_js("!!f[c]", "Object.keys(f)[0]")}location.replace("../../"+f[k]);</script>\n')
+        (base/'index.html').write_text(f'<!doctype html><meta charset="utf-8"><meta name="robots" content="noindex"><script>var f={js};{pick_lang_js("!!f[c]", "Object.keys(f)[0]")}location.replace("../../"+f[k]);</script><noscript><meta http-equiv="refresh" content="0; url=../../{fs.get("en") or next(iter(fs.values()))}"></noscript><p>{" · ".join(f'<a href="../../{u}">{i18n[l]["lang_name"]}</a>' for l, u in fs.items())}</p>\n')
         lines.append(f'{SITE_URL}/{kind}/{d["short"]}  (opens in the reader\'s language)')
     # language-free page links: /brass/ -> /<visitor's language>/brass/ ; /music/ -> /<lang>/workshops/#ws-music
     pages = {s['slug']: s['slug'] + '/' for s in data['shows']}
@@ -386,6 +386,7 @@ def render():
 <meta name="description" content="{i18n[data['site']['default_lang']]['meta']['description']}">{''.join(f'<link rel="alternate" hreflang="{i18n[l]["html_lang"]}" href="{SITE_URL}/{l}/">' for l in langs)}<link rel="alternate" hreflang="x-default" href="{SITE_URL}/">
 <meta property="og:title" content="Cia. VENDAVAL"><meta property="og:image" content="{SITE_URL}/og/photo-{data['hero_slides'][0]['image']}.jpg">
 <script>var L={codes};{pick_lang_js("L.indexOf(c)>=0")}location.replace(k+"/");</script>
+<noscript><meta http-equiv="refresh" content="0; url=en/"><style>body{{margin:0;min-height:90vh;display:grid;place-content:center;justify-items:center;padding:24px;text-align:center;font:700 1.25rem/2.2 sans-serif;color:#082f40}}a{{color:#082f40}}</style></noscript>
 <p>{' · '.join(f'<a href="{l}/">{i18n[l]["lang_name"]}</a>' for l in langs)}</p></html>
 ''')
     (OUT/'404.html').write_text(f'''<!doctype html><html><meta charset="utf-8"><title>VENDAVAL</title><meta name="viewport" content="width=device-width, initial-scale=1">

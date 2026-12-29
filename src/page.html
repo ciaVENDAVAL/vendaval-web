@@ -2,6 +2,7 @@
 <html lang="{{ t.html_lang }}">
 <head>
 <meta charset="utf-8">
+<script>document.documentElement.classList.add("js")</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{% if page_title %}{{ page_title }} – Cia. VENDAVAL{% else %}{{ t.meta.title }}{% endif %}</title>
 <meta name="description" content="{{ page_desc or t.meta.description }}">
@@ -37,6 +38,8 @@
 <header class="top">
   <a class="brand" href="{{ H }}" aria-label="VENDAVAL · {{ t.nav.home }}"><img src="{{ R }}img/logo-outline.webp" alt="VENDAVAL" width="150" height="111"></a>
   <button class="menu-btn" aria-expanded="false" aria-controls="nav">{{ icon('menu') }}<span>{{ t.nav.menu }}</span></button>
+  {#- without JavaScript (e.g. Tor Browser "Safest"): links open and close the menu with :target; see "no JavaScript" in v2.css #}
+  <a class="menu-btn nojs-open" href="#nav"><span aria-hidden="true">☰</span> {{ t.nav.menu }}</a><a class="menu-btn nojs-close" href="#menu-closed"><span aria-hidden="true">✕</span> {{ t.nav.menu }}</a>
   <nav id="nav" aria-label="{{ t.nav.menu }}">
     <details class="langs">
       <summary aria-label="{{ t.nav.language }}"><span aria-hidden="true">🌐</span> {{ t.lang_name }} <span aria-hidden="true">▾</span></summary>
