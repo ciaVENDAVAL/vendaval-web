@@ -294,3 +294,14 @@ html:not(.js) :is(h1,h2,h3,h4){font-weight:800;font-synthesis:none}
   html:not(.js) .top:has(#nav:target) .nojs-close{display:inline-flex}
   html:not(.js) #nav .has-sub>.sub{display:block}
 }
+/* SVG is blocked too: icon-only buttons (social links, download arrows) get PNG icons, coloured like the text.
+   PNGs made from src/icons/*.svg: rsvg-convert -w 96 -h 96 src/icons/X.svg -o static/img/icons/X.png */
+html:not(.js) :is(.soc,.dl-save) svg{display:none}
+html:not(.js) :is(.soc,.dl-save)::before{content:"";display:block;width:24px;height:24px;background:currentColor;-webkit-mask:var(--ic) center/contain no-repeat;mask:var(--ic) center/contain no-repeat}
+html:not(.js) .dl-save::before{width:1.1em;height:1.1em}
+html:not(.js) .dl-save{--ic:url(../img/icons/download.png)}
+html:not(.js) .soc-instagram{--ic:url(../img/icons/instagram.png)}
+html:not(.js) .soc-youtube{--ic:url(../img/icons/youtube.png)}
+html:not(.js) .soc-telegram{--ic:url(../img/icons/telegram.png)}
+html:not(.js) .soc-whatsapp{--ic:url(../img/icons/whatsapp.png)}
+html:not(.js) .soc-email{--ic:url(../img/icons/email.png)}
